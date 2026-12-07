@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "generated_at": "2026-12-05T23:17:17.321192Z",
+=======
+  "generated_at": "2026-12-07T04:16:38.785146Z",
+>>>>>>> upstream/master
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
@@ -50,7 +54,11 @@
       "url": "https://waytoagi.feishu.cn/wiki/TmOhwzThkiLtfrkgcb8clvimnwe?from=from_copylink"
     }
   ],
+<<<<<<< HEAD
   "count_7d": 27,
+=======
+  "count_7d": 39,
+>>>>>>> upstream/master
   "updates_7d": [
     {
       "date": "2026-12-06",
@@ -285,6 +293,7 @@
       "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
       "summary": "国产算力跑大模型，能否同时做到响应快、成本可控？DeepSeek 开源了 DeepInfer 在华为昇腾平台上的生产级推理代码，涵盖核心计算、通信、内存管理和任务调度优化，并披露了实际承接 V4.1 Flash 用户流量的数据：平均输入约 9.8 万 Token，首字延迟中位数为 277 毫秒，单路输出每秒 138 Token。",
       "url": "https://waytoagi.feishu.cn/wiki/ChvXwoTpOiDH3NkVSTxczt75nlh?from=from_copylink"
+<<<<<<< HEAD
     },
     {
       "date": "2026-11-30",
@@ -321,6 +330,8 @@
       "title": "AI编程的下半场：代码生成已经过剩，评审、测试与验收正在成为瓶颈【AIE观察02】",
       "summary": "AI 写代码快了，项目上线却没快，问题到底出在哪？大雨结合在 AIE 大会看到的一线案例做了一些总结复盘，给出了几条落地思路。",
       "url": "https://waytoagi.feishu.cn/wiki/I2N7wnS2fipGttkqr5TcllplnTe?from=from_copylink"
+=======
+>>>>>>> upstream/master
     }
   ],
   "warning": null,
