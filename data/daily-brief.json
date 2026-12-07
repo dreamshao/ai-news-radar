@@ -2685,7 +2685,8 @@
       },
       "category": "watch",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
       "earliest_at": "2026-12-05T14:23:49Z",
       "latest_at": "2026-12-05T14:23:49Z",
@@ -2709,26 +2710,26 @@
       }
     },
     {
-      "story_id": "story_563f6cfc3756",
-      "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-      "url": "https://echo.ls/dots-cwc",
-      "primary_url": "https://echo.ls/dots-cwc",
-      "source": "echo.ls",
+      "story_id": "story_ad473843ade6",
+      "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "primary_url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "twitter.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
-          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "id": "733158bc12802e2ce28da446004a6ea6f8e8d43e",
+          "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "title_zh": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
           "title_en": null,
-          "title_original": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "title_original": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://echo.ls/dots-cwc",
-          "source": "echo.ls",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "twitter.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-05T02:05:36.752000Z",
+          "published_at": "2026-12-07T01:17:41.041000Z",
           "updated_at": null,
           "recency_basis": null
         },
@@ -2749,18 +2750,18 @@
           "recency_basis": null
         },
         {
-          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
-          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
-          "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现",
-          "title_en": "My OpenAI Dot made a discovery without me asking",
-          "title_original": "My OpenAI Dot made a discovery without me asking",
+          "id": "ab3bb9dc139c57c699e05e7a379ec4ee6483aed2",
+          "title": "Claude现在燃烧你自己的代币，为 Anthropic 准备错误报告 / Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_zh": "Claude现在燃烧你自己的代币，为 Anthropic 准备错误报告",
+          "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_original": "Claude now burns your own tokens preparing bug reports for Anthropic",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50768834",
+          "url": "https://news.ycombinator.com/item?id=50788769",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-05T00:32:42Z",
+          "published_at": "2026-12-06T22:53:09Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -3428,8 +3429,8 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "hackernews"
+        "Hacker News · 24h最热",
+        "hy.tencent.ai"
       ],
       "items": [
         {
