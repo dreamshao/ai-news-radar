@@ -350,7 +350,7 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-12-05",
+    "generated_date_utc": "2026-12-07",
     "disabled_reason": "no_bearer_token"
   },
   "socialdata": {
@@ -375,7 +375,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": "2026-11-08T21:11:28.885443Z",
     "last_success_at": "2026-11-08T21:11:28.885443Z",
-    "generated_date_utc": "2026-12-05",
+    "generated_date_utc": "2026-12-07",
     "disabled_reason": "no_api_key"
   },
   "tikhub": {
@@ -400,7 +400,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": "2026-11-08T21:11:28.885443Z",
     "last_success_at": "2026-11-08T21:11:28.885443Z",
-    "generated_date_utc": "2026-12-05",
+    "generated_date_utc": "2026-12-07",
     "disabled_reason": "no_api_key"
   }
 }

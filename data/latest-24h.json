@@ -78,6 +78,18 @@
       "raw_count": 3
     },
     {
+      "site_id": "followbuilders",
+      "site_name": "Follow Builders",
+      "count": 0,
+      "raw_count": 3
+    },
+    {
+      "site_id": "official_ai",
+      "site_name": "Official AI Updates",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
       "site_id": "aibreakfast",
       "site_name": "AI Breakfast",
       "count": 0,
@@ -102,20 +114,8 @@
       "raw_count": 0
     },
     {
-      "site_id": "aibase",
-      "site_name": "AIbase",
-      "count": 0,
-      "raw_count": 0
-    },
-    {
       "site_id": "aihot",
       "site_name": "AI HOT",
-      "count": 0,
-      "raw_count": 0
-    },
-    {
-      "site_id": "waytoagi",
-      "site_name": "WaytoAGI",
       "count": 0,
       "raw_count": 0
     }
@@ -138,7 +138,7 @@
       "ai_is_related": true,
       "ai_score": 0.95,
       "ai_label": "ai_product_update",
-      "ai_relevance_reason": "matched_ai_signal",
+      "ai_relevance_reason": "trusted_ai_source_default_keep",
       "ai_signals": [
         "anthropic",
         "openai"
@@ -1578,13 +1578,13 @@
       "source_tier": "user_opml",
       "source_tier_label": "RSS/OPML",
       "source_tier_rank": 3,
-      "title_original": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "title_en": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "title_zh": "模糊发布正在加剧人工智能相关的加密恐慌",
-      "title_bilingual": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic"
+      "title_original": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "title_en": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "title_zh": "Tidal 正在从 AI Music Slop 中打造一个安全港",
+      "title_bilingual": "Tidal 正在从 AI Music Slop 中打造一个安全港 / Tidal Is Building a Safe Haven From AI Music Slop"
     },
     {
-      "id": "de72ad850bc6c833290f1cf370c2ffecfde8b0f6",
+      "id": "6597370222a8833fc19920e1bd55aa6e10026e33",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
       "source": "InfoQ CN",
@@ -1622,16 +1622,19 @@
       "ai_label": "model_release",
       "ai_relevance_reason": "matched_ai_signal",
       "ai_signals": [
-        "大模型"
+        "gemini",
+        "robot",
+        "robotics",
+        "机器人"
       ],
       "ai_noise": [],
       "source_tier": "user_opml",
       "source_tier_label": "RSS/OPML",
       "source_tier_rank": 3,
-      "title_original": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "title_original": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
       "title_en": null,
-      "title_zh": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-      "title_bilingual": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？"
+      "title_zh": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "title_bilingual": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人"
     },
     {
       "id": "f1426f998a2b703a8471470b21a55320599c70e8",
@@ -2734,13 +2737,13 @@
       "source_tier": "discussion",
       "source_tier_label": "热议参考",
       "source_tier_rank": 5,
-      "title_original": "没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器",
+      "title_original": "2026 前端面试：拆完 11 篇 AI 面经，这 10 个方向必考",
       "title_en": null,
-      "title_zh": "没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器",
-      "title_bilingual": "没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器"
+      "title_zh": "2026 前端面试：拆完 11 篇 AI 面经，这 10 个方向必考",
+      "title_bilingual": "2026 前端面试：拆完 11 篇 AI 面经，这 10 个方向必考"
     },
     {
-      "id": "e33e2b3d2ead1781f55b6339833bbc3beb1193b2",
+      "id": "548b8d1604eef6aa33690884943ea695e8c3bb8d",
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "source": "juejin",
@@ -2758,10 +2761,10 @@
       "source_tier": "discussion",
       "source_tier_label": "热议参考",
       "source_tier_rank": 5,
-      "title_original": "用上 AI 之后，Android 的边界确实在消失，但我的活反而变多了",
+      "title_original": "AI 重塑研发体系，从技能驱动到意图驱动",
       "title_en": null,
-      "title_zh": "用上 AI 之后，Android 的边界确实在消失，但我的活反而变多了",
-      "title_bilingual": "用上 AI 之后，Android 的边界确实在消失，但我的活反而变多了"
+      "title_zh": "AI 重塑研发体系，从技能驱动到意图驱动",
+      "title_bilingual": "AI 重塑研发体系，从技能驱动到意图驱动"
     },
     {
       "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
@@ -3100,12 +3103,12 @@
       "id": "ac1b2bb41193b0e5c889bdbabe79a80be6c2d2d1",
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "source": "hackernews",
-      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-      "url": "https://news.ycombinator.com/item?id=50772813",
-      "published_at": "2026-12-05T12:25:26Z",
-      "first_seen_at": "2026-12-05T14:25:17.857612Z",
-      "last_seen_at": "2026-12-05T14:25:17.857612Z",
+      "source": "juejin",
+      "title": "JitKnow 5.0发布：让AI知识库变成可组装的知识中台",
+      "url": "https://juejin.cn/post/7715045059545350195",
+      "published_at": "2026-12-07T01:58:44.172000Z",
+      "first_seen_at": "2026-12-07T02:12:47.314894Z",
+      "last_seen_at": "2026-12-07T02:12:47.314894Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_general",
@@ -3141,10 +3144,10 @@
       "source_tier": "discussion",
       "source_tier_label": "热议参考",
       "source_tier_rank": 5,
-      "title_original": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-      "title_en": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-      "title_zh": null,
-      "title_bilingual": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)"
+      "title_original": "JitKnow 5.0发布：让AI知识库变成可组装的知识中台",
+      "title_en": null,
+      "title_zh": "JitKnow 5.0发布：让AI知识库变成可组装的知识中台",
+      "title_bilingual": "JitKnow 5.0发布：让AI知识库变成可组装的知识中台"
     },
     {
       "id": "62c24226cc9332a90e57c179b470de68d65d7620",
@@ -3165,10 +3168,10 @@
       "source_tier": "discussion",
       "source_tier_label": "热议参考",
       "source_tier_rank": 5,
-      "title_original": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
-      "title_en": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
-      "title_zh": null,
-      "title_bilingual": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding."
+      "title_original": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+      "title_en": null,
+      "title_zh": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+      "title_bilingual": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki"
     },
     {
       "id": "ab25df4443e089e850400c2884b1a9690624200b",
@@ -4049,7 +4052,7 @@
       "ai_is_related": true,
       "ai_score": 0.95,
       "ai_label": "ai_product_update",
-      "ai_relevance_reason": "matched_ai_signal",
+      "ai_relevance_reason": "trusted_ai_source_default_keep",
       "ai_signals": [
         "anthropic",
         "openai"
@@ -5489,13 +5492,13 @@
       "source_tier": "user_opml",
       "source_tier_label": "RSS/OPML",
       "source_tier_rank": 3,
-      "title_original": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "title_en": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "title_zh": "模糊发布正在加剧人工智能相关的加密恐慌",
-      "title_bilingual": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic"
+      "title_original": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "title_en": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "title_zh": "Tidal 正在从 AI Music Slop 中打造一个安全港",
+      "title_bilingual": "Tidal 正在从 AI Music Slop 中打造一个安全港 / Tidal Is Building a Safe Haven From AI Music Slop"
     },
     {
-      "id": "de72ad850bc6c833290f1cf370c2ffecfde8b0f6",
+      "id": "6597370222a8833fc19920e1bd55aa6e10026e33",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
       "source": "InfoQ CN",
@@ -5533,16 +5536,19 @@
       "ai_label": "model_release",
       "ai_relevance_reason": "matched_ai_signal",
       "ai_signals": [
-        "大模型"
+        "gemini",
+        "robot",
+        "robotics",
+        "机器人"
       ],
       "ai_noise": [],
       "source_tier": "user_opml",
       "source_tier_label": "RSS/OPML",
       "source_tier_rank": 3,
-      "title_original": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "title_original": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
       "title_en": null,
-      "title_zh": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-      "title_bilingual": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？"
+      "title_zh": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "title_bilingual": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人"
     },
     {
       "id": "f1426f998a2b703a8471470b21a55320599c70e8",
@@ -6645,13 +6651,13 @@
       "source_tier": "discussion",
       "source_tier_label": "热议参考",
       "source_tier_rank": 5,
-      "title_original": "没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器",
+      "title_original": "2026 前端面试：拆完 11 篇 AI 面经，这 10 个方向必考",
       "title_en": null,
-      "title_zh": "没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器",
-      "title_bilingual": "没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器"
+      "title_zh": "2026 前端面试：拆完 11 篇 AI 面经，这 10 个方向必考",
+      "title_bilingual": "2026 前端面试：拆完 11 篇 AI 面经，这 10 个方向必考"
     },
     {
-      "id": "e33e2b3d2ead1781f55b6339833bbc3beb1193b2",
+      "id": "548b8d1604eef6aa33690884943ea695e8c3bb8d",
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "source": "juejin",
@@ -6669,10 +6675,10 @@
       "source_tier": "discussion",
       "source_tier_label": "热议参考",
       "source_tier_rank": 5,
-      "title_original": "用上 AI 之后，Android 的边界确实在消失，但我的活反而变多了",
+      "title_original": "AI 重塑研发体系，从技能驱动到意图驱动",
       "title_en": null,
-      "title_zh": "用上 AI 之后，Android 的边界确实在消失，但我的活反而变多了",
-      "title_bilingual": "用上 AI 之后，Android 的边界确实在消失，但我的活反而变多了"
+      "title_zh": "AI 重塑研发体系，从技能驱动到意图驱动",
+      "title_bilingual": "AI 重塑研发体系，从技能驱动到意图驱动"
     },
     {
       "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
@@ -7011,12 +7017,12 @@
       "id": "ac1b2bb41193b0e5c889bdbabe79a80be6c2d2d1",
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "source": "hackernews",
-      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-      "url": "https://news.ycombinator.com/item?id=50772813",
-      "published_at": "2026-12-05T12:25:26Z",
-      "first_seen_at": "2026-12-05T14:25:17.857612Z",
-      "last_seen_at": "2026-12-05T14:25:17.857612Z",
+      "source": "juejin",
+      "title": "JitKnow 5.0发布：让AI知识库变成可组装的知识中台",
+      "url": "https://juejin.cn/post/7715045059545350195",
+      "published_at": "2026-12-07T01:58:44.172000Z",
+      "first_seen_at": "2026-12-07T02:12:47.314894Z",
+      "last_seen_at": "2026-12-07T02:12:47.314894Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_general",
@@ -7052,10 +7058,10 @@
       "source_tier": "discussion",
       "source_tier_label": "热议参考",
       "source_tier_rank": 5,
-      "title_original": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-      "title_en": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-      "title_zh": null,
-      "title_bilingual": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)"
+      "title_original": "JitKnow 5.0发布：让AI知识库变成可组装的知识中台",
+      "title_en": null,
+      "title_zh": "JitKnow 5.0发布：让AI知识库变成可组装的知识中台",
+      "title_bilingual": "JitKnow 5.0发布：让AI知识库变成可组装的知识中台"
     },
     {
       "id": "62c24226cc9332a90e57c179b470de68d65d7620",
@@ -7076,10 +7082,10 @@
       "source_tier": "discussion",
       "source_tier_label": "热议参考",
       "source_tier_rank": 5,
-      "title_original": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
-      "title_en": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
-      "title_zh": null,
-      "title_bilingual": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding."
+      "title_original": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+      "title_en": null,
+      "title_zh": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+      "title_bilingual": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki"
     },
     {
       "id": "ab25df4443e089e850400c2884b1a9690624200b",
