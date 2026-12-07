@@ -5,307 +5,167 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<<<<<<< HEAD
-<lastBuildDate>Sat, 05 Dec 2026 23:17:17 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 20:47:28 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
-<title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-<link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
-<guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
-<description>Joint statement from OpenAI and Anthropic on recent advances in cryptography (OpenAI News)</description>
+<title>Join Google and Kaggle’s new AI Evaluation Intensive</title>
+<link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</guid>
+<description>Join Google and Kaggle’s new AI Evaluation Intensive (Google AI Blog)</description>
 <category>Official update</category>
-<pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>ROOTKey MCP — Connect any AI assistant to ROOTKey, with your permissions</title>
-<link>https://www.producthunt.com/products/rootkey-mcp</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/rootkey-mcp</guid>
-<description>Connect any AI assistant to ROOTKey, with your permissions (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 22:10:41 +0000</pubDate>
+<title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
+<link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</guid>
+<description>Copilot Fusion: #1 among coding agents, at one-third the cost (GitHub AI &amp; ML)</description>
+<category>Official update</category>
+<pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 未能践行其理想</title>
-<link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
-<guid isPermaLink="true">https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</guid>
-<description>Anthropic 未能践行其理想 (www.lesswrong.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 05 Dec 2026 21:49:31 +0000</pubDate>
+<title>Harness Adapters for All, Now!</title>
+<link>https://huggingface.co/blog/harness-adapters-for-all</link>
+<guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
+<description>Harness Adapters for All, Now! (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI mcpfs：MCP 文件系统工具</title>
-<link>https://github.com/openai/mcpfs</link>
-<guid isPermaLink="true">https://github.com/openai/mcpfs</guid>
-<description>OpenAI mcpfs：MCP 文件系统工具 (github.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 05 Dec 2026 21:33:25 +0000</pubDate>
-</item>
-<item>
-<title>Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</title>
-<link>https://github.com/Alishahryar1/free-claude-code</link>
-<guid isPermaLink="true">https://github.com/Alishahryar1/free-claude-code</guid>
-<description>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 14:28:50 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 和 OpenAI 关于密码学近期进展的联合声明</title>
-<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
-<description>Anthropic 和 OpenAI 关于密码学近期进展的联合声明 (www.anthropic.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 05 Dec 2026 18:21:43 +0000</pubDate>
-</item>
-<item>
-<title>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
-<link>https://d20bench.com</link>
-<guid isPermaLink="true">https://d20bench.com</guid>
-<description>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 21:38:56 +0000</pubDate>
-</item>
-<item>
-<title>figma/mcp-server-guide — A guide on how to use the Figma MCP server</title>
-<link>https://github.com/figma/mcp-server-guide</link>
-<guid isPermaLink="true">https://github.com/figma/mcp-server-guide</guid>
-<description>A guide on how to use the Figma MCP server (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 14:28:50 +0000</pubDate>
-</item>
-<item>
-<title>Mistral Vibe：面向庞大代码库的编程智能体</title>
-<link>https://mistral.ai/products/vibe</link>
-<guid isPermaLink="true">https://mistral.ai/products/vibe</guid>
-<description>Mistral Vibe：面向庞大代码库的编程智能体 (mistral.ai)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 18:21:43 +0000</pubDate>
-</item>
-<item>
-<title>Claude拒绝透露Dario Amodei妻子的信息</title>
-<link>https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario</link>
-<guid isPermaLink="true">https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario</guid>
-<description>Claude拒绝透露Dario Amodei妻子的信息 (www.reddit.com)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 16:45:57 +0000</pubDate>
-</item>
-<item>
-<title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
-<link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
-<guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/10949968261487442</guid>
-<description>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 14:23:49 +0000</pubDate>
-</item>
-<item>
-<title>YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具</title>
-<link>https://www.aibase.com/news/32723</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32723</guid>
-<description>YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具 (AIbase)</description>
+<title>AI 新云厂商支出预期砍四成，数据中心扩建遇融资审批重压</title>
+<link>https://www.aibase.com/news/32746</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32746</guid>
+<description>AI 新云厂商支出预期砍四成，数据中心扩建遇融资审批重压 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 06:22:12 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 17:47:28 +0000</pubDate>
 </item>
 <item>
-<title>Brazil Sends Google the Bill for YouTube's Fake AI Doctors</title>
-<link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors</link>
-<guid isPermaLink="true">https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors</guid>
-<description>Brazil Sends Google the Bill for YouTube's Fake AI Doctors (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 21:20:56 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI：光滑四维庞加莱猜想被推翻 [pdf]</title>
-<link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
-<guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</guid>
-<description>OpenAI：光滑四维庞加莱猜想被推翻 [pdf] (github.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 05 Dec 2026 04:13:38 +0000</pubDate>
-</item>
-<item>
-<title>Just know stuff, or how to achieve success in a machine learning Ph.D (2023)</title>
-<link>https://kidger.site/thoughts/just-know-stuff</link>
-<guid isPermaLink="true">https://kidger.site/thoughts/just-know-stuff</guid>
-<description>Just know stuff, or how to achieve success in a machine learning Ph.D (2023)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 05 Dec 2026 13:36:57 +0000</pubDate>
-</item>
-<item>
-<title>Drop the FFN – A Column Attention Transformer for TinyStories</title>
-<link>https://github.com/jiaminres/drop-the-ffn</link>
-<guid isPermaLink="true">https://github.com/jiaminres/drop-the-ffn</guid>
-<description>Drop the FFN – A Column Attention Transformer for TinyStories (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 06 Dec 2026 22:32:45 +0000</pubDate>
-=======
-<lastBuildDate>Mon, 07 Dec 2026 04:16:38 +0000</lastBuildDate>
-<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
-<item>
-<title>17-year-old former Kimi prodigy joins Discovery Loop, with four Google veterans on board and 8 billion just raised</title>
-<link>https://www.aibase.com/news/32732</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32732</guid>
-<description>17-year-old Chen Guangyu, who left Kimi in October, has joined Discovery Loop, the startup founded by Jeff Dean and three other Google veterans that closed a $1.2 billion seed round on December 2. (AIbase)</description>
+<title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
+<link>https://www.aibase.com/news/32745</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32745</guid>
+<description>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 17:47:28 +0000</pubDate>
 </item>
 <item>
 <title>何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权</title>
 <link>https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49</link>
 <guid isPermaLink="true">https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49</guid>
-<description>NL2Repo-Pro’s 16.2-percentage-point functional acceptance gap and S²Mem’s 80.9% real-machine success rate anchor the 2026-11-30 to 2026-12-06 weekly roundup on coding-agent acceptance, robot decision memory and enterprise action authorization. (Daily Digest)</description>
+<description>何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权 (Daily Digest)</description>
 <category>Industry news</category>
 <pubDate>Mon, 07 Dec 2026 03:28:48 +0000</pubDate>
 </item>
 <item>
-<title>AI data center boom faces welder and electrician shortage as SpaceX president says skilled trades often outearn new graduate engineers</title>
-<link>https://www.aibase.com/news/32725</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32725</guid>
-<description>SpaceX President Gwynne Shotwell says AI data center expansion is driving demand for welders, pipefitters and electricians, with skilled trades often outearning entry-level engineers—one electrician reached over $40 an hour and manages 45 people. (AIbase)</description>
+<title>李开复谈中美 AI：美国走高利润 iPhone 路线</title>
+<link>https://www.aibase.com/news/32747</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32747</guid>
+<description>李开复谈中美 AI：美国走高利润 iPhone 路线 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 17:47:28 +0000</pubDate>
 </item>
 <item>
-<title>AI "vibe coding" sector faces a shakeout as $100 million-valued Anything shuts down its app-building and Agent platform</title>
-<link>https://www.aibase.com/news/32720</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32720</guid>
-<description>San Francisco vibe-coding startup Anything, valued at $100 million, will shut its AI app-building editor on December 11 and stop hosting on January 4, 2027, requiring users to migrate data to Replit by March 4, 2027. (AIbase)</description>
+<title>AI 大模型周榜：Gemini 4 Carbon 居首，GLM 5.4 与 Kling 4.0 亮眼</title>
+<link>https://www.aibase.com/news/32744</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32744</guid>
+<description>AI 大模型周榜：Gemini 4 Carbon 居首，GLM 5.4 与 Kling 4.0 亮眼 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 16:47:28 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic and OpenAI jointly warn that testing revealed cryptographic weaknesses, accelerating the post-quantum migration in the first half of 2027.</title>
-<link>https://www.aibase.com/news/32733</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32733</guid>
-<description>Anthropic and OpenAI jointly disclosed that researchers at both organizations independently found cryptographic weaknesses in internet-protecting systems while testing unreleased models, reported them to the US government, and moved post-quantum migration up from years out to the first half of 2027. (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
+<title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
+<link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</guid>
+<description>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations (TechCrunch AI)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic and OpenAI announce accelerated move to post-quantum cryptography standards to ease AI encryption security fears</title>
-<link>https://www.aibase.com/news/32722</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32722</guid>
-<description>Anthropic PBC and OpenAI’s December 5 joint statement commits them to accelerating migration to post-quantum cryptography standards, targeting completion by the end of H1 2027, after new weaknesses were found in existing internet security standards; bitcoin rose 8.3% to $47,247. (AIbase)</description>
+<title>微信 11 月更新 10 项功能，视频号内测“AI 文转视频”</title>
+<link>https://www.aibase.com/news/32741</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32741</guid>
+<description>微信 11 月更新 10 项功能，视频号内测“AI 文转视频” (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 15:47:28 +0000</pubDate>
 </item>
 <item>
-<title>Character.AI bankruptcy auction sparks uproar as 42 states press over fate of 21 million accounts' privacy</title>
-<link>https://www.aibase.com/news/32729</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32729</guid>
-<description>Character.AI's bankruptcy auction of platform data holding sensitive conversations from 21.6 million US accounts, 2.1 million of them minors, faces 42 state attorneys general opposing it as the cash bid rises to $24.7 million. (AIbase)</description>
+<title>担心 AI 破解加密风险，《富爸爸穷爸爸》作者清仓全部加密货币</title>
+<link>https://www.aibase.com/news/32740</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32740</guid>
+<description>担心 AI 破解加密风险，《富爸爸穷爸爸》作者清仓全部加密货币 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 15:47:28 +0000</pubDate>
 </item>
 <item>
-<title>MiniMax M4 technical details revealed: 2.74 trillion parameters, with 80% of its infrastructure rebuilt over the past year</title>
-<link>https://www.aibase.com/news/32726</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32726</guid>
-<description>MiniMax CEO Yan Junjie disclosed at Partner Day that the M4 flagship model has 2.74 trillion total parameters with 660 billion activated per token and million-token context, alongside an 80% rebuild of AI-native infrastructure over the past year, though internal scoring rated it just 50 points. (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
+<title>ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents</title>
+<link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
+<guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
+<description>Chrome DevTools for coding agents (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 20:47:28 +0000</pubDate>
 </item>
 <item>
-<title>NSA正在考虑限制人工智能驱动的密码学研究</title>
-<link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06</link>
-<guid isPermaLink="true">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06</guid>
-<description>NSA正在考虑限制人工智能驱动的密码学研究 (www.reuters.com)</description>
+<title>Gemini 4 Live &amp; Live Translate — Faster live voice AI and speech translation in 70+ languages</title>
+<link>https://www.producthunt.com/products/gemini-6</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
+<description>Faster live voice AI and speech translation in 70+ languages (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 20:51:01 +0000</pubDate>
+</item>
+<item>
+<title>李开复:中国 AI 将凭借低成本优势实现大规模普及</title>
+<link>https://www.aibase.com/news/32742</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32742</guid>
+<description>李开复:中国 AI 将凭借低成本优势实现大规模普及 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Mon, 07 Dec 2026 15:47:28 +0000</pubDate>
+</item>
+<item>
+<title>Human Context MCP — Insights &amp; icebreakers for every contact from Socialprofiler</title>
+<link>https://www.producthunt.com/products/socialprofiler</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/socialprofiler</guid>
+<description>Insights &amp; icebreakers for every contact from Socialprofiler (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 20:51:01 +0000</pubDate>
+</item>
+<item>
+<title>文化扁平化进入人工智能时代</title>
+<link>https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</link>
+<guid isPermaLink="true">https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</guid>
+<description>文化扁平化进入人工智能时代 (www.newyorker.com)</description>
 <category>Multi-source buzz</category>
-<pubDate>Mon, 07 Dec 2026 01:49:44 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 17:17:53 +0000</pubDate>
 </item>
 <item>
-<title>Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告</title>
-<link>https://twitter.com/game00dev/status/2129709935953076495</link>
-<guid isPermaLink="true">https://twitter.com/game00dev/status/2129709935953076495</guid>
-<description>by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).
-
-We are literally the product. Insane. $ANT 🤯
-by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).
-
-We are literally the product. Insane. $ANT 🤯
-by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).
-
-We are literally the produ (twitter.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Mon, 07 Dec 2026 01:17:41 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI to open its first Dots AI agent pop-up store in South Korea on December 17</title>
-<link>https://www.aibase.com/news/32731</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32731</guid>
-<description>OpenAI will open its first Dots AI agent pop-up store in South Korea for four days from December 17, letting visitors use ChatGPT's Dots to build fitness plans and find hobby gear through partners including Musinsa, one of eight Korean companies involved. (AIbase)</description>
+<title>OpenAI 首尔圣水洞开快闪店，AI 代理 Dots 切入韩流购物日常</title>
+<link>https://www.aibase.com/news/32738</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32738</guid>
+<description>OpenAI 首尔圣水洞开快闪店，AI 代理 Dots 切入韩流购物日常 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 14:47:28 +0000</pubDate>
 </item>
 <item>
-<title>LLM UI anti-patterns and how to avoid them</title>
-<link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-<guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
-<description>LLM UI anti-patterns and how to avoid them (gist.github.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sun, 06 Dec 2026 15:09:44 +0000</pubDate>
-</item>
-<item>
-<title>Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts</title>
-<link>https://twitter.com/rohanpaul_ai/status/2128994665320079536</link>
-<guid isPermaLink="true">https://twitter.com/rohanpaul_ai/status/2128994665320079536</guid>
-<description>Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts (Hacker News)</description>
+<title>Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300</title>
+<link>https://www.doubleai.com/research/gb300-speed-on-b200-hardware</link>
+<guid isPermaLink="true">https://www.doubleai.com/research/gb300-speed-on-b200-hardware</guid>
+<description>Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300 (www.doubleai.com)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 06 Dec 2026 22:32:45 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 17:49:32 +0000</pubDate>
 </item>
 <item>
-<title>StudyBolt – All your AI learning tools in one platform</title>
-<link>https://studybolt.ai</link>
-<guid isPermaLink="true">https://studybolt.ai</guid>
-<description>StudyBolt converts a single upload — PDF, image, recording, video or YouTube link — into AI-generated notes, flashcards, quizzes, practice tests and podcasts, alongside an essay grader, paraphraser, citation generator, summarizer and translator. (studybolt.ai)</description>
+<title>Xtensio for Claude and ChatGPT — AI researches, writes, designs. Team edits. Client says yes.</title>
+<link>https://www.producthunt.com/products/xtensio</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/xtensio</guid>
+<description>AI researches, writes, designs. Team edits. Client says yes. (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 06 Dec 2026 21:49:36 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 20:51:01 +0000</pubDate>
 </item>
 <item>
-<title>YouTube says fully AI-generated music will be excluded from its subscription revenue pool and is launching a voice-cloning detection tool.</title>
-<link>https://www.aibase.com/news/32723</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32723</guid>
-<description>On December 5 YouTube said its subscription revenue pool will exclude tracks entirely generated by AI while still allowing them on the platform, and launched an artist-facing detection tool, echoing Tidal’s prior-month ban on pure AI music. (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
-</item>
-<item>
-<title>Tencent used open-weight models and reasoning traces to solve 65 unsolved math problems</title>
-<link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
-<guid isPermaLink="true">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
-<description>Tencent used open-weight models and reasoning traces to solve 65 unsolved math problems (hy.tencent.ai)</description>
+<title>AI 数学是什么样的：一窥次 n log n 乘法算法</title>
+<link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
+<guid isPermaLink="true">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
+<description>AI 数学是什么样的：一窥次 n log n 乘法算法 (vitalik.eth.limo)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 06 Dec 2026 16:45:34 +0000</pubDate>
-</item>
-<item>
-<title>Charles Zhang on AI large models: heavy cash burn, unpredictable returns — real human accounts are the core</title>
-<link>https://www.aibase.com/news/32727</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32727</guid>
-<description>Zhang Chaoyang said at Sohu Video’s 2026 Follow Feed Gala that large AI models improve math and physics research efficiency but require steep compute, energy and data-center spending with unproven returns, while Follow Feed centers on real people behind accounts. (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
-</item>
-<item>
-<title>Learnings from running an LLM honeypot network</title>
-<link>https://vectoral.com/blog/llm-honeypot-network</link>
-<guid isPermaLink="true">https://vectoral.com/blog/llm-honeypot-network</guid>
-<description>Fourteen decoy LLM servers posing as LiteLLM, vLLM and Ollama drew 426,832 requests from 11,312 addresses in four weeks, and the findings show only about 6% sought content generation while the rest were mostly model inventory and key probing. (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 06 Dec 2026 20:02:17 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI CFO reveals that the $3 billion annualized advertising revenue figure was calculated by annualizing a single day’s data.</title>
-<link>https://twitter.com/ns123abc/status/2128911006709457268</link>
-<guid isPermaLink="true">https://twitter.com/ns123abc/status/2128911006709457268</guid>
-<description>OpenAI CFO reveals that the $3 billion annualized advertising revenue figure was calculated by annualizing a single day’s data. (twitter.com)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 06 Dec 2026 16:45:34 +0000</pubDate>
-</item>
-<item>
-<title>NSA plans to tighten oversight as Google and other tech giants pause research</title>
-<link>https://www.aibase.com/news/32721</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32721</guid>
-<description>The U.S. National Security Agency is drafting rules requiring security clearances for AI researchers probing sensitive cryptography and routing major decryption findings through intelligence review, prompting Google to halt such work in November and Anthropic to shelve it since October. (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 04:16:38 +0000</pubDate>
->>>>>>> upstream/master
+<pubDate>Mon, 07 Dec 2026 14:05:41 +0000</pubDate>
 </item>
 </channel>
 </rss>
