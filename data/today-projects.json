@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:35:13.880277Z",
+  "generated_at": "2026-12-08T05:46:04.376592Z",
   "date": "2026-12-08",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-08T00:31:33.683324Z"
+      "observed_at": "2026-12-08T05:42:16.884251Z"
     },
     {
-      "id": "project_eb66c34e41d9",
-      "project_name": "Gemini 4 Live & Live Translate",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "summary": "Faster live voice AI and speech translation in 70+ languages",
+      "id": "project_167f0f0136ef",
+      "project_name": "Opaline",
+      "url": "https://www.producthunt.com/products/rudel",
+      "summary": "Local analytics for Claude Code, Codex and Antigravity",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Faster live voice AI and speech translation in 70+ languages」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Faster live voice AI and speech translation in 70+ languages\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-02T17:19:12Z",
-      "updated_at": "2026-12-08T00:25:59Z",
+      "recommend_reason_zh": "体验它主打的「Local analytics for Claude Code, Codex and Antigravity」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Local analytics for Claude Code, Codex and Antigravity\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-06T20:27:39Z",
+      "updated_at": "2026-12-08T05:02:18Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-08T00:35:05.134775Z"
+      "observed_at": "2026-12-08T05:45:54.167979Z"
     },
     {
       "id": "project_d41cb98c070c",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-08T00:31:33.683324Z"
+      "observed_at": "2026-12-08T05:42:16.884251Z"
     },
     {
-      "id": "project_2116126849a2",
-      "project_name": "HippO",
-      "url": "https://www.producthunt.com/products/hippo-3",
-      "summary": "Your workstation's AI coding agents, in your pocket",
+      "id": "project_9c8d5d99ec6e",
+      "project_name": "Motn 2.0",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "summary": "Make video ads in Claude & ChatGPT, edit them on a canvas",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Your workstation's AI coding agents, in your pocket」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Your workstation's AI coding agents, in your pocket\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-07T06:03:43Z",
-      "updated_at": "2026-12-07T22:36:38Z",
+      "recommend_reason_zh": "体验它主打的「Make video ads in Claude & ChatGPT, edit them on a canvas」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Make video ads in Claude & ChatGPT, edit them on a canvas\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-06T02:20:33Z",
+      "updated_at": "2026-12-08T05:41:49Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-08T00:35:05.134775Z"
+      "observed_at": "2026-12-08T05:45:54.167979Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 16,
-      "duration_ms": 1460,
+      "duration_ms": 1448,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 184,
+      "duration_ms": 140,
       "error": null
     }
   ]
