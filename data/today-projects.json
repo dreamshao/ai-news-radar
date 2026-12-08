@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T11:56:01.576484Z",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:47:05.793320Z",
+  "date": "2026-12-09",
   "total_items": 4,
   "items": [
     {
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-08T11:52:20.010116Z"
+      "observed_at": "2026-12-08T16:43:25.209297Z"
     },
     {
-      "id": "project_a0b928f73f7c",
-      "project_name": "MagicOS by Magic Patterns",
-      "url": "https://www.producthunt.com/products/magicpatterns",
-      "summary": "Claude Design alternative",
+      "id": "project_4fa467b12d69",
+      "project_name": "Jolt",
+      "url": "https://www.producthunt.com/products/jolt-4",
+      "summary": "A Mac terminal with on-device AI that watches your agents",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Claude Design alternative」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Claude Design alternative\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-07T21:22:37Z",
-      "updated_at": "2026-12-08T11:51:02Z",
+      "recommend_reason_zh": "体验它主打的「A Mac terminal with on-device AI that watches your agents」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A Mac terminal with on-device AI that watches your agents\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-07T14:26:07Z",
+      "updated_at": "2026-12-08T14:52:41Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-08T11:55:50.716444Z"
+      "observed_at": "2026-12-08T16:46:57.886220Z"
     },
     {
       "id": "project_c289dc3d991e",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-08T11:52:20.010116Z"
+      "observed_at": "2026-12-08T16:43:25.209297Z"
     },
     {
-      "id": "project_ab6b6809113a",
-      "project_name": "Suncly for Agent Tool Assurance",
-      "url": "https://www.producthunt.com/products/suncly",
-      "summary": "Verify how your MCP tools actually behave",
+      "id": "project_0c9ab43c508a",
+      "project_name": "OpenBorg",
+      "url": "https://www.producthunt.com/products/openborg",
+      "summary": "Give each AI agent its own Linux desktop you can take over.",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Verify how your MCP tools actually behave」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Verify how your MCP tools actually behave\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-07T16:56:55Z",
-      "updated_at": "2026-12-08T11:51:47Z",
+      "recommend_reason_zh": "挑一个日常桌面任务试试它的 AI Agent，看看能否减少重复操作。",
+      "recommend_reason_en": "Pick an everyday desktop task and see whether its AI agent can cut the repetitive steps.",
+      "published_at": "2026-12-01T01:53:46Z",
+      "updated_at": "2026-12-08T16:29:04Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-08T11:55:50.716444Z"
+      "observed_at": "2026-12-08T16:46:57.886220Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 21,
-      "duration_ms": 1586,
+      "duration_ms": 1521,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 107,
+      "duration_ms": 147,
       "error": null
     }
   ]

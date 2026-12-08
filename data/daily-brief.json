@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-08T11:52:20.010116Z",
+  "generated_at": "2026-12-08T16:43:25.209297Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_c1f458ddc619",
+      "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "primary_url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+          "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+          "title_zh": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围",
+          "title_en": "Millennium expands access to OpenAI models and expertise",
+          "title_original": "Millennium expands access to OpenAI models and expertise",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T05:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+          "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+          "title_zh": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围",
+          "title_en": "Millennium expands access to OpenAI models and expertise",
+          "title_original": "Millennium expands access to OpenAI models and expertise",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T05:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.824,
+      "importance": 0.824,
+      "importance_score": 0.824,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8443,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T05:00:00Z",
+      "latest_at": "2026-12-08T05:00:00Z",
+      "primary_item": {
+        "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+        "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+        "title_zh": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围",
+        "title_en": "Millennium expands access to OpenAI models and expertise",
+        "title_original": "Millennium expands access to OpenAI models and expertise",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T16:47:12.407170Z"
+      }
+    },
     {
       "story_id": "story_b1b2c72f78c9",
       "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
@@ -52,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8316,
-      "importance": 0.8316,
-      "importance_score": 0.8316,
+      "score": 0.8214,
+      "importance": 0.8214,
+      "importance_score": 0.8214,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8424,
+        "recency": 0.7854,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -139,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8151,
-      "importance": 0.8151,
-      "importance_score": 0.8151,
+      "score": 0.8056,
+      "importance": 0.8056,
+      "importance_score": 0.8056,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.93,
-        "recency": 0.7725,
+        "recency": 0.7203,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -226,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8089,
-      "importance": 0.8089,
-      "importance_score": 0.8089,
+      "score": 0.7996,
+      "importance": 0.7996,
+      "importance_score": 0.7996,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7604,
+        "recency": 0.709,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -313,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -347,7 +434,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -399,15 +486,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -433,7 +520,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -485,15 +572,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -519,7 +606,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -571,15 +658,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -605,7 +692,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -657,15 +744,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -691,126 +778,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
-      }
-    },
-    {
-      "story_id": "story_49f8d34ca3d0",
-      "title": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼 / OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-      "primary_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-      "source": "TechCrunch AI",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "393ec66b5f1ee8494d51e64e076e903d10154799",
-          "title": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼 / OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "title_zh": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼",
-          "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "title_original": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-07T15:47:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "ac6c68d8add40198f9880b1dd46efc98be4c72e9",
-          "title": "在法官拒绝封存 ChatGPT 对话后，OpenAI 采取行动驳回校园枪击诉讼 / OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-          "title_zh": "在法官拒绝封存 ChatGPT 对话后，OpenAI 采取行动驳回校园枪击诉讼",
-          "title_en": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-          "title_original": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T15:47:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "TechCrunch",
-        "TechCrunch AI"
-      ],
-      "items": [
-        {
-          "id": "393ec66b5f1ee8494d51e64e076e903d10154799",
-          "title": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼 / OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "title_zh": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼",
-          "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "title_original": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-07T15:47:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "ac6c68d8add40198f9880b1dd46efc98be4c72e9",
-          "title": "在法官拒绝封存 ChatGPT 对话后，OpenAI 采取行动驳回校园枪击诉讼 / OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-          "title_zh": "在法官拒绝封存 ChatGPT 对话后，OpenAI 采取行动驳回校园枪击诉讼",
-          "title_en": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-          "title_original": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T15:47:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6284,
-      "importance": 0.6284,
-      "importance_score": 0.6284,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5904,
-        "source_tier": 0.58,
-        "ai_relevance": 0.82,
-        "recency": 0.7483,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-07T15:47:33Z",
-      "latest_at": "2026-12-07T15:47:33Z",
-      "primary_item": {
-        "id": "393ec66b5f1ee8494d51e64e076e903d10154799",
-        "title": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼 / OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-        "title_zh": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼",
-        "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-        "title_original": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-        "source": "TechCrunch AI",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -862,15 +830,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -896,7 +864,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
+      }
+    },
+    {
+      "story_id": "story_e0f6a8296cfc",
+      "title": "AXL 的网络研讨会 AI 技能 — 将您的 AI 转变为网络研讨会制作人和销售团队 / Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+      "url": "https://www.producthunt.com/products/axl-2",
+      "primary_url": "https://www.producthunt.com/products/axl-2",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "cd9ab9554eb81d3acb42ce30d79f2e9f7ef17424",
+          "title": "AXL 的网络研讨会 AI 技能 — 将您的 AI 转变为网络研讨会制作人和销售团队 / Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+          "title_zh": "AXL 的网络研讨会 AI 技能 — 将您的 AI 转变为网络研讨会制作人和销售团队",
+          "title_en": "Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+          "title_original": "Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+          "summary": "Turn your AI into a webinar producer and sales team",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axl-2",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-02T01:07:15Z",
+          "updated_at": "2026-12-08T16:46:13Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "1b73c91117ee4bcbce584cad4b34b0ddfb7b8e90",
+          "title": "AXL 网络研讨会 AI 技能 / Webinar AI Skill by AXL",
+          "title_zh": "AXL 网络研讨会 AI 技能",
+          "title_en": "Webinar AI Skill by AXL",
+          "title_original": "Webinar AI Skill by AXL",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axl-2",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-08T16:20:22.660000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "cd9ab9554eb81d3acb42ce30d79f2e9f7ef17424",
+          "title": "AXL 的网络研讨会 AI 技能 — 将您的 AI 转变为网络研讨会制作人和销售团队 / Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+          "title_zh": "AXL 的网络研讨会 AI 技能 — 将您的 AI 转变为网络研讨会制作人和销售团队",
+          "title_en": "Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+          "title_original": "Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+          "summary": "Turn your AI into a webinar producer and sales team",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axl-2",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-02T01:07:15Z",
+          "updated_at": "2026-12-08T16:46:13Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "1b73c91117ee4bcbce584cad4b34b0ddfb7b8e90",
+          "title": "AXL 网络研讨会 AI 技能 / Webinar AI Skill by AXL",
+          "title_zh": "AXL 网络研讨会 AI 技能",
+          "title_en": "Webinar AI Skill by AXL",
+          "title_original": "Webinar AI Skill by AXL",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axl-2",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-08T16:20:22.660000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-08T16:20:22.660000Z",
+      "latest_at": "2026-12-08T16:46:13Z",
+      "primary_item": {
+        "id": "cd9ab9554eb81d3acb42ce30d79f2e9f7ef17424",
+        "title": "AXL 的网络研讨会 AI 技能 — 将您的 AI 转变为网络研讨会制作人和销售团队 / Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+        "title_zh": "AXL 的网络研讨会 AI 技能 — 将您的 AI 转变为网络研讨会制作人和销售团队",
+        "title_en": "Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+        "title_original": "Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team",
+        "summary": "Turn your AI into a webinar producer and sales team",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/axl-2",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -980,15 +1066,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.582,
+      "importance": 0.582,
+      "importance_score": 0.582,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1013,7 +1099,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -1065,15 +1151,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1099,46 +1185,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
-      "story_id": "story_7d58f3f05a2a",
-      "title": "Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道 / Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-      "url": "https://www.producthunt.com/products/socialprofiler",
-      "primary_url": "https://www.producthunt.com/products/socialprofiler",
+      "story_id": "story_aaeebae03c5b",
+      "title": "Agnost AI 的 Evals — AI 代理的自我维护评估 / Evals by Agnost AI — Self-maintaining evals for your AI agents",
+      "url": "https://www.producthunt.com/products/agnost-ai",
+      "primary_url": "https://www.producthunt.com/products/agnost-ai",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "36eba7c478b0b279f0e8bd6dfb40376adc869212",
-          "title": "Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道 / Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-          "title_zh": "Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道",
-          "title_en": "Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-          "title_original": "Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-          "summary": "Insights & icebreakers for every contact from Socialprofiler",
+          "id": "612eba42edc27464b56f4984fd524f916b57109e",
+          "title": "Agnost AI 的 Evals — AI 代理的自我维护评估 / Evals by Agnost AI — Self-maintaining evals for your AI agents",
+          "title_zh": "Agnost AI 的 Evals — AI 代理的自我维护评估",
+          "title_en": "Evals by Agnost AI — Self-maintaining evals for your AI agents",
+          "title_original": "Evals by Agnost AI — Self-maintaining evals for your AI agents",
+          "summary": "Self-maintaining evals for your AI agents",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/socialprofiler",
+          "url": "https://www.producthunt.com/products/agnost-ai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-11-30T03:57:06Z",
-          "updated_at": "2026-12-08T05:45:16Z",
+          "published_at": "2026-12-07T10:34:10Z",
+          "updated_at": "2026-12-08T16:42:05Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "b946372aa06dde2155bca399db1c1606e1087700",
-          "title": "Human Context MCP",
-          "title_zh": null,
-          "title_en": "Human Context MCP",
-          "title_original": "Human Context MCP",
+          "id": "2a6c30aecfb0eaa59783d39a4f85d0a228f8e391",
+          "title": "Agnost AI 进行评估 / Evals by Agnost AI",
+          "title_zh": "Agnost AI 进行评估",
+          "title_en": "Evals by Agnost AI",
+          "title_original": "Evals by Agnost AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/socialprofiler",
+          "url": "https://www.producthunt.com/products/agnost-ai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-07T20:51:01.752000Z",
+          "published_at": "2026-12-08T16:20:22.660000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1150,66 +1236,66 @@
       ],
       "items": [
         {
-          "id": "36eba7c478b0b279f0e8bd6dfb40376adc869212",
-          "title": "Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道 / Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-          "title_zh": "Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道",
-          "title_en": "Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-          "title_original": "Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-          "summary": "Insights & icebreakers for every contact from Socialprofiler",
+          "id": "612eba42edc27464b56f4984fd524f916b57109e",
+          "title": "Agnost AI 的 Evals — AI 代理的自我维护评估 / Evals by Agnost AI — Self-maintaining evals for your AI agents",
+          "title_zh": "Agnost AI 的 Evals — AI 代理的自我维护评估",
+          "title_en": "Evals by Agnost AI — Self-maintaining evals for your AI agents",
+          "title_original": "Evals by Agnost AI — Self-maintaining evals for your AI agents",
+          "summary": "Self-maintaining evals for your AI agents",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/socialprofiler",
+          "url": "https://www.producthunt.com/products/agnost-ai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-11-30T03:57:06Z",
-          "updated_at": "2026-12-08T05:45:16Z",
+          "published_at": "2026-12-07T10:34:10Z",
+          "updated_at": "2026-12-08T16:42:05Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "b946372aa06dde2155bca399db1c1606e1087700",
-          "title": "Human Context MCP",
-          "title_zh": null,
-          "title_en": "Human Context MCP",
-          "title_original": "Human Context MCP",
+          "id": "2a6c30aecfb0eaa59783d39a4f85d0a228f8e391",
+          "title": "Agnost AI 进行评估 / Evals by Agnost AI",
+          "title_zh": "Agnost AI 进行评估",
+          "title_en": "Evals by Agnost AI",
+          "title_original": "Evals by Agnost AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/socialprofiler",
+          "url": "https://www.producthunt.com/products/agnost-ai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-07T20:51:01.752000Z",
+          "published_at": "2026-12-08T16:20:22.660000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.579,
-      "importance": 0.579,
-      "importance_score": 0.579,
+      "score": 0.5941,
+      "importance": 0.5941,
+      "importance_score": 0.5941,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9154,
+        "recency": 0.9997,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-07T20:51:01.752000Z",
-      "latest_at": "2026-12-08T05:45:16Z",
+      "earliest_at": "2026-12-08T16:20:22.660000Z",
+      "latest_at": "2026-12-08T16:42:05Z",
       "primary_item": {
-        "id": "36eba7c478b0b279f0e8bd6dfb40376adc869212",
-        "title": "Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道 / Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-        "title_zh": "Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道",
-        "title_en": "Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-        "title_original": "Human Context MCP — Insights & icebreakers for every contact from Socialprofiler",
-        "summary": "Insights & icebreakers for every contact from Socialprofiler",
+        "id": "612eba42edc27464b56f4984fd524f916b57109e",
+        "title": "Agnost AI 的 Evals — AI 代理的自我维护评估 / Evals by Agnost AI — Self-maintaining evals for your AI agents",
+        "title_zh": "Agnost AI 的 Evals — AI 代理的自我维护评估",
+        "title_en": "Evals by Agnost AI — Self-maintaining evals for your AI agents",
+        "title_original": "Evals by Agnost AI — Self-maintaining evals for your AI agents",
+        "summary": "Self-maintaining evals for your AI agents",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/socialprofiler",
+        "url": "https://www.producthunt.com/products/agnost-ai",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1217,7 +1303,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -1302,15 +1388,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.582,
+      "importance": 0.582,
+      "importance_score": 0.582,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1335,7 +1421,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -1387,15 +1473,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1421,164 +1507,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
-      "story_id": "story_28aa8639bcbb",
-      "title": "Gemini 4 Live & Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译 / Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "primary_url": "https://www.producthunt.com/products/gemini-6",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "526fffc11b98c1b79709a5c8ec9c0c5e41cf5cf9",
-          "title": "Gemini 4 Live & Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译 / Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-          "title_zh": "Gemini 4 Live & Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译",
-          "title_en": "Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-          "title_original": "Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-          "summary": "Faster live voice AI and speech translation in 70+ languages",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-02T17:19:12Z",
-          "updated_at": "2026-12-08T05:40:53Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "e37c1631a3c276416a068ab95fdb2c4f70598b6e",
-          "title": "Gemini 4 实时和实时翻译 / Gemini 4 Live & Live Translate",
-          "title_zh": "Gemini 4 实时和实时翻译",
-          "title_en": "Gemini 4 Live & Live Translate",
-          "title_original": "Gemini 4 Live & Live Translate",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T20:51:01.752000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "526fffc11b98c1b79709a5c8ec9c0c5e41cf5cf9",
-          "title": "Gemini 4 Live & Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译 / Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-          "title_zh": "Gemini 4 Live & Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译",
-          "title_en": "Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-          "title_original": "Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-          "summary": "Faster live voice AI and speech translation in 70+ languages",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-02T17:19:12Z",
-          "updated_at": "2026-12-08T05:40:53Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "e37c1631a3c276416a068ab95fdb2c4f70598b6e",
-          "title": "Gemini 4 实时和实时翻译 / Gemini 4 Live & Live Translate",
-          "title_zh": "Gemini 4 实时和实时翻译",
-          "title_en": "Gemini 4 Live & Live Translate",
-          "title_original": "Gemini 4 Live & Live Translate",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T20:51:01.752000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5788,
-      "importance": 0.5788,
-      "importance_score": 0.5788,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9145,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T20:51:01.752000Z",
-      "latest_at": "2026-12-08T05:40:53Z",
-      "primary_item": {
-        "id": "526fffc11b98c1b79709a5c8ec9c0c5e41cf5cf9",
-        "title": "Gemini 4 Live & Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译 / Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-        "title_zh": "Gemini 4 Live & Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译",
-        "title_en": "Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-        "title_original": "Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages",
-        "summary": "Faster live voice AI and speech translation in 70+ languages",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/gemini-6",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
-      }
-    },
-    {
-      "story_id": "story_5cb256ecd942",
-      "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "primary_url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "story_id": "story_c24c87038d0b",
+      "title": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额 / Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "primary_url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
-          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-          "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
-          "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
-          "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "id": "49bac05894e274731a6b19fae75b28ad89a3ac2f",
+          "title": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额 / Anthropic makes first payment in record £1.1B settlement",
+          "title_zh": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额",
+          "title_en": "Anthropic makes first payment in record £1.1B settlement",
+          "title_original": "Anthropic makes first payment in record £1.1B settlement",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+          "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-08T07:00:38Z",
+          "published_at": "2026-12-08T15:34:23Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "7cc5fd5a9079ea8f4421354cacc663d789568783",
-          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-          "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
-          "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
-          "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "id": "13be9ae783c108a95c2e8b36aef1facacbc382a3",
+          "title": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额 / Anthropic makes first payment in record £1.1B settlement",
+          "title_zh": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额",
+          "title_en": "Anthropic makes first payment in record £1.1B settlement",
+          "title_original": "Anthropic makes first payment in record £1.1B settlement",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50805124",
+          "url": "https://news.ycombinator.com/item?id=50809692",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-08T07:00:38Z",
+          "published_at": "2026-12-08T15:34:23Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1590,66 +1558,66 @@
       ],
       "items": [
         {
-          "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
-          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-          "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
-          "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
-          "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "id": "49bac05894e274731a6b19fae75b28ad89a3ac2f",
+          "title": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额 / Anthropic makes first payment in record £1.1B settlement",
+          "title_zh": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额",
+          "title_en": "Anthropic makes first payment in record £1.1B settlement",
+          "title_original": "Anthropic makes first payment in record £1.1B settlement",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+          "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-08T07:00:38Z",
+          "published_at": "2026-12-08T15:34:23Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "7cc5fd5a9079ea8f4421354cacc663d789568783",
-          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-          "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
-          "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
-          "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "id": "13be9ae783c108a95c2e8b36aef1facacbc382a3",
+          "title": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额 / Anthropic makes first payment in record £1.1B settlement",
+          "title_zh": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额",
+          "title_en": "Anthropic makes first payment in record £1.1B settlement",
+          "title_original": "Anthropic makes first payment in record £1.1B settlement",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50805124",
+          "url": "https://news.ycombinator.com/item?id=50809692",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-08T07:00:38Z",
+          "published_at": "2026-12-08T15:34:23Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5336,
-      "importance": 0.5336,
-      "importance_score": 0.5336,
+      "score": 0.5428,
+      "importance": 0.5428,
+      "importance_score": 0.5428,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9322,
+        "recency": 0.9835,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-08T07:00:38Z",
-      "latest_at": "2026-12-08T07:00:38Z",
+      "earliest_at": "2026-12-08T15:34:23Z",
+      "latest_at": "2026-12-08T15:34:23Z",
       "primary_item": {
-        "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
-        "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-        "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
-        "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
-        "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
+        "id": "49bac05894e274731a6b19fae75b28ad89a3ac2f",
+        "title": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额 / Anthropic makes first payment in record £1.1B settlement",
+        "title_zh": "Anthropic 首次支付 1.1B 英镑创纪录的和解金额",
+        "title_en": "Anthropic makes first payment in record £1.1B settlement",
+        "title_original": "Anthropic makes first payment in record £1.1B settlement",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+        "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -1657,158 +1625,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
-      "story_id": "story_e72cdab5e984",
-      "title": "文化扁平化进入人工智能时代",
-      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "primary_url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "source": "www.newyorker.com",
-      "source_name": "Buzzing",
+      "story_id": "story_e6a235db22c9",
+      "title": "AdFusion AI — 对您的广告和分析进行免费 AI 审核 / AdFusion AI — Free AI audit of your ads and analytics",
+      "url": "https://www.producthunt.com/products/adfusion-ai",
+      "primary_url": "https://www.producthunt.com/products/adfusion-ai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "0c8305943d78ef0c76a2e8e4621024d54fae96e2",
-          "title": "文化扁平化进入人工智能时代",
-          "title_zh": "文化扁平化进入人工智能时代",
-          "title_en": null,
-          "title_original": "文化扁平化进入人工智能时代",
-          "summary": null,
+          "id": "f58400d5cc6431c5b946b7f180b8f7974860a261",
+          "title": "AdFusion AI — 对您的广告和分析进行免费 AI 审核 / AdFusion AI — Free AI audit of your ads and analytics",
+          "title_zh": "AdFusion AI — 对您的广告和分析进行免费 AI 审核",
+          "title_en": "AdFusion AI — Free AI audit of your ads and analytics",
+          "title_original": "AdFusion AI — Free AI audit of your ads and analytics",
+          "summary": "Free AI audit of your ads and analytics",
           "recommend_reason_zh": null,
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "www.newyorker.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T17:17:53.762000Z",
-          "updated_at": null,
-          "recency_basis": null
+          "url": "https://www.producthunt.com/products/adfusion-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-06T09:13:15Z",
+          "updated_at": "2026-12-08T16:09:47Z",
+          "recency_basis": "updated_at"
         },
         {
-          "id": "5feef62c2af290b2a1d26c1f7fc5aa707457024b",
-          "title": "文化扁平化进入人工智能时代 / The Flattening of Culture Enters the A.I. Era",
-          "title_zh": "文化扁平化进入人工智能时代",
-          "title_en": "The Flattening of Culture Enters the A.I. Era",
-          "title_original": "The Flattening of Culture Enters the A.I. Era",
+          "id": "efdca8afab8d1d445fabec87c4bdf10dbd2a743f",
+          "title": "AdFusion AI",
+          "title_zh": null,
+          "title_en": "AdFusion AI",
+          "title_original": "AdFusion AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T13:37:15Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c9f8cc74491d849d640bae4d87d29d3ba33e53ae",
-          "title": "文化扁平化进入人工智能时代时代 / The Flattening of Culture Enters the A.I. Era",
-          "title_zh": "文化扁平化进入人工智能时代时代",
-          "title_en": "The Flattening of Culture Enters the A.I. Era",
-          "title_original": "The Flattening of Culture Enters the A.I. Era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50795092",
-          "source": "hackernews",
+          "url": "https://www.producthunt.com/products/adfusion-ai",
+          "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-07T13:37:15Z",
+          "published_at": "2026-12-08T16:20:22.660000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.newyorker.com"
+        "Product Hunt",
+        "producthunt"
       ],
       "items": [
         {
-          "id": "0c8305943d78ef0c76a2e8e4621024d54fae96e2",
-          "title": "文化扁平化进入人工智能时代",
-          "title_zh": "文化扁平化进入人工智能时代",
-          "title_en": null,
-          "title_original": "文化扁平化进入人工智能时代",
-          "summary": null,
+          "id": "f58400d5cc6431c5b946b7f180b8f7974860a261",
+          "title": "AdFusion AI — 对您的广告和分析进行免费 AI 审核 / AdFusion AI — Free AI audit of your ads and analytics",
+          "title_zh": "AdFusion AI — 对您的广告和分析进行免费 AI 审核",
+          "title_en": "AdFusion AI — Free AI audit of your ads and analytics",
+          "title_original": "AdFusion AI — Free AI audit of your ads and analytics",
+          "summary": "Free AI audit of your ads and analytics",
           "recommend_reason_zh": null,
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "www.newyorker.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T17:17:53.762000Z",
-          "updated_at": null,
-          "recency_basis": null
+          "url": "https://www.producthunt.com/products/adfusion-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-06T09:13:15Z",
+          "updated_at": "2026-12-08T16:09:47Z",
+          "recency_basis": "updated_at"
         },
         {
-          "id": "5feef62c2af290b2a1d26c1f7fc5aa707457024b",
-          "title": "文化扁平化进入人工智能时代 / The Flattening of Culture Enters the A.I. Era",
-          "title_zh": "文化扁平化进入人工智能时代",
-          "title_en": "The Flattening of Culture Enters the A.I. Era",
-          "title_original": "The Flattening of Culture Enters the A.I. Era",
+          "id": "efdca8afab8d1d445fabec87c4bdf10dbd2a743f",
+          "title": "AdFusion AI",
+          "title_zh": null,
+          "title_en": "AdFusion AI",
+          "title_original": "AdFusion AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T13:37:15Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c9f8cc74491d849d640bae4d87d29d3ba33e53ae",
-          "title": "文化扁平化进入人工智能时代时代 / The Flattening of Culture Enters the A.I. Era",
-          "title_zh": "文化扁平化进入人工智能时代时代",
-          "title_en": "The Flattening of Culture Enters the A.I. Era",
-          "title_original": "The Flattening of Culture Enters the A.I. Era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50795092",
-          "source": "hackernews",
+          "url": "https://www.producthunt.com/products/adfusion-ai",
+          "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-07T13:37:15Z",
+          "published_at": "2026-12-08T16:20:22.660000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5285,
-      "importance": 0.5285,
-      "importance_score": 0.5285,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5927,
+      "importance": 0.5927,
+      "importance_score": 0.5927,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.32,
+        "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7647,
-        "story_heat": 0.5
+        "recency": 0.9919,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-07T13:37:15Z",
-      "latest_at": "2026-12-07T17:17:53.762000Z",
+      "earliest_at": "2026-12-08T16:09:47Z",
+      "latest_at": "2026-12-08T16:20:22.660000Z",
       "primary_item": {
-        "id": "0c8305943d78ef0c76a2e8e4621024d54fae96e2",
-        "title": "文化扁平化进入人工智能时代",
-        "title_zh": "文化扁平化进入人工智能时代",
-        "title_en": null,
-        "title_original": "文化扁平化进入人工智能时代",
-        "summary": null,
+        "id": "f58400d5cc6431c5b946b7f180b8f7974860a261",
+        "title": "AdFusion AI — 对您的广告和分析进行免费 AI 审核 / AdFusion AI — Free AI audit of your ads and analytics",
+        "title_zh": "AdFusion AI — 对您的广告和分析进行免费 AI 审核",
+        "title_en": "AdFusion AI — Free AI audit of your ads and analytics",
+        "title_original": "AdFusion AI — Free AI audit of your ads and analytics",
+        "summary": "Free AI audit of your ads and analytics",
         "recommend_reason_zh": null,
-        "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-        "source": "www.newyorker.com",
-        "source_name": "Buzzing"
+        "url": "https://www.producthunt.com/products/adfusion-ai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -1860,15 +1795,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7554,
+      "importance": 0.7554,
+      "importance_score": 0.7554,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9323,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1894,7 +1829,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     },
     {
@@ -1979,15 +1914,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5177,
-      "importance": 0.5177,
-      "importance_score": 0.5177,
+      "score": 0.5075,
+      "importance": 0.5075,
+      "importance_score": 0.5075,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8441,
+        "recency": 0.787,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2012,7 +1947,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T11:56:12.996775Z"
+        "scored_at": "2026-12-08T16:47:12.407170Z"
       }
     }
   ]

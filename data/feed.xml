@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 11:52:20 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:43:25 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise</title>
+<link>https://openai.com/index/millennium-expands-openai-access</link>
+<guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+</item>
 <item>
 <title>集线器上的后量子 SSH / Post-quantum SSH on the Hub</title>
 <link>https://huggingface.co/blog/ssh-post-quantum</link>
@@ -72,20 +80,20 @@
 <pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼 / OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
-<link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</guid>
-<description>TechCrunch AI</description>
-<category>值得关注</category>
-<pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
-</item>
-<item>
 <title>四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元</title>
 <link>https://www.aibase.com/news/32777</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32777</guid>
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
+</item>
+<item>
+<title>AXL 的网络研讨会 AI 技能 — 将您的 AI 转变为网络研讨会制作人和销售团队 / Webinar AI Skill by AXL — Turn your AI into a webinar producer and sales team</title>
+<link>https://www.producthunt.com/products/axl-2</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/axl-2</guid>
+<description>Turn your AI into a webinar producer and sales team（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Tue, 08 Dec 2026 16:46:13 +0000</pubDate>
 </item>
 <item>
 <title>jackwener/OpenCLI — Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</title>
@@ -104,12 +112,12 @@
 <pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道 / Human Context MCP — Insights &amp; icebreakers for every contact from Socialprofiler</title>
-<link>https://www.producthunt.com/products/socialprofiler</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/socialprofiler</guid>
-<description>Insights &amp; icebreakers for every contact from Socialprofiler（Product Hunt）</description>
+<title>Agnost AI 的 Evals — AI 代理的自我维护评估 / Evals by Agnost AI — Self-maintaining evals for your AI agents</title>
+<link>https://www.producthunt.com/products/agnost-ai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/agnost-ai</guid>
+<description>Self-maintaining evals for your AI agents（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Tue, 08 Dec 2026 05:45:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 16:42:05 +0000</pubDate>
 </item>
 <item>
 <title>rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。 / rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.</title>
@@ -128,28 +136,20 @@
 <pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>Gemini 4 Live &amp; Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译 / Gemini 4 Live &amp; Live Translate — Faster live voice AI and speech translation in 70+ languages</title>
-<link>https://www.producthunt.com/products/gemini-6</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
-<description>Faster live voice AI and speech translation in 70+ languages（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Tue, 08 Dec 2026 05:40:53 +0000</pubDate>
-</item>
-<item>
-<title>Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)</title>
-<link>https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</link>
-<guid isPermaLink="true">https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</guid>
+<title>Anthropic 首次支付 1.1B 英镑创纪录的和解金额 / Anthropic makes first payment in record £1.1B settlement</title>
+<link>https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</link>
+<guid isPermaLink="true">https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</guid>
 <description>Hacker News</description>
 <category>值得关注</category>
-<pubDate>Tue, 08 Dec 2026 07:00:38 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 15:34:23 +0000</pubDate>
 </item>
 <item>
-<title>文化扁平化进入人工智能时代</title>
-<link>https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</link>
-<guid isPermaLink="true">https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</guid>
-<description>www.newyorker.com</description>
-<category>多源热议</category>
-<pubDate>Mon, 07 Dec 2026 17:17:53 +0000</pubDate>
+<title>AdFusion AI — 对您的广告和分析进行免费 AI 审核 / AdFusion AI — Free AI audit of your ads and analytics</title>
+<link>https://www.producthunt.com/products/adfusion-ai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/adfusion-ai</guid>
+<description>Free AI audit of your ads and analytics（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Tue, 08 Dec 2026 16:20:22 +0000</pubDate>
 </item>
 <item>
 <title>消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务</title>
