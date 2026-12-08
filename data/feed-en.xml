@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 20:47:28 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:31:33 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Join Google and Kaggle’s new AI Evaluation Intensive</title>
@@ -22,14 +22,6 @@
 <description>Copilot Fusion: #1 among coding agents, at one-third the cost (GitHub AI &amp; ML)</description>
 <category>Official update</category>
 <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
-</item>
-<item>
-<title>Harness Adapters for All, Now!</title>
-<link>https://huggingface.co/blog/harness-adapters-for-all</link>
-<guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
-<description>Harness Adapters for All, Now! (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>AI 新云厂商支出预期砍四成，数据中心扩建遇融资审批重压</title>
@@ -96,20 +88,20 @@
 <pubDate>Mon, 07 Dec 2026 15:47:28 +0000</pubDate>
 </item>
 <item>
+<title>Gemini 4 Live &amp; Live Translate — Faster live voice AI and speech translation in 70+ languages</title>
+<link>https://www.producthunt.com/products/gemini-6</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
+<description>Faster live voice AI and speech translation in 70+ languages (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 08 Dec 2026 00:25:59 +0000</pubDate>
+</item>
+<item>
 <title>ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents</title>
 <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
 <guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
 <description>Chrome DevTools for coding agents (GitHub Trending)</description>
 <category>Worth watching</category>
 <pubDate>Mon, 07 Dec 2026 20:47:28 +0000</pubDate>
-</item>
-<item>
-<title>Gemini 4 Live &amp; Live Translate — Faster live voice AI and speech translation in 70+ languages</title>
-<link>https://www.producthunt.com/products/gemini-6</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
-<description>Faster live voice AI and speech translation in 70+ languages (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 07 Dec 2026 20:51:01 +0000</pubDate>
 </item>
 <item>
 <title>李开复:中国 AI 将凭借低成本优势实现大规模普及</title>
@@ -125,7 +117,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/socialprofiler</guid>
 <description>Insights &amp; icebreakers for every contact from Socialprofiler (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Mon, 07 Dec 2026 20:51:01 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 23:46:12 +0000</pubDate>
 </item>
 <item>
 <title>文化扁平化进入人工智能时代</title>
@@ -136,6 +128,22 @@
 <pubDate>Mon, 07 Dec 2026 17:17:53 +0000</pubDate>
 </item>
 <item>
+<title>Ask HN: AI“技能”是否无关紧要？</title>
+<link>https://news.ycombinator.com/item?id=50796504</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50796504</guid>
+<description>Ask HN: AI“技能”是否无关紧要？ (news.ycombinator.com)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 23:41:28 +0000</pubDate>
+</item>
+<item>
+<title>纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”</title>
+<link>https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology</link>
+<guid isPermaLink="true">https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology</guid>
+<description>纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场” (www.thecityreporter.nyc)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 21:17:42 +0000</pubDate>
+</item>
+<item>
 <title>OpenAI 首尔圣水洞开快闪店，AI 代理 Dots 切入韩流购物日常</title>
 <link>https://www.aibase.com/news/32738</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32738</guid>
@@ -144,28 +152,20 @@
 <pubDate>Mon, 07 Dec 2026 14:47:28 +0000</pubDate>
 </item>
 <item>
+<title>Xtensio for Claude and ChatGPT — AI researches, writes, designs. Team edits. Client says yes.</title>
+<link>https://www.producthunt.com/products/xtensio</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/xtensio</guid>
+<description>AI researches, writes, designs. Team edits. Client says yes. (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 22:54:53 +0000</pubDate>
+</item>
+<item>
 <title>Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300</title>
 <link>https://www.doubleai.com/research/gb300-speed-on-b200-hardware</link>
 <guid isPermaLink="true">https://www.doubleai.com/research/gb300-speed-on-b200-hardware</guid>
 <description>Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300 (www.doubleai.com)</description>
 <category>Worth watching</category>
 <pubDate>Mon, 07 Dec 2026 17:49:32 +0000</pubDate>
-</item>
-<item>
-<title>Xtensio for Claude and ChatGPT — AI researches, writes, designs. Team edits. Client says yes.</title>
-<link>https://www.producthunt.com/products/xtensio</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/xtensio</guid>
-<description>AI researches, writes, designs. Team edits. Client says yes. (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 07 Dec 2026 20:51:01 +0000</pubDate>
-</item>
-<item>
-<title>AI 数学是什么样的：一窥次 n log n 乘法算法</title>
-<link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
-<guid isPermaLink="true">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
-<description>AI 数学是什么样的：一窥次 n log n 乘法算法 (vitalik.eth.limo)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 07 Dec 2026 14:05:41 +0000</pubDate>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:51:11.338594Z",
+  "generated_at": "2026-12-08T00:35:13.880277Z",
   "date": "2026-12-08",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-07T20:47:28.788078Z"
+      "observed_at": "2026-12-08T00:31:33.683324Z"
     },
     {
-      "id": "project_26d8406a70f7",
-      "project_name": "HelpRange",
-      "url": "https://www.producthunt.com/products/helprange",
-      "summary": "Let buyers ask their own AI about your data room",
+      "id": "project_eb66c34e41d9",
+      "project_name": "Gemini 4 Live & Live Translate",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "summary": "Faster live voice AI and speech translation in 70+ languages",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Let buyers ask their own AI about your data room」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Let buyers ask their own AI about your data room\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-06T09:09:23Z",
-      "updated_at": "2026-12-07T20:49:19Z",
+      "recommend_reason_zh": "体验它主打的「Faster live voice AI and speech translation in 70+ languages」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Faster live voice AI and speech translation in 70+ languages\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-02T17:19:12Z",
+      "updated_at": "2026-12-08T00:25:59Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-07T20:51:03.437769Z"
+      "observed_at": "2026-12-08T00:35:05.134775Z"
     },
     {
       "id": "project_d41cb98c070c",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-07T20:47:28.788078Z"
+      "observed_at": "2026-12-08T00:31:33.683324Z"
     },
     {
-      "id": "project_9c8d5d99ec6e",
-      "project_name": "Motn 2.0",
-      "url": "https://www.producthunt.com/products/motn-ai",
-      "summary": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+      "id": "project_2116126849a2",
+      "project_name": "HippO",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "summary": "Your workstation's AI coding agents, in your pocket",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Make video ads in Claude & ChatGPT, edit them on a canvas」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Make video ads in Claude & ChatGPT, edit them on a canvas\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-06T02:20:33Z",
-      "updated_at": "2026-12-07T20:46:48Z",
+      "recommend_reason_zh": "体验它主打的「Your workstation's AI coding agents, in your pocket」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Your workstation's AI coding agents, in your pocket\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-07T06:03:43Z",
+      "updated_at": "2026-12-07T22:36:38Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-07T20:51:03.437769Z"
+      "observed_at": "2026-12-08T00:35:05.134775Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 16,
-      "duration_ms": 1496,
+      "duration_ms": 1460,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 122,
+      "duration_ms": 184,
       "error": null
     }
   ]
