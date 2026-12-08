@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 05:42:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 11:52:20 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>Post-quantum SSH on the Hub</title>
+<link>https://huggingface.co/blog/ssh-post-quantum</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ssh-post-quantum</guid>
+<description>Post-quantum SSH on the Hub (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Join Google and Kaggle’s new AI Evaluation Intensive</title>
 <link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</link>
@@ -24,44 +32,44 @@
 <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
 </item>
 <item>
-<title>150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文</title>
-<link>https://www.aibase.com/news/32753</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32753</guid>
-<description>150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文 (AIbase)</description>
+<title>Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现</title>
+<link>https://www.aibase.com/news/32768</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32768</guid>
+<description>Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据</title>
-<link>https://www.aibase.com/news/32752</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32752</guid>
-<description>AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据 (AIbase)</description>
+<title>Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配</title>
+<link>https://www.aibase.com/news/32766</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32766</guid>
+<description>Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩</title>
-<link>https://www.aibase.com/news/32750</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32750</guid>
-<description>AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩 (AIbase)</description>
+<title>Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改</title>
+<link>https://www.aibase.com/news/32772</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32772</guid>
+<description>Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本</title>
-<link>https://www.aibase.com/news/32756</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32756</guid>
-<description>MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本 (AIbase)</description>
+<title>Suno 拟推“含人量”标识，区分 AI 辅助与一键生成</title>
+<link>https://www.aibase.com/news/32770</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32770</guid>
+<description>Suno 拟推“含人量”标识，区分 AI 辅助与一键生成 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI请求驳回校园枪击案诉讼，称无义务向警方报告ChatGPT用户行为</title>
-<link>https://www.aibase.com/news/32748</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32748</guid>
-<description>OpenAI请求驳回校园枪击案诉讼，称无义务向警方报告ChatGPT用户行为 (AIbase)</description>
+<title>冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造</title>
+<link>https://www.aibase.com/news/32773</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32773</guid>
+<description>冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
@@ -72,12 +80,28 @@
 <pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
 </item>
 <item>
-<title>Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度</title>
-<link>https://www.aibase.com/news/32754</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32754</guid>
-<description>Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度 (AIbase)</description>
+<title>四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元</title>
+<link>https://www.aibase.com/news/32777</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32777</guid>
+<description>四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
+</item>
+<item>
+<title>jackwener/OpenCLI — Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</title>
+<link>https://github.com/jackwener/OpenCLI</link>
+<guid isPermaLink="true">https://github.com/jackwener/OpenCLI</guid>
+<description>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
+</item>
+<item>
+<title>开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉</title>
+<link>https://www.aibase.com/news/32769</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32769</guid>
+<description>开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
 <title>Human Context MCP — Insights &amp; icebreakers for every contact from Socialprofiler</title>
@@ -88,20 +112,20 @@
 <pubDate>Tue, 08 Dec 2026 05:45:16 +0000</pubDate>
 </item>
 <item>
-<title>半年未手写代码成常态?段永平:Claude已包揽99%编码工作</title>
-<link>https://www.aibase.com/news/32759</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32759</guid>
-<description>半年未手写代码成常态?段永平:Claude已包揽99%编码工作 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<title>rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.</title>
+<link>https://github.com/rohitg00/ai-engineering-from-scratch</link>
+<guid isPermaLink="true">https://github.com/rohitg00/ai-engineering-from-scratch</guid>
+<description>Learn AI Engineering! Learn it. Build it. Ship it for others. (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents</title>
-<link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
-<guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
-<description>Chrome DevTools for coding agents (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 07 Dec 2026 20:47:28 +0000</pubDate>
+<title>微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力</title>
+<link>https://www.aibase.com/news/32776</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32776</guid>
+<description>微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
 <title>Gemini 4 Live &amp; Live Translate — Faster live voice AI and speech translation in 70+ languages</title>
@@ -112,12 +136,12 @@
 <pubDate>Tue, 08 Dec 2026 05:40:53 +0000</pubDate>
 </item>
 <item>
-<title>单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元</title>
-<link>https://www.aibase.com/news/32755</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32755</guid>
-<description>单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<title>Zeit AI (YC S24) is hiring a product engineer (London)</title>
+<link>https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</link>
+<guid isPermaLink="true">https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</guid>
+<description>Zeit AI (YC S24) is hiring a product engineer (London) (Hacker News)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 08 Dec 2026 07:00:38 +0000</pubDate>
 </item>
 <item>
 <title>文化扁平化进入人工智能时代</title>
@@ -128,44 +152,20 @@
 <pubDate>Mon, 07 Dec 2026 17:17:53 +0000</pubDate>
 </item>
 <item>
-<title>Xtensio for Claude and ChatGPT — AI researches, writes, designs. Team edits. Client says yes.</title>
-<link>https://www.producthunt.com/products/xtensio</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/xtensio</guid>
-<description>AI researches, writes, designs. Team edits. Client says yes. (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 08 Dec 2026 05:02:19 +0000</pubDate>
+<title>消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务</title>
+<link>https://www.aibase.com/news/32771</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32771</guid>
+<description>消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
 <title>AI circular financing, mapped: is there an AI bubble?</title>
-<link>https://news.ycombinator.com/item?id=50802529</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50802529</guid>
-<description>AI circular financing, mapped: is there an AI bubble? (hackernews)</description>
+<link>https://ai-circular-economy.com</link>
+<guid isPermaLink="true">https://ai-circular-economy.com</guid>
+<description>AI circular financing, mapped: is there an AI bubble?</description>
 <category>Worth watching</category>
 <pubDate>Tue, 08 Dec 2026 00:08:07 +0000</pubDate>
-</item>
-<item>
-<title>Ask HN: AI“技能”是否无关紧要？</title>
-<link>https://news.ycombinator.com/item?id=50796504</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50796504</guid>
-<description>Ask HN: AI“技能”是否无关紧要？ (news.ycombinator.com)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 07 Dec 2026 23:41:28 +0000</pubDate>
-</item>
-<item>
-<title>Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</title>
-<link>https://getfrostbyte.dev/?via=hn</link>
-<guid isPermaLink="true">https://getfrostbyte.dev/?via=hn</guid>
-<description>Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 07 Dec 2026 23:38:36 +0000</pubDate>
-</item>
-<item>
-<title>字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态</title>
-<link>https://www.aibase.com/news/32760</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32760</guid>
-<description>字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
 </item>
 </channel>
 </rss>

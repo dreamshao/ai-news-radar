@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 05:42:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 11:52:20 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>集线器上的后量子 SSH / Post-quantum SSH on the Hub</title>
+<link>https://huggingface.co/blog/ssh-post-quantum</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ssh-post-quantum</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>加入 Google 和 Kaggle 的新人工智能评估强化课程 / Join Google and Kaggle’s new AI Evaluation Intensive</title>
 <link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</link>
@@ -24,44 +32,44 @@
 <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
 </item>
 <item>
-<title>150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文</title>
-<link>https://www.aibase.com/news/32753</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32753</guid>
+<title>Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现</title>
+<link>https://www.aibase.com/news/32768</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32768</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据</title>
-<link>https://www.aibase.com/news/32752</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32752</guid>
+<title>Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配</title>
+<link>https://www.aibase.com/news/32766</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32766</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩</title>
-<link>https://www.aibase.com/news/32750</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32750</guid>
+<title>Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改</title>
+<link>https://www.aibase.com/news/32772</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32772</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本</title>
-<link>https://www.aibase.com/news/32756</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32756</guid>
+<title>Suno 拟推“含人量”标识，区分 AI 辅助与一键生成</title>
+<link>https://www.aibase.com/news/32770</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32770</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI请求驳回校园枪击案诉讼，称无义务向警方报告ChatGPT用户行为</title>
-<link>https://www.aibase.com/news/32748</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32748</guid>
+<title>冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造</title>
+<link>https://www.aibase.com/news/32773</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32773</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
 <title>由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼 / OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
@@ -72,12 +80,28 @@
 <pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
 </item>
 <item>
-<title>Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度</title>
-<link>https://www.aibase.com/news/32754</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32754</guid>
+<title>四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元</title>
+<link>https://www.aibase.com/news/32777</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32777</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
+</item>
+<item>
+<title>jackwener/OpenCLI — Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</title>
+<link>https://github.com/jackwener/OpenCLI</link>
+<guid isPermaLink="true">https://github.com/jackwener/OpenCLI</guid>
+<description>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.（GitHub Trending）</description>
+<category>值得关注</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
+</item>
+<item>
+<title>开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉</title>
+<link>https://www.aibase.com/news/32769</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32769</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
 <title>Human Context MCP — Socialprofiler 为每一次联系提供的见解和破冰之道 / Human Context MCP — Insights &amp; icebreakers for every contact from Socialprofiler</title>
@@ -88,20 +112,20 @@
 <pubDate>Tue, 08 Dec 2026 05:45:16 +0000</pubDate>
 </item>
 <item>
-<title>半年未手写代码成常态?段永平:Claude已包揽99%编码工作</title>
-<link>https://www.aibase.com/news/32759</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32759</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<title>rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。 / rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.</title>
+<link>https://github.com/rohitg00/ai-engineering-from-scratch</link>
+<guid isPermaLink="true">https://github.com/rohitg00/ai-engineering-from-scratch</guid>
+<description>Learn AI Engineering! Learn it. Build it. Ship it for others.（GitHub Trending）</description>
+<category>值得关注</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
-<title>ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools / ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents</title>
-<link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
-<guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
-<description>Chrome DevTools for coding agents（GitHub Trending）</description>
-<category>值得关注</category>
-<pubDate>Mon, 07 Dec 2026 20:47:28 +0000</pubDate>
+<title>微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力</title>
+<link>https://www.aibase.com/news/32776</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32776</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
 <title>Gemini 4 Live &amp; Live Translate — 更快的实时语音 AI 和 70 多种语言的语音翻译 / Gemini 4 Live &amp; Live Translate — Faster live voice AI and speech translation in 70+ languages</title>
@@ -112,12 +136,12 @@
 <pubDate>Tue, 08 Dec 2026 05:40:53 +0000</pubDate>
 </item>
 <item>
-<title>单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元</title>
-<link>https://www.aibase.com/news/32755</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32755</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
+<title>Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)</title>
+<link>https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</link>
+<guid isPermaLink="true">https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</guid>
+<description>Hacker News</description>
+<category>值得关注</category>
+<pubDate>Tue, 08 Dec 2026 07:00:38 +0000</pubDate>
 </item>
 <item>
 <title>文化扁平化进入人工智能时代</title>
@@ -128,44 +152,20 @@
 <pubDate>Mon, 07 Dec 2026 17:17:53 +0000</pubDate>
 </item>
 <item>
-<title>Xtensio for Claude 和 ChatGPT — 人工智能研究、写作、设计。团队编辑。客户说是的。 / Xtensio for Claude and ChatGPT — AI researches, writes, designs. Team edits. Client says yes.</title>
-<link>https://www.producthunt.com/products/xtensio</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/xtensio</guid>
-<description>AI researches, writes, designs. Team edits. Client says yes.（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Tue, 08 Dec 2026 05:02:19 +0000</pubDate>
+<title>消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务</title>
+<link>https://www.aibase.com/news/32771</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32771</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Tue, 08 Dec 2026 11:52:20 +0000</pubDate>
 </item>
 <item>
 <title>AI循环融资映射：AI存在泡沫吗？ / AI circular financing, mapped: is there an AI bubble?</title>
-<link>https://news.ycombinator.com/item?id=50802529</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50802529</guid>
-<description>hackernews</description>
+<link>https://ai-circular-economy.com</link>
+<guid isPermaLink="true">https://ai-circular-economy.com</guid>
+<description>Hacker News · 24h最热</description>
 <category>值得关注</category>
 <pubDate>Tue, 08 Dec 2026 00:08:07 +0000</pubDate>
-</item>
-<item>
-<title>Ask HN: AI“技能”是否无关紧要？</title>
-<link>https://news.ycombinator.com/item?id=50796504</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50796504</guid>
-<description>news.ycombinator.com</description>
-<category>值得关注</category>
-<pubDate>Mon, 07 Dec 2026 23:41:28 +0000</pubDate>
-</item>
-<item>
-<title>Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</title>
-<link>https://getfrostbyte.dev/?via=hn</link>
-<guid isPermaLink="true">https://getfrostbyte.dev/?via=hn</guid>
-<description>Hacker News</description>
-<category>值得关注</category>
-<pubDate>Mon, 07 Dec 2026 23:38:36 +0000</pubDate>
-</item>
-<item>
-<title>字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态</title>
-<link>https://www.aibase.com/news/32760</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32760</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 05:42:16 +0000</pubDate>
 </item>
 </channel>
 </rss>
