@@ -5,159 +5,159 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 12:47:48 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 01:31:15 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
-<title>Codex CLI 0.175.0</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>Codex CLI 0.175.0 (OpenAI Codex Changelog)</description>
+<title>Try your Google AI Ultra plan in eligible coding agents</title>
+<link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</guid>
+<description>Try your Google AI Ultra plan in eligible coding agents (Google AI Blog)</description>
 <category>Official update</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 22:38:06 +0000</pubDate>
 </item>
 <item>
-<title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-<link>https://huggingface.co/blog/allenai/specter3</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
-<description>SPECTER3: Embeddings for scientific search and patent retrieval (Hugging Face Blog)</description>
+<title>Severity filters for GitHub Copilot code review</title>
+<link>https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga</guid>
+<description>Severity filters for GitHub Copilot code review (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 22:36:10 +0000</pubDate>
 </item>
 <item>
-<title>Dependabot self-hosted runners will require Docker 23+</title>
-<link>https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</guid>
-<description>Dependabot self-hosted runners will require Docker 23+ (GitHub Changelog)</description>
+<title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+<link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
+<guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+<description>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 22:21:55 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
 </item>
 <item>
-<title>Scaling a coordinated response to critical vulnerabilities</title>
-<link>https://openai.com/index/vulnerability-response-with-ai</link>
-<guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
-<description>Scaling a coordinated response to critical vulnerabilities (OpenAI News)</description>
+<title>How much water and electricity does AI use?</title>
+<link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+<guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
+<description>How much water and electricity does AI use? (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 23:40:33 +0000</pubDate>
 </item>
 <item>
-<title>Secure your repository in two minutes with gh secure</title>
-<link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure</link>
-<guid isPermaLink="true">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure</guid>
-<description>Secure your repository in two minutes with gh secure (GitHub AI &amp; ML)</description>
+<title>Creative coding from algoraves to quantum computing</title>
+<link>https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing</guid>
+<description>Creative coding from algoraves to quantum computing (GitHub AI &amp; ML)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 18:29:37 +0000</pubDate>
 </item>
 <item>
-<title>Create and edit images in Search with Nano Banana 3, our best image model yet.</title>
-<link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search</link>
-<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/nano-banana-3-search</guid>
-<description>Create and edit images in Search with Nano Banana 3, our best image model yet. (Google AI Blog)</description>
+<title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
+<link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+<description>Agents That Wake Up: How CUGA Listens, Acts and Reports Back (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:04:49 +0000</pubDate>
 </item>
 <item>
-<title>Nano Banana 3 brings precise creative control to your images</title>
-<link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</link>
-<guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</guid>
-<description>Nano Banana 3 brings precise creative control to your images (Google DeepMind)</description>
+<title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
+<link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+<guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
+<description>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Dependabot alerts now pause on inactive repositories</title>
-<link>https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</guid>
-<description>Dependabot alerts now pause on inactive repositories (GitHub Changelog)</description>
+<title>12 years of the GitHub Security Bug Bounty program</title>
+<link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program</link>
+<guid isPermaLink="true">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program</guid>
+<description>12 years of the GitHub Security Bug Bounty program (GitHub AI &amp; ML)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 21:56:45 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
 </item>
 <item>
-<title>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
-<link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</link>
-<guid isPermaLink="true">https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</guid>
-<description>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics. (Google AI Blog)</description>
+<title>We’re co-designing an AI research assistant for policymakers.</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research</guid>
+<description>We’re co-designing an AI research assistant for policymakers. (Google AI Blog)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>开发者转向中国开放模型，编程支出占比从4%飙升至34%</title>
-<link>https://www.aibase.com/news/32803</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32803</guid>
-<description>开发者转向中国开放模型，编程支出占比从4%飙升至34% (AIbase)</description>
+<title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
+<link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+<guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
+<description>How Mazda and OpenAI are rethinking automotive design with Astra (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品</title>
+<link>https://www.aibase.com/news/32809</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32809</guid>
+<description>Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 09 Dec 2026 12:47:48 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 01:31:15 +0000</pubDate>
 </item>
 <item>
-<title>Manage custom pattern dry runs via REST API</title>
-<link>https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</guid>
-<description>Manage custom pattern dry runs via REST API (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 21:56:25 +0000</pubDate>
-</item>
-<item>
-<title>腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模</title>
-<link>https://www.aibase.com/news/32801</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32801</guid>
-<description>腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模 (AIbase)</description>
+<title>ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光</title>
+<link>https://www.aibase.com/news/32812</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32812</guid>
+<description>ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 09 Dec 2026 12:47:48 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 01:31:15 +0000</pubDate>
 </item>
 <item>
-<title>Secret scanning for GitHub Actions workflow logs is generally available</title>
-<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</guid>
-<description>Secret scanning for GitHub Actions workflow logs is generally available (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 21:48:06 +0000</pubDate>
-</item>
-<item>
-<title>谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线</title>
-<link>https://www.aibase.com/news/32802</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32802</guid>
-<description>谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线 (AIbase)</description>
+<title>ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二</title>
+<link>https://www.aibase.com/news/32810</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32810</guid>
+<description>ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 09 Dec 2026 12:47:48 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 01:31:15 +0000</pubDate>
 </item>
 <item>
-<title>New Lightfield detector, fewer Google false positives</title>
-<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</guid>
-<description>New Lightfield detector, fewer Google false positives (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 19:32:08 +0000</pubDate>
-</item>
-<item>
-<title>AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法</title>
-<link>https://www.aibase.com/news/32790</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32790</guid>
-<description>AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法 (AIbase)</description>
+<title>回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?</title>
+<link>https://www.aibase.com/news/32808</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32808</guid>
+<description>回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号? (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 09 Dec 2026 07:41:50 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 01:31:15 +0000</pubDate>
 </item>
 <item>
-<title>AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管</title>
-<link>https://www.aibase.com/news/32792</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32792</guid>
-<description>AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管 (AIbase)</description>
+<title>纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定</title>
+<link>https://www.aibase.com/news/32805</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32805</guid>
+<description>纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 09 Dec 2026 07:41:50 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 01:31:15 +0000</pubDate>
 </item>
 <item>
-<title>AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元</title>
-<link>https://www.aibase.com/news/32796</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32796</guid>
-<description>AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元 (AIbase)</description>
+<title>谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争</title>
+<link>https://www.aibase.com/news/32811</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32811</guid>
+<description>谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 09 Dec 2026 07:41:50 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 01:31:15 +0000</pubDate>
 </item>
 <item>
-<title>Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity</title>
-<link>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity</guid>
-<description>Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity (TechCrunch AI)</description>
+<title>OpenAI ‘Power Users’ Are Driving Up Water and Energy Use</title>
+<link>https://www.wired.com/story/openai-power-users-water-and-energy-use</link>
+<guid isPermaLink="true">https://www.wired.com/story/openai-power-users-water-and-energy-use</guid>
+<description>OpenAI ‘Power Users’ Are Driving Up Water and Energy Use (Wired AI)</description>
 <category>Worth watching</category>
-<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 21:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Switch AI — Your AI agents are now teammates in Slack or Teams</title>
+<link>https://www.producthunt.com/products/switch-11</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/switch-11</guid>
+<description>Your AI agents are now teammates in Slack or Teams (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Thu, 10 Dec 2026 01:34:12 +0000</pubDate>
+</item>
+<item>
+<title>连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化</title>
+<link>https://www.aibase.com/news/32806</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32806</guid>
+<description>连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Thu, 10 Dec 2026 01:31:15 +0000</pubDate>
 </item>
 <item>
 <title>XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.</title>
