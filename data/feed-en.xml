@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:33:54 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 12:02:37 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Codex CLI 0.176.1</title>
@@ -16,12 +16,12 @@
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Open Data Behind Nemotron Models</title>
-<link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-<description>The Open Data Behind Nemotron Models (Hugging Face Blog)</description>
+<title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
+<link>https://huggingface.co/blog/hf-s3ream</link>
+<guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
+<description>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Programmatic tool calling in GitHub Copilot</title>
@@ -64,12 +64,12 @@
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Training the next Olmo with Google Cloud TPUs</title>
-<link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
-<description>Training the next Olmo with Google Cloud TPUs (Hugging Face Blog)</description>
+<title>The Open Data Behind Nemotron Models</title>
+<link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+<description>The Open Data Behind Nemotron Models (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
@@ -96,6 +96,14 @@
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
+<title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
+<link>https://www.aibase.com/news/32859</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32859</guid>
+<description>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Fri, 11 Dec 2026 12:02:37 +0000</pubDate>
+</item>
+<item>
 <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
 <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
 <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
@@ -104,12 +112,12 @@
 <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
 </item>
 <item>
-<title>AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式</title>
-<link>https://www.aibase.com/news/32847</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32847</guid>
-<description>AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Fri, 11 Dec 2026 08:33:54 +0000</pubDate>
+<title>Training the next Olmo with Google Cloud TPUs</title>
+<link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+<description>Training the next Olmo with Google Cloud TPUs (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
 </item>
 <item>
 <title>Image generation in GitHub Copilot is generally available</title>
@@ -120,14 +128,6 @@
 <pubDate>Thu, 10 Dec 2026 17:42:01 +0000</pubDate>
 </item>
 <item>
-<title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-<link>https://huggingface.co/blog/qvac/transcribepsy2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/qvac/transcribepsy2</guid>
-<description>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
-</item>
-<item>
 <title>New updates to SynthID Detector</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</guid>
@@ -136,18 +136,10 @@
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Additional privacy information for Australian users</title>
-<link>https://openai.com/policies/au-privacy-information</link>
-<guid isPermaLink="true">https://openai.com/policies/au-privacy-information</guid>
-<description>Additional privacy information for Australian users (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险</title>
-<link>https://www.aibase.com/news/32849</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32849</guid>
-<description>Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险 (AIbase)</description>
+<title>AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式</title>
+<link>https://www.aibase.com/news/32847</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32847</guid>
+<description>AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Fri, 11 Dec 2026 08:33:54 +0000</pubDate>
 </item>
@@ -166,6 +158,14 @@
 <description>Our work with the Farm Bureau to support U.S. farmers (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险</title>
+<link>https://www.aibase.com/news/32849</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32849</guid>
+<description>Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Fri, 11 Dec 2026 08:33:54 +0000</pubDate>
 </item>
 </channel>
 </rss>
