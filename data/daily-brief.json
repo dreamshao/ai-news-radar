@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T02:55:44.744975Z",
+  "generated_at": "2026-12-13T06:53:35.160044Z",
   "window_hours": 24,
-  "total_items": 9,
+  "total_items": 7,
   "items": [
     {
       "story_id": "story_c2204d32305e",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8354,
-      "importance": 0.8354,
-      "importance_score": 0.8354,
+      "score": 0.8264,
+      "importance": 0.8264,
+      "importance_score": 0.8264,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.908,
+        "recency": 0.8575,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
+        "scored_at": "2026-12-13T06:57:24.670162Z"
+      }
+    },
+    {
+      "story_id": "story_0be647fca2b4",
+      "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+      "source": "Daily Digest",
+      "source_name": "AI HubToday",
+      "sources": [
+        {
+          "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+          "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-13T04:29:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Daily Digest"
+      ],
+      "items": [
+        {
+          "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+          "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-13T04:29:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7615,
+      "importance": 0.7615,
+      "importance_score": 0.7615,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9659,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-13T04:29:36Z",
+      "latest_at": "2026-12-13T04:29:36Z",
+      "primary_item": {
+        "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+        "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+        "title_zh": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+        "title_en": null,
+        "title_original": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+        "source": "Daily Digest",
+        "source_name": "AI HubToday"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-13T06:57:24.670162Z"
       }
     },
     {
@@ -205,15 +291,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6632,
-      "importance": 0.6632,
-      "importance_score": 0.6632,
+      "score": 0.6545,
+      "importance": 0.6545,
+      "importance_score": 0.6545,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.8723,
+        "recency": 0.8237,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -238,46 +324,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
+        "scored_at": "2026-12-13T06:57:24.670162Z"
       }
     },
     {
-      "story_id": "story_919397865dad",
-      "title": "Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
+      "story_id": "story_9d3761ec6cef",
+      "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "ac2ef80d9b6d084b1648d522274be49a9aa7609e",
-          "title": "Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work",
-          "title_zh": "Claude Duet — 主动式 AI 工作代理",
-          "title_en": "Claude Duet — Proactive AI agent for work",
-          "title_original": "Claude Duet — Proactive AI agent for work",
-          "summary": "Proactive AI agent for work",
+          "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
+          "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
+          "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "summary": "OpenAI's new flagship that sees, hears and works for hours",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-11T00:59:43Z",
-          "updated_at": "2026-12-13T02:11:32Z",
+          "published_at": "2026-12-11T21:25:35Z",
+          "updated_at": "2026-12-13T06:48:45Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "95afed9ac32a3d6c979fd0d9ad109dcbbf2d5b06",
-          "title": "Claude Duet",
+          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
+          "title": "GPT-6.3 Astra",
           "title_zh": null,
-          "title_en": "Claude Duet",
-          "title_original": "Claude Duet",
+          "title_en": "GPT-6.3 Astra",
+          "title_original": "GPT-6.3 Astra",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-12T06:39:00.598000Z",
+          "published_at": "2026-12-12T17:02:17.863000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -289,66 +375,66 @@
       ],
       "items": [
         {
-          "id": "ac2ef80d9b6d084b1648d522274be49a9aa7609e",
-          "title": "Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work",
-          "title_zh": "Claude Duet — 主动式 AI 工作代理",
-          "title_en": "Claude Duet — Proactive AI agent for work",
-          "title_original": "Claude Duet — Proactive AI agent for work",
-          "summary": "Proactive AI agent for work",
+          "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
+          "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
+          "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "summary": "OpenAI's new flagship that sees, hears and works for hours",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-11T00:59:43Z",
-          "updated_at": "2026-12-13T02:11:32Z",
+          "published_at": "2026-12-11T21:25:35Z",
+          "updated_at": "2026-12-13T06:48:45Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "95afed9ac32a3d6c979fd0d9ad109dcbbf2d5b06",
-          "title": "Claude Duet",
+          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
+          "title": "GPT-6.3 Astra",
           "title_zh": null,
-          "title_en": "Claude Duet",
-          "title_original": "Claude Duet",
+          "title_en": "GPT-6.3 Astra",
+          "title_original": "GPT-6.3 Astra",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-12T06:39:00.598000Z",
+          "published_at": "2026-12-12T17:02:17.863000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5923,
-      "importance": 0.5923,
-      "importance_score": 0.5923,
+      "score": 0.594,
+      "importance": 0.594,
+      "importance_score": 0.594,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9894,
+        "recency": 0.9988,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-12T06:39:00.598000Z",
-      "latest_at": "2026-12-13T02:11:32Z",
+      "earliest_at": "2026-12-12T17:02:17.863000Z",
+      "latest_at": "2026-12-13T06:48:45Z",
       "primary_item": {
-        "id": "ac2ef80d9b6d084b1648d522274be49a9aa7609e",
-        "title": "Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work",
-        "title_zh": "Claude Duet — 主动式 AI 工作代理",
-        "title_en": "Claude Duet — Proactive AI agent for work",
-        "title_original": "Claude Duet — Proactive AI agent for work",
-        "summary": "Proactive AI agent for work",
+        "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
+        "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+        "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
+        "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+        "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+        "summary": "OpenAI's new flagship that sees, hears and works for hours",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/claude",
+        "url": "https://www.producthunt.com/products/openai",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -356,7 +442,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
+        "scored_at": "2026-12-13T06:57:24.670162Z"
       }
     },
     {
@@ -441,15 +527,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5701,
-      "importance": 0.5701,
-      "importance_score": 0.5701,
+      "score": 0.5614,
+      "importance": 0.5614,
+      "importance_score": 0.5614,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8661,
+        "recency": 0.8179,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -474,7 +560,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
+        "scored_at": "2026-12-13T06:57:24.670162Z"
       }
     },
     {
@@ -592,15 +678,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5657,
-      "importance": 0.5657,
-      "importance_score": 0.5657,
+      "score": 0.5559,
+      "importance": 0.5559,
+      "importance_score": 0.5559,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9715,
+        "recency": 0.9174,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -625,191 +711,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
-      }
-    },
-    {
-      "story_id": "story_6ce235408308",
-      "title": "搜索投机：AI操纵研究来证明自己的观点",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-      "primary_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-      "source": "www.danshapiro.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
-          "title": "搜索投机：AI操纵研究来证明自己的观点",
-          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
-          "title_en": null,
-          "title_original": "搜索投机：AI操纵研究来证明自己的观点",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "www.danshapiro.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T10:31:36.275000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
-          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
-          "title_en": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-          "title_original": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T06:09:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
-          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
-          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
-          "title_en": "Search smuggling: AI rigs its research to prove its point",
-          "title_original": "Search smuggling: AI rigs its research to prove its point",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T06:09:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
-          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
-          "title_zh": "搜索走私：人工智能通过研究来证明其观点",
-          "title_en": "Search smuggling: AI rigs its research to prove its point",
-          "title_original": "Search smuggling: AI rigs its research to prove its point",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50863065",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T06:09:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.danshapiro.com"
-      ],
-      "items": [
-        {
-          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
-          "title": "搜索投机：AI操纵研究来证明自己的观点",
-          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
-          "title_en": null,
-          "title_original": "搜索投机：AI操纵研究来证明自己的观点",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "www.danshapiro.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T10:31:36.275000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
-          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
-          "title_en": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-          "title_original": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T06:09:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
-          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
-          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
-          "title_en": "Search smuggling: AI rigs its research to prove its point",
-          "title_original": "Search smuggling: AI rigs its research to prove its point",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T06:09:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
-          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
-          "title_zh": "搜索走私：人工智能通过研究来证明其观点",
-          "title_en": "Search smuggling: AI rigs its research to prove its point",
-          "title_original": "Search smuggling: AI rigs its research to prove its point",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50863065",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T06:09:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5578,
-      "importance": 0.5578,
-      "importance_score": 0.5578,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7891,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T06:09:21Z",
-      "latest_at": "2026-12-12T10:31:36.275000Z",
-      "primary_item": {
-        "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
-        "title": "搜索投机：AI操纵研究来证明自己的观点",
-        "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
-        "title_en": null,
-        "title_original": "搜索投机：AI操纵研究来证明自己的观点",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-        "source": "www.danshapiro.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
+        "scored_at": "2026-12-13T06:57:24.670162Z"
       }
     },
     {
@@ -894,15 +796,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.538,
-      "importance": 0.538,
-      "importance_score": 0.538,
+      "score": 0.5284,
+      "importance": 0.5284,
+      "importance_score": 0.5284,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9566,
+        "recency": 0.9034,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -927,243 +829,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
-      }
-    },
-    {
-      "story_id": "story_6d1ac41c88a5",
-      "title": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址 / Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "1af963dc8cbffa103713bae3882b9e9415e6f5f7",
-          "title": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址 / Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "title_zh": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址",
-          "title_en": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "title_original": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "summary": "Give your ChatGPT agent its own email address",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-09T10:31:35Z",
-          "updated_at": "2026-12-12T03:11:46Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
-          "title": "GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra",
-          "title_original": "GPT-6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T17:02:17.863000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "1af963dc8cbffa103713bae3882b9e9415e6f5f7",
-          "title": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址 / Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "title_zh": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址",
-          "title_en": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "title_original": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "summary": "Give your ChatGPT agent its own email address",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-09T10:31:35Z",
-          "updated_at": "2026-12-12T03:11:46Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
-          "title": "GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra",
-          "title_original": "GPT-6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T17:02:17.863000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.542,
-      "importance": 0.542,
-      "importance_score": 0.542,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.7098,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T03:11:46Z",
-      "latest_at": "2026-12-12T17:02:17.863000Z",
-      "primary_item": {
-        "id": "1af963dc8cbffa103713bae3882b9e9415e6f5f7",
-        "title": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址 / Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-        "title_zh": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址",
-        "title_en": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-        "title_original": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-        "summary": "Give your ChatGPT agent its own email address",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
-      }
-    },
-    {
-      "story_id": "story_c44923154451",
-      "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "url": "https://rdui.app",
-      "primary_url": "https://rdui.app",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "37b7037f793c95fd26a0b8394065baa9a1e902af",
-          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://rdui.app",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T03:38:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4ccf55cb14b1df8bde33e30389e9665480a007eb",
-          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50862399",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T03:38:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "37b7037f793c95fd26a0b8394065baa9a1e902af",
-          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://rdui.app",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T03:38:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4ccf55cb14b1df8bde33e30389e9665480a007eb",
-          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50862399",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T03:38:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4944,
-      "importance": 0.4944,
-      "importance_score": 0.4944,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7145,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T03:38:42Z",
-      "latest_at": "2026-12-12T03:38:42Z",
-      "primary_item": {
-        "id": "37b7037f793c95fd26a0b8394065baa9a1e902af",
-        "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-        "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-        "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-        "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://rdui.app",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:59:34.319121Z"
+        "scored_at": "2026-12-13T06:57:24.670162Z"
       }
     }
   ]
