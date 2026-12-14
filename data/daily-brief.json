@@ -1,8 +1,438 @@
 {
-  "generated_at": "2026-12-14T07:04:06.617087Z",
+  "generated_at": "2026-12-14T10:45:58.800947Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_2d13bad573f4",
+      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+      "url": "https://www.aibase.com/news/32886",
+      "primary_url": "https://www.aibase.com/news/32886",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
+          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_en": null,
+          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32886",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
+          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_en": null,
+          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32886",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:45:58.800947Z",
+      "latest_at": "2026-12-14T10:45:58.800947Z",
+      "primary_item": {
+        "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
+        "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "title_en": null,
+        "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32886",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-14T10:59:07.651066Z"
+      }
+    },
+    {
+      "story_id": "story_ac3dfe6657f3",
+      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+      "url": "https://www.aibase.com/news/32881",
+      "primary_url": "https://www.aibase.com/news/32881",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
+          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_en": null,
+          "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32881",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
+          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_en": null,
+          "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32881",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:45:58.800947Z",
+      "latest_at": "2026-12-14T10:45:58.800947Z",
+      "primary_item": {
+        "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
+        "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "title_en": null,
+        "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32881",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-14T10:59:07.651066Z"
+      }
+    },
+    {
+      "story_id": "story_90e3aaac201d",
+      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+      "url": "https://www.aibase.com/news/32885",
+      "primary_url": "https://www.aibase.com/news/32885",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
+          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_en": null,
+          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32885",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
+          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_en": null,
+          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32885",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:45:58.800947Z",
+      "latest_at": "2026-12-14T10:45:58.800947Z",
+      "primary_item": {
+        "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
+        "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+        "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+        "title_en": null,
+        "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32885",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-14T10:59:07.651066Z"
+      }
+    },
+    {
+      "story_id": "story_03af7810b76d",
+      "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+      "url": "https://www.aibase.com/news/32883",
+      "primary_url": "https://www.aibase.com/news/32883",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
+          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "title_en": null,
+          "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32883",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
+          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "title_en": null,
+          "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32883",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:45:58.800947Z",
+      "latest_at": "2026-12-14T10:45:58.800947Z",
+      "primary_item": {
+        "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
+        "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "title_en": null,
+        "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32883",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-14T10:59:07.651066Z"
+      }
+    },
+    {
+      "story_id": "story_223fe231049e",
+      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+      "url": "https://www.aibase.com/news/32882",
+      "primary_url": "https://www.aibase.com/news/32882",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
+          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "title_en": null,
+          "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32882",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
+          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "title_en": null,
+          "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32882",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:45:58.800947Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:45:58.800947Z",
+      "latest_at": "2026-12-14T10:45:58.800947Z",
+      "primary_item": {
+        "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
+        "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "title_en": null,
+        "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32882",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-14T10:59:07.651066Z"
+      }
+    },
     {
       "story_id": "story_9b57471b6bec",
       "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
@@ -52,15 +482,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -86,472 +516,42 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_e39f8a143170",
-      "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-      "url": "https://www.aibase.com/news/32871",
-      "primary_url": "https://www.aibase.com/news/32871",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_en": null,
-          "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32871",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_en": null,
-          "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32871",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T07:04:06.617087Z",
-      "latest_at": "2026-12-14T07:04:06.617087Z",
-      "primary_item": {
-        "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-        "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-        "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-        "title_en": null,
-        "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32871",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
-      }
-    },
-    {
-      "story_id": "story_6359c2589739",
-      "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-      "url": "https://www.aibase.com/news/32868",
-      "primary_url": "https://www.aibase.com/news/32868",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
-          "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-          "title_zh": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-          "title_en": null,
-          "title_original": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32868",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
-          "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-          "title_zh": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-          "title_en": null,
-          "title_original": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32868",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T07:04:06.617087Z",
-      "latest_at": "2026-12-14T07:04:06.617087Z",
-      "primary_item": {
-        "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
-        "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-        "title_zh": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-        "title_en": null,
-        "title_original": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32868",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
-      }
-    },
-    {
-      "story_id": "story_33eea6914336",
-      "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-      "url": "https://www.aibase.com/news/32869",
-      "primary_url": "https://www.aibase.com/news/32869",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
-          "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-          "title_zh": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-          "title_en": null,
-          "title_original": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32869",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
-          "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-          "title_zh": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-          "title_en": null,
-          "title_original": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32869",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T07:04:06.617087Z",
-      "latest_at": "2026-12-14T07:04:06.617087Z",
-      "primary_item": {
-        "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
-        "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-        "title_zh": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-        "title_en": null,
-        "title_original": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32869",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
-      }
-    },
-    {
-      "story_id": "story_1e8c1a7cdae4",
-      "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-      "url": "https://www.aibase.com/news/32861",
-      "primary_url": "https://www.aibase.com/news/32861",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3c4cec413240a12c1dcdbd81c50da25556328123",
-          "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-          "title_zh": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-          "title_en": null,
-          "title_original": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32861",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3c4cec413240a12c1dcdbd81c50da25556328123",
-          "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-          "title_zh": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-          "title_en": null,
-          "title_original": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32861",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T07:04:06.617087Z",
-      "latest_at": "2026-12-14T07:04:06.617087Z",
-      "primary_item": {
-        "id": "3c4cec413240a12c1dcdbd81c50da25556328123",
-        "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-        "title_zh": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-        "title_en": null,
-        "title_original": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32861",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
-      }
-    },
-    {
-      "story_id": "story_cf07bd7f42a4",
-      "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-      "url": "https://www.aibase.com/news/32862",
-      "primary_url": "https://www.aibase.com/news/32862",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "378c87f6a610927e11e52edbaae2bf0feec871c7",
-          "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-          "title_zh": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-          "title_en": null,
-          "title_original": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32862",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "378c87f6a610927e11e52edbaae2bf0feec871c7",
-          "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-          "title_zh": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-          "title_en": null,
-          "title_original": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32862",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:04:06.617087Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T07:04:06.617087Z",
-      "latest_at": "2026-12-14T07:04:06.617087Z",
-      "primary_item": {
-        "id": "378c87f6a610927e11e52edbaae2bf0feec871c7",
-        "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-        "title_zh": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-        "title_en": null,
-        "title_original": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32862",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
-      }
-    },
-    {
-      "story_id": "story_4d7e49ca19d1",
-      "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "primary_url": "https://www.producthunt.com/products/free-ai-mastering",
+      "story_id": "story_0a4518227ed1",
+      "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "primary_url": "https://www.producthunt.com/products/gemini-6",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-          "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
-          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "summary": "AI mastering that runs in your browser – no upload to master",
+          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+          "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
+          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "summary": "Google's speech-to-text for live calls and long recordings",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
+          "url": "https://www.producthunt.com/products/gemini-6",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-12T06:51:14Z",
-          "updated_at": "2026-12-14T06:45:12Z",
+          "published_at": "2026-12-10T17:12:43Z",
+          "updated_at": "2026-12-14T10:39:53Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
-          "title": "免费 AI 母带制作 / Free AI Mastering",
-          "title_zh": "免费 AI 母带制作",
-          "title_en": "Free AI Mastering",
-          "title_original": "Free AI Mastering",
+          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
+          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
+          "title_zh": "Gemini 转录 1 和直播 1",
+          "title_en": "Gemini Transcribe 1 & Live 1",
+          "title_original": "Gemini Transcribe 1 & Live 1",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
+          "url": "https://www.producthunt.com/products/gemini-6",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -567,30 +567,30 @@
       ],
       "items": [
         {
-          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-          "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
-          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "summary": "AI mastering that runs in your browser – no upload to master",
+          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+          "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
+          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "summary": "Google's speech-to-text for live calls and long recordings",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
+          "url": "https://www.producthunt.com/products/gemini-6",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-12T06:51:14Z",
-          "updated_at": "2026-12-14T06:45:12Z",
+          "published_at": "2026-12-10T17:12:43Z",
+          "updated_at": "2026-12-14T10:39:53Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
-          "title": "免费 AI 母带制作 / Free AI Mastering",
-          "title_zh": "免费 AI 母带制作",
-          "title_en": "Free AI Mastering",
-          "title_original": "Free AI Mastering",
+          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
+          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
+          "title_zh": "Gemini 转录 1 和直播 1",
+          "title_en": "Gemini Transcribe 1 & Live 1",
+          "title_original": "Gemini Transcribe 1 & Live 1",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
+          "url": "https://www.producthunt.com/products/gemini-6",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -601,15 +601,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5934,
-      "importance": 0.5934,
-      "importance_score": 0.5934,
+      "score": 0.5939,
+      "importance": 0.5939,
+      "importance_score": 0.5939,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9955,
+        "recency": 0.9985,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -617,16 +617,16 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-13T16:10:47.556000Z",
-      "latest_at": "2026-12-14T06:45:12Z",
+      "latest_at": "2026-12-14T10:39:53Z",
       "primary_item": {
-        "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-        "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
-        "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "summary": "AI mastering that runs in your browser – no upload to master",
+        "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+        "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
+        "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "summary": "Google's speech-to-text for live calls and long recordings",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/free-ai-mastering",
+        "url": "https://www.producthunt.com/products/gemini-6",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -634,7 +634,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
@@ -785,15 +785,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5876,
-      "importance": 0.5876,
-      "importance_score": 0.5876,
+      "score": 0.5787,
+      "importance": 0.5787,
+      "importance_score": 0.5787,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9547,
+        "recency": 0.9051,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -818,26 +818,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_0a3fc09a84b0",
-      "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-      "url": "https://www.aibase.com/news/32864",
-      "primary_url": "https://www.aibase.com/news/32864",
+      "story_id": "story_e39f8a143170",
+      "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+      "url": "https://www.aibase.com/news/32871",
+      "primary_url": "https://www.aibase.com/news/32871",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
-          "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-          "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
+          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+          "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
           "title_en": null,
-          "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+          "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32864",
+          "url": "https://www.aibase.com/news/32871",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -852,14 +852,14 @@
       ],
       "items": [
         {
-          "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
-          "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-          "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
+          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+          "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
           "title_en": null,
-          "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+          "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32864",
+          "url": "https://www.aibase.com/news/32871",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -870,15 +870,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -889,14 +889,14 @@
       "earliest_at": "2026-12-14T07:04:06.617087Z",
       "latest_at": "2026-12-14T07:04:06.617087Z",
       "primary_item": {
-        "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
-        "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-        "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+        "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
+        "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+        "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
         "title_en": null,
-        "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+        "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32864",
+        "url": "https://www.aibase.com/news/32871",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -904,42 +904,42 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_0a4518227ed1",
-      "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "primary_url": "https://www.producthunt.com/products/gemini-6",
+      "story_id": "story_4d7e49ca19d1",
+      "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "primary_url": "https://www.producthunt.com/products/free-ai-mastering",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-          "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
-          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "summary": "Google's speech-to-text for live calls and long recordings",
+          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+          "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
+          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "summary": "AI mastering that runs in your browser – no upload to master",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-10T17:12:43Z",
-          "updated_at": "2026-12-14T06:32:08Z",
+          "published_at": "2026-12-12T06:51:14Z",
+          "updated_at": "2026-12-14T10:17:45Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
-          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
-          "title_zh": "Gemini 转录 1 和直播 1",
-          "title_en": "Gemini Transcribe 1 & Live 1",
-          "title_original": "Gemini Transcribe 1 & Live 1",
+          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
+          "title": "免费 AI 母带制作 / Free AI Mastering",
+          "title_zh": "免费 AI 母带制作",
+          "title_en": "Free AI Mastering",
+          "title_original": "Free AI Mastering",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -955,30 +955,30 @@
       ],
       "items": [
         {
-          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-          "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
-          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "summary": "Google's speech-to-text for live calls and long recordings",
+          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+          "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
+          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "summary": "AI mastering that runs in your browser – no upload to master",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-10T17:12:43Z",
-          "updated_at": "2026-12-14T06:32:08Z",
+          "published_at": "2026-12-12T06:51:14Z",
+          "updated_at": "2026-12-14T10:17:45Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
-          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
-          "title_zh": "Gemini 转录 1 和直播 1",
-          "title_en": "Gemini Transcribe 1 & Live 1",
-          "title_original": "Gemini Transcribe 1 & Live 1",
+          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
+          "title": "免费 AI 母带制作 / Free AI Mastering",
+          "title_zh": "免费 AI 母带制作",
+          "title_en": "Free AI Mastering",
+          "title_original": "Free AI Mastering",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -989,15 +989,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5928,
-      "importance": 0.5928,
-      "importance_score": 0.5928,
+      "score": 0.593,
+      "importance": 0.593,
+      "importance_score": 0.593,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9923,
+        "recency": 0.9932,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1005,16 +1005,16 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-13T16:10:47.556000Z",
-      "latest_at": "2026-12-14T06:32:08Z",
+      "latest_at": "2026-12-14T10:17:45Z",
       "primary_item": {
-        "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-        "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
-        "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "summary": "Google's speech-to-text for live calls and long recordings",
+        "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+        "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
+        "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "summary": "AI mastering that runs in your browser – no upload to master",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/gemini-6",
+        "url": "https://www.producthunt.com/products/free-ai-mastering",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1022,7 +1022,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
@@ -1107,15 +1107,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5593,
-      "importance": 0.5593,
-      "importance_score": 0.5593,
+      "score": 0.5517,
+      "importance": 0.5517,
+      "importance_score": 0.5517,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8058,
+        "recency": 0.7639,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1140,26 +1140,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_050a73184851",
-      "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-      "url": "https://www.aibase.com/news/32863",
-      "primary_url": "https://www.aibase.com/news/32863",
+      "story_id": "story_6359c2589739",
+      "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
+      "url": "https://www.aibase.com/news/32868",
+      "primary_url": "https://www.aibase.com/news/32868",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0033820146bff41734fef9c5d5630086843f04f3",
-          "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+          "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
+          "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
+          "title_zh": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
           "title_en": null,
-          "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+          "title_original": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32863",
+          "url": "https://www.aibase.com/news/32868",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1174,14 +1174,14 @@
       ],
       "items": [
         {
-          "id": "0033820146bff41734fef9c5d5630086843f04f3",
-          "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+          "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
+          "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
+          "title_zh": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
           "title_en": null,
-          "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+          "title_original": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32863",
+          "url": "https://www.aibase.com/news/32868",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1192,15 +1192,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1211,14 +1211,14 @@
       "earliest_at": "2026-12-14T07:04:06.617087Z",
       "latest_at": "2026-12-14T07:04:06.617087Z",
       "primary_item": {
-        "id": "0033820146bff41734fef9c5d5630086843f04f3",
-        "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-        "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+        "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
+        "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
+        "title_zh": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
         "title_en": null,
-        "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+        "title_original": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32863",
+        "url": "https://www.aibase.com/news/32868",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1226,26 +1226,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_687e803e1ba1",
-      "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-      "url": "https://www.aibase.com/news/32872",
-      "primary_url": "https://www.aibase.com/news/32872",
+      "story_id": "story_33eea6914336",
+      "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
+      "url": "https://www.aibase.com/news/32869",
+      "primary_url": "https://www.aibase.com/news/32869",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
-          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-          "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
+          "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
+          "title_zh": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
           "title_en": null,
-          "title_original": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "title_original": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32872",
+          "url": "https://www.aibase.com/news/32869",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1260,14 +1260,14 @@
       ],
       "items": [
         {
-          "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
-          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-          "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
+          "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
+          "title_zh": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
           "title_en": null,
-          "title_original": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "title_original": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32872",
+          "url": "https://www.aibase.com/news/32869",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1278,15 +1278,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1297,14 +1297,14 @@
       "earliest_at": "2026-12-14T07:04:06.617087Z",
       "latest_at": "2026-12-14T07:04:06.617087Z",
       "primary_item": {
-        "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
-        "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-        "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+        "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
+        "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
+        "title_zh": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
         "title_en": null,
-        "title_original": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+        "title_original": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32872",
+        "url": "https://www.aibase.com/news/32869",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1312,7 +1312,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
@@ -1397,15 +1397,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5215,
-      "importance": 0.5215,
-      "importance_score": 0.5215,
+      "score": 0.5134,
+      "importance": 0.5134,
+      "importance_score": 0.5134,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8648,
+        "recency": 0.8198,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1430,7 +1430,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
@@ -1458,7 +1458,7 @@
           "recency_basis": null
         },
         {
-          "id": "d2e8f04ce7f3cf5765d8e1911a43529554919d80",
+          "id": "ef01d12e06a27452f443cd265fe8b2c2383f0242",
           "title": "AI每15天就能写出相当于整个公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
           "title_zh": "AI每15天就能写出相当于整个公共互联网的内容",
           "title_en": "AI is writing the equivalent of the public internet every 15 days",
@@ -1466,9 +1466,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-13T19:06:06Z",
           "updated_at": null,
           "recency_basis": null
@@ -1476,7 +1476,7 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "www.sid.ai"
       ],
       "items": [
@@ -1497,7 +1497,7 @@
           "recency_basis": null
         },
         {
-          "id": "d2e8f04ce7f3cf5765d8e1911a43529554919d80",
+          "id": "ef01d12e06a27452f443cd265fe8b2c2383f0242",
           "title": "AI每15天就能写出相当于整个公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
           "title_zh": "AI每15天就能写出相当于整个公共互联网的内容",
           "title_en": "AI is writing the equivalent of the public internet every 15 days",
@@ -1505,9 +1505,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-13T19:06:06Z",
           "updated_at": null,
           "recency_basis": null
@@ -1515,15 +1515,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5201,
-      "importance": 0.5201,
-      "importance_score": 0.5201,
+      "score": 0.5121,
+      "importance": 0.5121,
+      "importance_score": 0.5121,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8572,
+        "recency": 0.8126,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1548,26 +1548,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_0892fe5d1bf0",
-      "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-      "url": "https://www.aibase.com/news/32878",
-      "primary_url": "https://www.aibase.com/news/32878",
+      "story_id": "story_1e8c1a7cdae4",
+      "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
+      "url": "https://www.aibase.com/news/32861",
+      "primary_url": "https://www.aibase.com/news/32861",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "id": "3c4cec413240a12c1dcdbd81c50da25556328123",
+          "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
+          "title_zh": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
           "title_en": null,
-          "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "title_original": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32878",
+          "url": "https://www.aibase.com/news/32861",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1582,14 +1582,14 @@
       ],
       "items": [
         {
-          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "id": "3c4cec413240a12c1dcdbd81c50da25556328123",
+          "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
+          "title_zh": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
           "title_en": null,
-          "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "title_original": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32878",
+          "url": "https://www.aibase.com/news/32861",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1600,15 +1600,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1619,14 +1619,14 @@
       "earliest_at": "2026-12-14T07:04:06.617087Z",
       "latest_at": "2026-12-14T07:04:06.617087Z",
       "primary_item": {
-        "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-        "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-        "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+        "id": "3c4cec413240a12c1dcdbd81c50da25556328123",
+        "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
+        "title_zh": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
         "title_en": null,
-        "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+        "title_original": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32878",
+        "url": "https://www.aibase.com/news/32861",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1634,26 +1634,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_b5b1a16bb0fb",
-      "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-      "url": "https://www.aibase.com/news/32874",
-      "primary_url": "https://www.aibase.com/news/32874",
+      "story_id": "story_cf07bd7f42a4",
+      "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
+      "url": "https://www.aibase.com/news/32862",
+      "primary_url": "https://www.aibase.com/news/32862",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a2897ddef91997159fcb757c0020339d160984cc",
-          "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-          "title_zh": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+          "id": "378c87f6a610927e11e52edbaae2bf0feec871c7",
+          "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
+          "title_zh": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
           "title_en": null,
-          "title_original": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+          "title_original": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32874",
+          "url": "https://www.aibase.com/news/32862",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1668,14 +1668,14 @@
       ],
       "items": [
         {
-          "id": "a2897ddef91997159fcb757c0020339d160984cc",
-          "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-          "title_zh": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+          "id": "378c87f6a610927e11e52edbaae2bf0feec871c7",
+          "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
+          "title_zh": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
           "title_en": null,
-          "title_original": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+          "title_original": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32874",
+          "url": "https://www.aibase.com/news/32862",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1686,15 +1686,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1705,14 +1705,14 @@
       "earliest_at": "2026-12-14T07:04:06.617087Z",
       "latest_at": "2026-12-14T07:04:06.617087Z",
       "primary_item": {
-        "id": "a2897ddef91997159fcb757c0020339d160984cc",
-        "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-        "title_zh": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+        "id": "378c87f6a610927e11e52edbaae2bf0feec871c7",
+        "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
+        "title_zh": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
         "title_en": null,
-        "title_original": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+        "title_original": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32874",
+        "url": "https://www.aibase.com/news/32862",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1720,26 +1720,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_dac9ec2382c7",
-      "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-      "url": "https://www.aibase.com/news/32876",
-      "primary_url": "https://www.aibase.com/news/32876",
+      "story_id": "story_0a3fc09a84b0",
+      "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+      "url": "https://www.aibase.com/news/32864",
+      "primary_url": "https://www.aibase.com/news/32864",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
-          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-          "title_zh": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
+          "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+          "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
           "title_en": null,
-          "title_original": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32876",
+          "url": "https://www.aibase.com/news/32864",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1754,14 +1754,14 @@
       ],
       "items": [
         {
-          "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
-          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-          "title_zh": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
+          "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+          "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
           "title_en": null,
-          "title_original": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32876",
+          "url": "https://www.aibase.com/news/32864",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1772,15 +1772,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1791,14 +1791,14 @@
       "earliest_at": "2026-12-14T07:04:06.617087Z",
       "latest_at": "2026-12-14T07:04:06.617087Z",
       "primary_item": {
-        "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
-        "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-        "title_zh": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+        "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
+        "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
+        "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
         "title_en": null,
-        "title_original": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+        "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32876",
+        "url": "https://www.aibase.com/news/32864",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1806,26 +1806,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_bf5088d7c50b",
-      "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-      "url": "https://www.aibase.com/news/32877",
-      "primary_url": "https://www.aibase.com/news/32877",
+      "story_id": "story_050a73184851",
+      "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+      "url": "https://www.aibase.com/news/32863",
+      "primary_url": "https://www.aibase.com/news/32863",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
-          "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-          "title_zh": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+          "id": "0033820146bff41734fef9c5d5630086843f04f3",
+          "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+          "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
           "title_en": null,
-          "title_original": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+          "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32877",
+          "url": "https://www.aibase.com/news/32863",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1840,14 +1840,14 @@
       ],
       "items": [
         {
-          "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
-          "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-          "title_zh": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+          "id": "0033820146bff41734fef9c5d5630086843f04f3",
+          "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+          "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
           "title_en": null,
-          "title_original": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+          "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32877",
+          "url": "https://www.aibase.com/news/32863",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1858,15 +1858,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1877,14 +1877,14 @@
       "earliest_at": "2026-12-14T07:04:06.617087Z",
       "latest_at": "2026-12-14T07:04:06.617087Z",
       "primary_item": {
-        "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
-        "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-        "title_zh": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+        "id": "0033820146bff41734fef9c5d5630086843f04f3",
+        "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+        "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
         "title_en": null,
-        "title_original": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+        "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32877",
+        "url": "https://www.aibase.com/news/32863",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1892,26 +1892,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     },
     {
-      "story_id": "story_8f45306d6d72",
-      "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
-      "url": "https://www.aibase.com/news/32867",
-      "primary_url": "https://www.aibase.com/news/32867",
+      "story_id": "story_687e803e1ba1",
+      "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+      "url": "https://www.aibase.com/news/32872",
+      "primary_url": "https://www.aibase.com/news/32872",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c8dfc78075dbee02dfc64a267d1607ef7842ad66",
-          "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
-          "title_zh": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+          "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
+          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
           "title_en": null,
-          "title_original": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+          "title_original": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32867",
+          "url": "https://www.aibase.com/news/32872",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1926,14 +1926,14 @@
       ],
       "items": [
         {
-          "id": "c8dfc78075dbee02dfc64a267d1607ef7842ad66",
-          "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
-          "title_zh": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+          "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
+          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
           "title_en": null,
-          "title_original": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+          "title_original": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32867",
+          "url": "https://www.aibase.com/news/32872",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1944,15 +1944,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.948,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1963,14 +1963,14 @@
       "earliest_at": "2026-12-14T07:04:06.617087Z",
       "latest_at": "2026-12-14T07:04:06.617087Z",
       "primary_item": {
-        "id": "c8dfc78075dbee02dfc64a267d1607ef7842ad66",
-        "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
-        "title_zh": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+        "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
+        "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+        "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
         "title_en": null,
-        "title_original": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+        "title_original": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32867",
+        "url": "https://www.aibase.com/news/32872",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1978,7 +1978,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T07:07:47.871243Z"
+        "scored_at": "2026-12-14T10:59:07.651066Z"
       }
     }
   ]
