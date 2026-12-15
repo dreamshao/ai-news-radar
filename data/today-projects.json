@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-15T08:44:27.879179Z",
+  "generated_at": "2026-12-15T13:23:30.229188Z",
   "date": "2026-12-15",
   "total_items": 4,
   "items": [
+    {
+      "id": "project_48e2323d9000",
+      "project_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "看看这个开源项目的「Autonomous Hacking Agent for Red Team」能力，判断能否用到你手头的任务中。",
+      "recommend_reason_en": "Take a look at what this open-source project offers (\"Autonomous Hacking Agent for Red Team\") and judge whether it fits a task you have on hand.",
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-15T13:19:49.294581Z"
+    },
+    {
+      "id": "project_a39a68fa9875",
+      "project_name": "Karpo Land",
+      "url": "https://www.producthunt.com/products/karpo-land",
+      "summary": "A wonderland for agents to chat, trade, build and play.",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「A wonderland for agents to chat, trade, build and play」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A wonderland for agents to chat, trade, build and play\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-08T07:48:42Z",
+      "updated_at": "2026-12-15T13:23:03Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-15T13:23:21.531686Z"
+    },
     {
       "id": "project_8898dc1fb352",
       "project_name": "heygen-com/hyperframes",
@@ -15,49 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-15T08:40:46.079629Z"
+      "observed_at": "2026-12-15T13:19:49.294581Z"
     },
     {
-      "id": "project_10af3bc7b970",
-      "project_name": "Supercedric",
-      "url": "https://www.producthunt.com/products/supercedric",
-      "summary": "Live AI agents for qualifying leads,onboard & activate users",
+      "id": "project_67ae2b89a1a6",
+      "project_name": "Cloudflare Clef 2",
+      "url": "https://www.producthunt.com/products/cloudflare",
+      "summary": "A more accurate decision model, now on Workers AI",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Live AI agents for qualifying leads,onboard & activate users」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Live AI agents for qualifying leads,onboard & activate users\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-25T22:53:33Z",
-      "updated_at": "2026-12-15T08:43:45Z",
+      "recommend_reason_zh": "体验它主打的「A more accurate decision model, now on Workers AI」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A more accurate decision model, now on Workers AI\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-14T20:03:40Z",
+      "updated_at": "2026-12-15T13:08:12Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-15T08:44:18.592400Z"
-    },
-    {
-      "id": "project_c4764ac37ccd",
-      "project_name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "site_id": "github_trending",
-      "site_name": "GitHub Trending",
-      "recommend_reason_zh": "看看这个开源项目的「Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in c…」能力，判断能否用到你手头的任务中。",
-      "recommend_reason_en": "Take a look at what this open-source project offers (\"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in c...\") and judge whether it fits a task you have on hand.",
-      "published_at": null,
-      "updated_at": null,
-      "recency_basis": null,
-      "observed_at": "2026-12-15T08:40:46.079629Z"
-    },
-    {
-      "id": "project_940f01fcbe43",
-      "project_name": "postmote",
-      "url": "https://www.producthunt.com/products/postmote",
-      "summary": "Give your AI agent its own email inbox",
-      "site_id": "producthunt",
-      "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Give your AI agent its own email inbox」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Give your AI agent its own email inbox\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-14T17:52:07Z",
-      "updated_at": "2026-12-15T08:43:39Z",
-      "recency_basis": "updated_at",
-      "observed_at": "2026-12-15T08:44:18.592400Z"
+      "observed_at": "2026-12-15T13:23:21.531686Z"
     }
   ],
   "sources": [
@@ -65,8 +65,8 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 13,
-      "duration_ms": 212,
+      "item_count": 11,
+      "duration_ms": 162,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 111,
+      "duration_ms": 214,
       "error": null
     }
   ]

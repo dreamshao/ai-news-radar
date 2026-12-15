@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 08:40:46 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:19:49 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Meet Skydive</title>
@@ -48,12 +48,12 @@
 <pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate>
 </item>
 <item>
-<title>Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac</title>
-<link>https://www.aibase.com/news/32893</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32893</guid>
-<description>Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac (AIbase)</description>
+<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
+<link>https://www.aibase.com/news/32912</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
+<description>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:19:49 +0000</pubDate>
 </item>
 <item>
 <title>Is insurance the answer?</title>
@@ -64,20 +64,20 @@
 <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac</title>
+<link>https://www.aibase.com/news/32893</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32893</guid>
+<description>Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
+</item>
+<item>
 <title>Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地</title>
 <link>https://www.aibase.com/news/32894</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32894</guid>
 <description>Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
-</item>
-<item>
-<title>Preserving human understanding in the age of superintelligence</title>
-<link>https://openai.com/index/preserving-human-understanding</link>
-<guid isPermaLink="true">https://openai.com/index/preserving-human-understanding</guid>
-<description>Preserving human understanding in the age of superintelligence (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
 </item>
 <item>
 <title>DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换</title>
@@ -92,14 +92,6 @@
 <link>https://www.aibase.com/news/32906</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32906</guid>
 <description>OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
-</item>
-<item>
-<title>Perplexity完成新一轮融资估值达350亿美元，英伟达参投</title>
-<link>https://www.aibase.com/news/32898</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32898</guid>
-<description>Perplexity完成新一轮融资估值达350亿美元，英伟达参投 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
 </item>
@@ -120,6 +112,22 @@
 <pubDate>Tue, 15 Dec 2026 08:43:02 +0000</pubDate>
 </item>
 <item>
+<title>Perplexity完成新一轮融资估值达350亿美元，英伟达参投</title>
+<link>https://www.aibase.com/news/32898</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32898</guid>
+<description>Perplexity完成新一轮融资估值达350亿美元，英伟达参投 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
+</item>
+<item>
+<title>openai/plugins — OpenAI Plugins</title>
+<link>https://github.com/openai/plugins</link>
+<guid isPermaLink="true">https://github.com/openai/plugins</guid>
+<description>OpenAI Plugins (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 15 Dec 2026 13:19:49 +0000</pubDate>
+</item>
+<item>
 <title>劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游</title>
 <link>https://www.aibase.com/news/32891</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32891</guid>
@@ -128,12 +136,12 @@
 <pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
 </item>
 <item>
-<title>即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作</title>
-<link>https://www.aibase.com/news/32907</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32907</guid>
-<description>即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
+<title>Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster</title>
+<link>https://www.producthunt.com/products/openai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
+<description>Speak or type and ChatGPT runs your Mac, 10x faster (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 15 Dec 2026 13:22:16 +0000</pubDate>
 </item>
 <item>
 <title>对 Alpöge–Anonymous–Claude Lean 证明的验证</title>
@@ -152,20 +160,12 @@
 <pubDate>Tue, 15 Dec 2026 03:50:48 +0000</pubDate>
 </item>
 <item>
-<title>可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事</title>
-<link>https://www.aibase.com/news/32904</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32904</guid>
-<description>可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事 (AIbase)</description>
+<title>即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作</title>
+<link>https://www.aibase.com/news/32907</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32907</guid>
+<description>即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 08:40:46 +0000</pubDate>
-</item>
-<item>
-<title>GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍</title>
-<link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast</guid>
-<description>GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍 (simonwillison.net)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 02:30:49 +0000</pubDate>
 </item>
 </channel>
 </rss>
