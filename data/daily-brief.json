@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:02:17.167370Z",
+  "generated_at": "2026-12-16T08:05:11.546700Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8435,
-      "importance": 0.8435,
-      "importance_score": 0.8435,
+      "score": 0.8369,
+      "importance": 0.8369,
+      "importance_score": 0.8369,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.8528,
+        "recency": 0.8161,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8371,
-      "importance": 0.8371,
-      "importance_score": 0.8371,
+      "score": 0.8297,
+      "importance": 0.8297,
+      "importance_score": 0.8297,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9617,
+        "recency": 0.9203,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8255,
-      "importance": 0.8255,
-      "importance_score": 0.8255,
+      "score": 0.8189,
+      "importance": 0.8189,
+      "importance_score": 0.8189,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8527,
+        "recency": 0.8159,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -313,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8244,
-      "importance": 0.8244,
-      "importance_score": 0.8244,
+      "score": 0.8178,
+      "importance": 0.8178,
+      "importance_score": 0.8178,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8465,
+        "recency": 0.8101,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -400,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8211,
-      "importance": 0.8211,
-      "importance_score": 0.8211,
+      "score": 0.8147,
+      "importance": 0.8147,
+      "importance_score": 0.8147,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8284,
+        "recency": 0.7927,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,7 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -487,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8175,
-      "importance": 0.8175,
-      "importance_score": 0.8175,
+      "score": 0.8109,
+      "importance": 0.8109,
+      "importance_score": 0.8109,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.853,
+        "recency": 0.8162,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,7 +522,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -574,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8368,
-      "importance": 0.8368,
-      "importance_score": 0.8368,
+      "score": 0.8293,
+      "importance": 0.8293,
+      "importance_score": 0.8293,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9599,
+        "recency": 0.9186,
         "story_heat": 0.0
       },
       "category": "official",
@@ -609,7 +609,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -661,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8347,
-      "importance": 0.8347,
-      "importance_score": 0.8347,
+      "score": 0.8283,
+      "importance": 0.8283,
+      "importance_score": 0.8283,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.826,
+        "recency": 0.7904,
         "story_heat": 0.0
       },
       "category": "official",
@@ -696,7 +696,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -748,15 +748,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8255,
-      "importance": 0.8255,
-      "importance_score": 0.8255,
+      "score": 0.8189,
+      "importance": 0.8189,
+      "importance_score": 0.8189,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8527,
+        "recency": 0.8159,
         "story_heat": 0.0
       },
       "category": "official",
@@ -783,7 +783,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -835,15 +835,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8175,
-      "importance": 0.8175,
-      "importance_score": 0.8175,
+      "score": 0.8109,
+      "importance": 0.8109,
+      "importance_score": 0.8109,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8527,
+        "recency": 0.8159,
         "story_heat": 0.0
       },
       "category": "official",
@@ -870,7 +870,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -922,15 +922,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8086,
-      "importance": 0.8086,
-      "importance_score": 0.8086,
+      "score": 0.8027,
+      "importance": 0.8027,
+      "importance_score": 0.8027,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7588,
+        "recency": 0.7261,
         "story_heat": 0.0
       },
       "category": "official",
@@ -957,7 +957,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -1009,15 +1009,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8346,
-      "importance": 0.8346,
-      "importance_score": 0.8346,
+      "score": 0.8276,
+      "importance": 0.8276,
+      "importance_score": 0.8276,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9033,
+        "recency": 0.8644,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1044,30 +1044,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
-      "story_id": "story_47fed604d87d",
-      "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-      "url": "https://www.aibase.com/news/32914",
-      "primary_url": "https://www.aibase.com/news/32914",
+      "story_id": "story_49409f351b08",
+      "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+      "url": "https://www.aibase.com/news/32933",
+      "primary_url": "https://www.aibase.com/news/32933",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-          "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-          "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "id": "15d97625c8492f249035253f7f226e826334e457",
+          "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+          "title_zh": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
           "title_en": null,
-          "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "title_original": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32914",
+          "url": "https://www.aibase.com/news/32933",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T05:02:17.167370Z",
+          "published_at": "2026-12-16T08:05:11.546700Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1078,18 +1078,18 @@
       ],
       "items": [
         {
-          "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-          "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-          "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "id": "15d97625c8492f249035253f7f226e826334e457",
+          "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+          "title_zh": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
           "title_en": null,
-          "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "title_original": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32914",
+          "url": "https://www.aibase.com/news/32933",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T05:02:17.167370Z",
+          "published_at": "2026-12-16T08:05:11.546700Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1112,17 +1112,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T05:02:17.167370Z",
-      "latest_at": "2026-12-16T05:02:17.167370Z",
+      "earliest_at": "2026-12-16T08:05:11.546700Z",
+      "latest_at": "2026-12-16T08:05:11.546700Z",
       "primary_item": {
-        "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-        "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-        "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+        "id": "15d97625c8492f249035253f7f226e826334e457",
+        "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+        "title_zh": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
         "title_en": null,
-        "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+        "title_original": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32914",
+        "url": "https://www.aibase.com/news/32933",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1130,7 +1130,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -1182,15 +1182,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8274,
-      "importance": 0.8274,
-      "importance_score": 0.8274,
+      "score": 0.8211,
+      "importance": 0.8211,
+      "importance_score": 0.8211,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8191,
+        "recency": 0.7838,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1217,7 +1217,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -1269,15 +1269,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.811,
-      "importance": 0.811,
-      "importance_score": 0.811,
+      "score": 0.8046,
+      "importance": 0.8046,
+      "importance_score": 0.8046,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8165,
+        "recency": 0.7813,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1304,94 +1304,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
-      "story_id": "story_275269d34b45",
-      "title": "Meesho 如何让 AI 清除低风险的拉取请求 / How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "primary_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
+      "story_id": "story_beef52ece455",
+      "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+      "url": "https://www.aibase.com/news/32934",
+      "primary_url": "https://www.aibase.com/news/32934",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-          "title": "Meesho 如何让 AI 清除低风险的拉取请求 / How Meesho lets AI clear low-risk pull requests",
-          "title_zh": "Meesho 如何让 AI 清除低风险的拉取请求",
-          "title_en": "How Meesho lets AI clear low-risk pull requests",
-          "title_original": "How Meesho lets AI clear low-risk pull requests",
+          "id": "26ed08fdb6671d42672f0d056b9a863518adf186",
+          "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+          "title_zh": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+          "title_en": null,
+          "title_original": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T08:00:00Z",
+          "url": "https://www.aibase.com/news/32934",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T08:05:11.546700Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-          "title": "Meesho 如何让 AI 清除低风险的拉取请求 / How Meesho lets AI clear low-risk pull requests",
-          "title_zh": "Meesho 如何让 AI 清除低风险的拉取请求",
-          "title_en": "How Meesho lets AI clear low-risk pull requests",
-          "title_original": "How Meesho lets AI clear low-risk pull requests",
+          "id": "26ed08fdb6671d42672f0d056b9a863518adf186",
+          "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+          "title_zh": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+          "title_en": null,
+          "title_original": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T08:00:00Z",
+          "url": "https://www.aibase.com/news/32934",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T08:05:11.546700Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8048,
-      "importance": 0.8048,
-      "importance_score": 0.8048,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.738,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T08:00:00Z",
-      "latest_at": "2026-12-15T08:00:00Z",
+      "earliest_at": "2026-12-16T08:05:11.546700Z",
+      "latest_at": "2026-12-16T08:05:11.546700Z",
       "primary_item": {
-        "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-        "title": "Meesho 如何让 AI 清除低风险的拉取请求 / How Meesho lets AI clear low-risk pull requests",
-        "title_zh": "Meesho 如何让 AI 清除低风险的拉取请求",
-        "title_en": "How Meesho lets AI clear low-risk pull requests",
-        "title_original": "How Meesho lets AI clear low-risk pull requests",
+        "id": "26ed08fdb6671d42672f0d056b9a863518adf186",
+        "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+        "title_zh": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+        "title_en": null,
+        "title_original": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/32934",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -1443,15 +1442,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8335,
-      "importance": 0.8335,
-      "importance_score": 0.8335,
+      "score": 0.8265,
+      "importance": 0.8265,
+      "importance_score": 0.8265,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8971,
+        "recency": 0.8585,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1478,93 +1477,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
-      }
-    },
-    {
-      "story_id": "story_f9b40f0b5b3f",
-      "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-      "url": "https://www.aibase.com/news/32916",
-      "primary_url": "https://www.aibase.com/news/32916",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "29c74094d91c46461cc61c0ac0af5acd388450d3",
-          "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-          "title_zh": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-          "title_en": null,
-          "title_original": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32916",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-16T05:02:17.167370Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "29c74094d91c46461cc61c0ac0af5acd388450d3",
-          "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-          "title_zh": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-          "title_en": null,
-          "title_original": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32916",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-16T05:02:17.167370Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T05:02:17.167370Z",
-      "latest_at": "2026-12-16T05:02:17.167370Z",
-      "primary_item": {
-        "id": "29c74094d91c46461cc61c0ac0af5acd388450d3",
-        "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-        "title_zh": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-        "title_en": null,
-        "title_original": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32916",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
@@ -1616,15 +1529,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8089,
-      "importance": 0.8089,
-      "importance_score": 0.8089,
+      "score": 0.8026,
+      "importance": 0.8026,
+      "importance_score": 0.8026,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8048,
+        "recency": 0.7701,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1651,67 +1564,153 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     },
     {
-      "story_id": "story_8261582bc7a2",
-      "title": "人工智能的使用正在加速。公司之间的差距也是如此。 / AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "primary_url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
+      "story_id": "story_68704f63668b",
+      "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+      "url": "https://www.aibase.com/news/32932",
+      "primary_url": "https://www.aibase.com/news/32932",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-          "title": "人工智能的使用正在加速。公司之间的差距也是如此。 / AI use is accelerating. So is the gap between companies.",
-          "title_zh": "人工智能的使用正在加速。公司之间的差距也是如此。",
-          "title_en": "AI use is accelerating. So is the gap between companies.",
-          "title_original": "AI use is accelerating. So is the gap between companies.",
+          "id": "9bcd1b4a26fcc99087869fb335080d8574821080",
+          "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+          "title_zh": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+          "title_en": null,
+          "title_original": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T06:00:00Z",
+          "url": "https://www.aibase.com/news/32932",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T08:05:11.546700Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-          "title": "人工智能的使用正在加速。公司之间的差距也是如此。 / AI use is accelerating. So is the gap between companies.",
-          "title_zh": "人工智能的使用正在加速。公司之间的差距也是如此。",
-          "title_en": "AI use is accelerating. So is the gap between companies.",
-          "title_original": "AI use is accelerating. So is the gap between companies.",
+          "id": "9bcd1b4a26fcc99087869fb335080d8574821080",
+          "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+          "title_zh": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+          "title_en": null,
+          "title_original": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T06:00:00Z",
+          "url": "https://www.aibase.com/news/32932",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T08:05:11.546700Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8011,
-      "importance": 0.8011,
-      "importance_score": 0.8011,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T08:05:11.546700Z",
+      "latest_at": "2026-12-16T08:05:11.546700Z",
+      "primary_item": {
+        "id": "9bcd1b4a26fcc99087869fb335080d8574821080",
+        "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+        "title_zh": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+        "title_en": null,
+        "title_original": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32932",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T08:09:15.869456Z"
+      }
+    },
+    {
+      "story_id": "story_880fa6d66edb",
+      "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+          "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T21:10:27Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+          "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T21:10:27Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8238,
+      "importance": 0.8238,
+      "importance_score": 0.8238,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.717,
+        "ai_relevance": 0.9,
+        "recency": 0.8542,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1720,25 +1719,25 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T06:00:00Z",
-      "latest_at": "2026-12-15T06:00:00Z",
+      "earliest_at": "2026-12-15T21:10:27Z",
+      "latest_at": "2026-12-15T21:10:27Z",
       "primary_item": {
-        "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-        "title": "人工智能的使用正在加速。公司之间的差距也是如此。 / AI use is accelerating. So is the gap between companies.",
-        "title_zh": "人工智能的使用正在加速。公司之间的差距也是如此。",
-        "title_en": "AI use is accelerating. So is the gap between companies.",
-        "title_original": "AI use is accelerating. So is the gap between companies.",
+        "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+        "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+        "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/enterprise-ai-in-2027",
-        "source": "OpenAI News",
+        "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T05:07:40.704627Z"
+        "scored_at": "2026-12-16T08:09:15.869456Z"
       }
     }
   ]
