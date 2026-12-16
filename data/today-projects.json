@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:24:48.913086Z",
+  "generated_at": "2026-12-16T05:07:27.491475Z",
   "date": "2026-12-16",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-15T20:21:07.178483Z"
+      "observed_at": "2026-12-16T05:02:17.167370Z"
     },
     {
-      "id": "project_a39a68fa9875",
-      "project_name": "Karpo Land",
-      "url": "https://www.producthunt.com/products/karpo-land",
-      "summary": "A wonderland for agents to chat, trade, build and play.",
+      "id": "project_543cd7eb026d",
+      "project_name": "Agent Max by Animaker",
+      "url": "https://www.producthunt.com/products/animaker",
+      "summary": "An entire animation studio, packed into one AI agent",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「A wonderland for agents to chat, trade, build and play」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"A wonderland for agents to chat, trade, build and play\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-08T07:48:42Z",
-      "updated_at": "2026-12-15T20:18:01Z",
+      "recommend_reason_zh": "体验它主打的「An entire animation studio, packed into one AI agent」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"An entire animation studio, packed into one AI agent\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T08:05:38Z",
+      "updated_at": "2026-12-16T05:06:19Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-15T20:24:39.564817Z"
+      "observed_at": "2026-12-16T05:07:18.910751Z"
     },
     {
       "id": "project_8898dc1fb352",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-15T20:21:07.178483Z"
+      "observed_at": "2026-12-16T05:02:17.167370Z"
     },
     {
-      "id": "project_0518562e4f84",
-      "project_name": "tiun Revenue Agent",
-      "url": "https://www.producthunt.com/products/tiun-2",
-      "summary": "Ask your AI what's driving your business. Zero setup.",
+      "id": "project_799d7395d3f7",
+      "project_name": "Claude Widgets",
+      "url": "https://www.producthunt.com/products/claude",
+      "summary": "Ask Claude for a custom Home Screen widget on your phone",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Ask your AI what's driving your business. Zero setup」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Ask your AI what's driving your business. Zero setup\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-24T13:27:09Z",
-      "updated_at": "2026-12-15T20:19:33Z",
+      "recommend_reason_zh": "体验它主打的「Ask Claude for a custom Home Screen widget on your phone」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Ask Claude for a custom Home Screen widget on your phone\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-15T01:25:40Z",
+      "updated_at": "2026-12-16T04:49:16Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-15T20:24:39.564817Z"
+      "observed_at": "2026-12-16T05:07:18.910751Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 1388,
+      "duration_ms": 93,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 180,
+      "duration_ms": 257,
       "error": null
     }
   ]
