@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:58:21.912487Z",
+  "generated_at": "2026-12-18T21:14:46.134359Z",
   "date": "2026-12-19",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-18T18:54:36.563128Z"
+      "observed_at": "2026-12-18T21:11:10.707044Z"
     },
     {
-      "id": "project_e4bd478f4726",
-      "project_name": "Inflow AI",
-      "url": "https://www.producthunt.com/products/meridian-16",
-      "summary": "Bring AI to every text field for context aware output",
+      "id": "project_66a483f6593c",
+      "project_name": "Hintora",
+      "url": "https://www.producthunt.com/products/hintora",
+      "summary": "Talk on facetime with an AI that can see your screen",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Bring AI to every text field for context aware output」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Bring AI to every text field for context aware output\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-17T13:48:13Z",
-      "updated_at": "2026-12-18T18:46:55Z",
+      "recommend_reason_zh": "体验它主打的「Talk on facetime with an AI that can see your screen」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Talk on facetime with an AI that can see your screen\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-03T05:42:35Z",
+      "updated_at": "2026-12-18T21:13:36Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-18T18:58:11.823889Z"
+      "observed_at": "2026-12-18T21:14:35.740429Z"
     },
     {
       "id": "project_9846d6d6f7aa",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-18T18:54:36.563128Z"
+      "observed_at": "2026-12-18T21:11:10.707044Z"
     },
     {
-      "id": "project_69b34829f186",
-      "project_name": "Swytchcode Agent Policies",
-      "url": "https://www.producthunt.com/products/swytchcode",
-      "summary": "Control how AI agents access and execute APIs",
+      "id": "project_dd799f6b25fc",
+      "project_name": "Copostr",
+      "url": "https://www.producthunt.com/products/copostr",
+      "summary": "Get a ton of content scheduled, from one AI interview",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Control how AI agents access and execute APIs」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Control how AI agents access and execute APIs\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-05T15:35:12Z",
-      "updated_at": "2026-12-18T18:49:07Z",
+      "recommend_reason_zh": "体验它主打的「Get a ton of content scheduled, from one AI interview」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Get a ton of content scheduled, from one AI interview\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-16T19:38:58Z",
+      "updated_at": "2026-12-18T20:26:34Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-18T18:58:11.823889Z"
+      "observed_at": "2026-12-18T21:14:35.740429Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 13,
-      "duration_ms": 1673,
+      "duration_ms": 163,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 366,
+      "duration_ms": 314,
       "error": null
     }
   ]
