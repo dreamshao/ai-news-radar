@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:40:32.793023Z",
+  "generated_at": "2026-12-18T11:22:50.300265Z",
   "date": "2026-12-18",
   "total_items": 4,
   "items": [
@@ -15,49 +15,49 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-18T06:36:56.331951Z"
+      "observed_at": "2026-12-18T11:19:07.741291Z"
     },
     {
-      "id": "project_88b3aa71cb95",
-      "project_name": "Vibe Buddy",
-      "url": "https://www.producthunt.com/products/vibe-buddy",
-      "summary": "The desk robot that keeps an eye on your AI",
+      "id": "project_e98bebf20449",
+      "project_name": "OpenQodex",
+      "url": "https://www.producthunt.com/products/openqodex",
+      "summary": "Open source AI code review with your own AI subscription",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「The desk robot that keeps an eye on your AI」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"The desk robot that keeps an eye on your AI\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-12T00:51:14Z",
-      "updated_at": "2026-12-18T06:22:36Z",
+      "recommend_reason_zh": "拿一段自己的代码试试它的 AI 审查，看看能否发现遗漏的问题。",
+      "recommend_reason_en": "Run its AI review on a piece of your own code and see whether it catches anything you missed.",
+      "published_at": "2026-12-17T07:37:07Z",
+      "updated_at": "2026-12-18T11:21:39Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-18T06:40:24.652875Z"
+      "observed_at": "2026-12-18T11:22:39.375450Z"
     },
     {
-      "id": "project_dd219ead6163",
-      "project_name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "id": "project_9846d6d6f7aa",
+      "project_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "summary": "Skills for the Gemini API, SDK and model/agent interactions",
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
-      "recommend_reason_zh": "看看这个开源项目的「from vibe coding to agentic engineering - practice makes claude perfect」能力，判断能否用到你手头的任务中。",
-      "recommend_reason_en": "Take a look at what this open-source project offers (\"from vibe coding to agentic engineering - practice makes claude perfect\") and judge whether it fits a task you have on hand.",
+      "recommend_reason_zh": "看看这个开源项目的「Skills for the Gemini API, SDK and model/agent interactions」能力，判断能否用到你手头的任务中。",
+      "recommend_reason_en": "Take a look at what this open-source project offers (\"Skills for the Gemini API, SDK and model/agent interactions\") and judge whether it fits a task you have on hand.",
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-18T06:36:56.331951Z"
+      "observed_at": "2026-12-18T11:19:07.741291Z"
     },
     {
-      "id": "project_34ff33f9cdc4",
-      "project_name": "Ateve",
-      "url": "https://www.producthunt.com/products/ateve",
-      "summary": "Search built for AI Agents for a fraction of the cost of Exa",
+      "id": "project_cbbadfad6968",
+      "project_name": "agentcall",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "summary": "Your AI agents join meetings and speak 90+ languages",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Search built for AI Agents for a fraction of the cost of Exa」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Search built for AI Agents for a fraction of the cost of Exa\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-15T14:12:03Z",
-      "updated_at": "2026-12-18T06:38:38Z",
+      "recommend_reason_zh": "体验它主打的「Your AI agents join meetings and speak 90+ languages」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Your AI agents join meetings and speak 90+ languages\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T08:59:36Z",
+      "updated_at": "2026-12-18T11:20:30Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-18T06:40:24.652875Z"
+      "observed_at": "2026-12-18T11:22:39.375450Z"
     }
   ],
   "sources": [
@@ -65,16 +65,16 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 11,
-      "duration_ms": 1114,
+      "item_count": 13,
+      "duration_ms": 301,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 49,
-      "duration_ms": 73,
+      "item_count": 50,
+      "duration_ms": 113,
       "error": null
     }
   ]
