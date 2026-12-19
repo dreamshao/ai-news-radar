@@ -5,16 +5,8 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 02:10:55 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 08:00:04 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
-<item>
-<title>Introducing GPT-Live-1.2 with full-duplex video</title>
-<link>https://openai.com/index/introducing-gpt-live-1-2</link>
-<guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
-<description>Introducing GPT-Live-1.2 with full-duplex video (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Fri, 18 Dec 2026 16:47:51 +0000</pubDate>
-</item>
 <item>
 <title>Gemini Helium in GitHub Copilot</title>
 <link>https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot</link>
@@ -22,14 +14,6 @@
 <description>Gemini Helium in GitHub Copilot (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Fri, 18 Dec 2026 18:58:43 +0000</pubDate>
-</item>
-<item>
-<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-<description>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>Adding custom CodeQL queries to Code Scanning</title>
@@ -48,6 +32,14 @@
 <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+<link>https://openai.com/index/human-oversight-of-ai-research</link>
+<guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+<description>Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+</item>
+<item>
 <title>GitHub Copilot models deprecated on December 18, 2026</title>
 <link>https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026</guid>
@@ -56,28 +48,12 @@
 <pubDate>Fri, 18 Dec 2026 19:18:01 +0000</pubDate>
 </item>
 <item>
-<title>How we built Intelligent UI in ChatGPT</title>
-<link>https://openai.com/index/how-we-built-intelligent-ui</link>
-<guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-<description>How we built Intelligent UI in ChatGPT (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-</item>
-<item>
 <title>GitHub Apps now trust Actions workflows as credentials</title>
 <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</guid>
 <description>GitHub Apps now trust Actions workflows as credentials (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Fri, 18 Dec 2026 19:13:01 +0000</pubDate>
-</item>
-<item>
-<title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-<link>https://openai.com/index/human-oversight-of-ai-research</link>
-<guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
-<description>Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
@@ -160,12 +136,36 @@
 <pubDate>Fri, 18 Dec 2026 11:19:07 +0000</pubDate>
 </item>
 <item>
+<title>扩大我们在人工智能研究方面的保障措施</title>
+<link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+<description>扩大我们在人工智能研究方面的保障措施 (www.anthropic.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sat, 19 Dec 2026 03:59:32 +0000</pubDate>
+</item>
+<item>
 <title>Anthropic 已验证的 Rattle 解析器中的三个漏洞</title>
 <link>https://modulovalue.com/blog/bugs-in-a-verified-parser</link>
 <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser</guid>
 <description>Anthropic 已验证的 Rattle 解析器中的三个漏洞 (modulovalue.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sat, 19 Dec 2026 00:31:45 +0000</pubDate>
+</item>
+<item>
+<title>消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具</title>
+<link>https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</link>
+<guid isPermaLink="true">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</guid>
+<description>消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 (apnews.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Fri, 18 Dec 2026 23:59:38 +0000</pubDate>
+</item>
+<item>
+<title>Ask HN: 在 AI 时代，LICENCE 有什么意义？</title>
+<link>https://news.ycombinator.com/item?id=50954030</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50954030</guid>
+<description>Ask HN: 在 AI 时代，LICENCE 有什么意义？ (news.ycombinator.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Fri, 18 Dec 2026 22:07:41 +0000</pubDate>
 </item>
 </channel>
 </rss>

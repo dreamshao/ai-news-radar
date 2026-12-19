@@ -1,162 +1,8 @@
 {
-  "generated_at": "2026-12-19T02:10:55.485741Z",
+  "generated_at": "2026-12-19T08:00:04.457474Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
-    {
-      "story_id": "story_95da44b6d290",
-      "title": "支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "primary_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
-          "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-          "title": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": null,
-          "title_original": "支持全双工视频的 GPT‑Live‑1.2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T16:47:51.955000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "12180a751e55065210bc5283a64c8b46dc5d0cd3",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T16:04:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "OpenAI News",
-        "openai.com"
-      ],
-      "items": [
-        {
-          "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
-          "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-          "title": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": null,
-          "title_original": "支持全双工视频的 GPT‑Live‑1.2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T16:47:51.955000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "12180a751e55065210bc5283a64c8b46dc5d0cd3",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T16:04:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.8684,
-      "importance": 0.8684,
-      "importance_score": 0.8684,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7691,
-        "story_heat": 0.5
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T08:00:00Z",
-      "latest_at": "2026-12-18T16:47:51.955000Z",
-      "primary_item": {
-        "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
-        "title": "支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-        "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-        "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
-        "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
-      }
-    },
     {
       "story_id": "story_46361161c9bc",
       "title": "Gemini Helium in GitHub Copilot",
@@ -206,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8422,
-      "importance": 0.8422,
-      "importance_score": 0.8422,
+      "score": 0.8291,
+      "importance": 0.8291,
+      "importance_score": 0.8291,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9012,
+        "recency": 0.8286,
         "story_heat": 0.0
       },
       "category": "official",
@@ -241,94 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
-      }
-    },
-    {
-      "story_id": "story_d7fd1369124f",
-      "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_zh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要",
-          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T05:00:13Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_zh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要",
-          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T05:00:13Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8206,
-      "importance": 0.8206,
-      "importance_score": 0.8206,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.99,
-        "recency": 0.7365,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T05:00:13Z",
-      "latest_at": "2026-12-18T05:00:13Z",
-      "primary_item": {
-        "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-        "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "title_zh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要",
-        "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -380,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8194,
-      "importance": 0.8194,
-      "importance_score": 0.8194,
+      "score": 0.8069,
+      "importance": 0.8069,
+      "importance_score": 0.8069,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8633,
+        "recency": 0.7937,
         "story_heat": 0.0
       },
       "category": "official",
@@ -415,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -467,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8194,
-      "importance": 0.8194,
-      "importance_score": 0.8194,
+      "score": 0.8069,
+      "importance": 0.8069,
+      "importance_score": 0.8069,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8633,
+        "recency": 0.7937,
         "story_heat": 0.0
       },
       "category": "official",
@@ -502,268 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
-      }
-    },
-    {
-      "story_id": "story_3d90968c8468",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
-          "title_en": "GitHub Copilot models deprecated on December 18, 2026",
-          "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:18:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
-          "title_en": "GitHub Copilot models deprecated on December 18, 2026",
-          "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:18:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.835,
-      "importance": 0.835,
-      "importance_score": 0.835,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9054,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T19:18:01Z",
-      "latest_at": "2026-12-18T19:18:01Z",
-      "primary_item": {
-        "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-        "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
-        "title_en": "GitHub Copilot models deprecated on December 18, 2026",
-        "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
-      }
-    },
-    {
-      "story_id": "story_421112a64e6c",
-      "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "primary_url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
-          "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
-          "title_zh": "我们如何在 ChatGPT 中构建智能 UI",
-          "title_en": "How we built Intelligent UI in ChatGPT",
-          "title_original": "How we built Intelligent UI in ChatGPT",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
-          "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
-          "title_zh": "我们如何在 ChatGPT 中构建智能 UI",
-          "title_en": "How we built Intelligent UI in ChatGPT",
-          "title_original": "How we built Intelligent UI in ChatGPT",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8184,
-      "importance": 0.8184,
-      "importance_score": 0.8184,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7691,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T08:00:00Z",
-      "latest_at": "2026-12-18T08:00:00Z",
-      "primary_item": {
-        "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
-        "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
-        "title_zh": "我们如何在 ChatGPT 中构建智能 UI",
-        "title_en": "How we built Intelligent UI in ChatGPT",
-        "title_original": "How we built Intelligent UI in ChatGPT",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/how-we-built-intelligent-ui",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
-      }
-    },
-    {
-      "story_id": "story_0ca638711cb6",
-      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
-          "title_en": "GitHub Apps now trust Actions workflows as credentials",
-          "title_original": "GitHub Apps now trust Actions workflows as credentials",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:13:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
-          "title_en": "GitHub Apps now trust Actions workflows as credentials",
-          "title_original": "GitHub Apps now trust Actions workflows as credentials",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:13:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8268,
-      "importance": 0.8268,
-      "importance_score": 0.8268,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9043,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T19:13:01Z",
-      "latest_at": "2026-12-18T19:13:01Z",
-      "primary_item": {
-        "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-        "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-        "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
-        "title_en": "GitHub Apps now trust Actions workflows as credentials",
-        "title_original": "GitHub Apps now trust Actions workflows as credentials",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -815,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8176,
-      "importance": 0.8176,
-      "importance_score": 0.8176,
+      "score": 0.8059,
+      "importance": 0.8059,
+      "importance_score": 0.8059,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.809,
+        "recency": 0.7438,
         "story_heat": 0.0
       },
       "category": "official",
@@ -850,7 +348,181 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
+      }
+    },
+    {
+      "story_id": "story_3d90968c8468",
+      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+          "title_en": "GitHub Copilot models deprecated on December 18, 2026",
+          "title_original": "GitHub Copilot models deprecated on December 18, 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T19:18:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+          "title_en": "GitHub Copilot models deprecated on December 18, 2026",
+          "title_original": "GitHub Copilot models deprecated on December 18, 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T19:18:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8218,
+      "importance": 0.8218,
+      "importance_score": 0.8218,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8324,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T19:18:01Z",
+      "latest_at": "2026-12-18T19:18:01Z",
+      "primary_item": {
+        "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
+        "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+        "title_en": "GitHub Copilot models deprecated on December 18, 2026",
+        "title_original": "GitHub Copilot models deprecated on December 18, 2026",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T08:04:38.328305Z"
+      }
+    },
+    {
+      "story_id": "story_0ca638711cb6",
+      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
+          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+          "title_en": "GitHub Apps now trust Actions workflows as credentials",
+          "title_original": "GitHub Apps now trust Actions workflows as credentials",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T19:13:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
+          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+          "title_en": "GitHub Apps now trust Actions workflows as credentials",
+          "title_original": "GitHub Apps now trust Actions workflows as credentials",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T19:13:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8137,
+      "importance": 0.8137,
+      "importance_score": 0.8137,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8314,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T19:13:01Z",
+      "latest_at": "2026-12-18T19:13:01Z",
+      "primary_item": {
+        "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
+        "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+        "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+        "title_en": "GitHub Apps now trust Actions workflows as credentials",
+        "title_original": "GitHub Apps now trust Actions workflows as credentials",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -902,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7211,
+      "importance": 0.7211,
+      "importance_score": 0.7211,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8068,
+        "recency": 0.7418,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -935,7 +607,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -987,15 +659,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.822,
-      "importance": 0.822,
-      "importance_score": 0.822,
+      "score": 0.8099,
+      "importance": 0.8099,
+      "importance_score": 0.8099,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8332,
+        "recency": 0.766,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1022,7 +694,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1074,15 +746,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7211,
+      "importance": 0.7211,
+      "importance_score": 0.7211,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8068,
+        "recency": 0.7418,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1107,7 +779,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1159,15 +831,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8141,
-      "importance": 0.8141,
-      "importance_score": 0.8141,
+      "score": 0.802,
+      "importance": 0.802,
+      "importance_score": 0.802,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8341,
+        "recency": 0.7669,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1194,7 +866,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1278,15 +950,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6748,
-      "importance": 0.6748,
-      "importance_score": 0.6748,
+      "score": 0.6618,
+      "importance": 0.6618,
+      "importance_score": 0.6618,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.78,
         "ai_relevance": 0.76,
-        "recency": 0.9003,
+        "recency": 0.8278,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1311,7 +983,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1363,15 +1035,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7211,
+      "importance": 0.7211,
+      "importance_score": 0.7211,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8068,
+        "recency": 0.7418,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1396,7 +1068,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1448,15 +1120,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7211,
+      "importance": 0.7211,
+      "importance_score": 0.7211,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8068,
+        "recency": 0.7418,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1481,7 +1153,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1533,15 +1205,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7211,
+      "importance": 0.7211,
+      "importance_score": 0.7211,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8068,
+        "recency": 0.7418,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1566,7 +1238,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1651,15 +1323,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5941,
-      "importance": 0.5941,
-      "importance_score": 0.5941,
+      "score": 0.5796,
+      "importance": 0.5796,
+      "importance_score": 0.5796,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9992,
+        "recency": 0.9187,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1684,7 +1356,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1736,15 +1408,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7211,
+      "importance": 0.7211,
+      "importance_score": 0.7211,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8068,
+        "recency": 0.7418,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1769,7 +1441,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
+      }
+    },
+    {
+      "story_id": "story_304d86ca9fa3",
+      "title": "扩大我们在人工智能研究方面的保障措施",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "primary_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "www.anthropic.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "65006c3151f24b2dee310ea5da76aef24f37b8c2",
+          "title": "扩大我们在人工智能研究方面的保障措施",
+          "title_zh": "扩大我们在人工智能研究方面的保障措施",
+          "title_en": null,
+          "title_original": "扩大我们在人工智能研究方面的保障措施",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T03:59:32.302000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f7a661736cbab11821e3d71b792e9206ef2963d3",
+          "title": "扩大我们在人工智能研究方面的保障措施 / Expanding our safeguards on AI research",
+          "title_zh": "扩大我们在人工智能研究方面的保障措施",
+          "title_en": "Expanding our safeguards on AI research",
+          "title_original": "Expanding our safeguards on AI research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T01:45:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6636ac81556b64970a7f0241fc2eaae8fd51eb77",
+          "title": "扩大对人工智能研究的保障 / Expanding our safeguards on AI research",
+          "title_zh": "扩大对人工智能研究的保障",
+          "title_en": "Expanding our safeguards on AI research",
+          "title_original": "Expanding our safeguards on AI research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50960304",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T01:45:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.anthropic.com"
+      ],
+      "items": [
+        {
+          "id": "65006c3151f24b2dee310ea5da76aef24f37b8c2",
+          "title": "扩大我们在人工智能研究方面的保障措施",
+          "title_zh": "扩大我们在人工智能研究方面的保障措施",
+          "title_en": null,
+          "title_original": "扩大我们在人工智能研究方面的保障措施",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T03:59:32.302000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f7a661736cbab11821e3d71b792e9206ef2963d3",
+          "title": "扩大我们在人工智能研究方面的保障措施 / Expanding our safeguards on AI research",
+          "title_zh": "扩大我们在人工智能研究方面的保障措施",
+          "title_en": "Expanding our safeguards on AI research",
+          "title_original": "Expanding our safeguards on AI research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T01:45:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6636ac81556b64970a7f0241fc2eaae8fd51eb77",
+          "title": "扩大对人工智能研究的保障 / Expanding our safeguards on AI research",
+          "title_zh": "扩大对人工智能研究的保障",
+          "title_en": "Expanding our safeguards on AI research",
+          "title_original": "Expanding our safeguards on AI research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50960304",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T01:45:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5607,
+      "importance": 0.5607,
+      "importance_score": 0.5607,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9438,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T01:45:19Z",
+      "latest_at": "2026-12-19T03:59:32.302000Z",
+      "primary_item": {
+        "id": "65006c3151f24b2dee310ea5da76aef24f37b8c2",
+        "title": "扩大我们在人工智能研究方面的保障措施",
+        "title_zh": "扩大我们在人工智能研究方面的保障措施",
+        "title_en": null,
+        "title_original": "扩大我们在人工智能研究方面的保障措施",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "source": "www.anthropic.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     },
     {
@@ -1887,15 +1710,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5666,
-      "importance": 0.5666,
-      "importance_score": 0.5666,
+      "score": 0.5524,
+      "importance": 0.5524,
+      "importance_score": 0.5524,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9764,
+        "recency": 0.8977,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1920,7 +1743,309 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T02:14:41.472603Z"
+        "scored_at": "2026-12-19T08:04:38.328305Z"
+      }
+    },
+    {
+      "story_id": "story_e41b6b37f239",
+      "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "primary_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "apnews.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_en": null,
+          "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "apnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T23:59:38.631000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c068567cc262ab16201307b164e4653ac08b582f",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T18:16:57Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
+          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_zh": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具",
+          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50955160",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T18:16:57Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "apnews.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_en": null,
+          "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "apnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T23:59:38.631000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c068567cc262ab16201307b164e4653ac08b582f",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T18:16:57Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
+          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_zh": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具",
+          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50955160",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T18:16:57Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5511,
+      "importance": 0.5511,
+      "importance_score": 0.5511,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8908,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T18:16:57Z",
+      "latest_at": "2026-12-18T23:59:38.631000Z",
+      "primary_item": {
+        "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+        "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+        "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+        "title_en": null,
+        "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "source": "apnews.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T08:04:38.328305Z"
+      }
+    },
+    {
+      "story_id": "story_9081cc1821e9",
+      "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "primary_url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
+          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "title_en": null,
+          "title_original": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T22:07:41.050000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3a23bc6d8a5226c864106b9bf54f44185b6d1032",
+          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
+          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "title_en": "Ask HN: What is the point of LICENCE in AI age?",
+          "title_original": "Ask HN: What is the point of LICENCE in AI age?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T16:59:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
+          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in the AI age?",
+          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "title_en": "Ask HN: What is the point of LICENCE in the AI age?",
+          "title_original": "Ask HN: What is the point of LICENCE in the AI age?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T16:59:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
+          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "title_en": null,
+          "title_original": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T22:07:41.050000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3a23bc6d8a5226c864106b9bf54f44185b6d1032",
+          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
+          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "title_en": "Ask HN: What is the point of LICENCE in AI age?",
+          "title_original": "Ask HN: What is the point of LICENCE in AI age?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T16:59:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
+          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in the AI age?",
+          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "title_en": "Ask HN: What is the point of LICENCE in the AI age?",
+          "title_original": "Ask HN: What is the point of LICENCE in the AI age?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T16:59:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5469,
+      "importance": 0.5469,
+      "importance_score": 0.5469,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8671,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T16:59:32Z",
+      "latest_at": "2026-12-18T22:07:41.050000Z",
+      "primary_item": {
+        "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
+        "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+        "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+        "title_en": null,
+        "title_original": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=50954030",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T08:04:38.328305Z"
       }
     }
   ]
