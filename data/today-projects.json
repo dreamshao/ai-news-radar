@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T15:58:08.790589Z",
-  "date": "2026-12-19",
+  "generated_at": "2026-12-19T20:22:06.743955Z",
+  "date": "2026-12-20",
   "total_items": 4,
   "items": [
     {
@@ -15,7 +15,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-19T15:54:24.002303Z"
+      "observed_at": "2026-12-19T20:18:23.509001Z"
     },
     {
       "id": "project_2969dbe02f15",
@@ -27,9 +27,9 @@
       "recommend_reason_zh": "体验它主打的「The design system your AI agent writes, checks and runs」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"The design system your AI agent writes, checks and runs\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-07T22:52:51Z",
-      "updated_at": "2026-12-19T15:56:56Z",
+      "updated_at": "2026-12-19T20:18:00Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-19T15:57:58.639724Z"
+      "observed_at": "2026-12-19T20:21:57.202259Z"
     },
     {
       "id": "project_fd0b5ad66704",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-19T15:54:24.002303Z"
+      "observed_at": "2026-12-19T20:18:23.509001Z"
     },
     {
-      "id": "project_34614b84db0d",
-      "project_name": "ABBYY FineParser",
-      "url": "https://www.producthunt.com/products/abbyy-fineparser",
-      "summary": "Self-hosted document parsing that cuts LLM tokens by 40%",
+      "id": "project_d0421216fb9a",
+      "project_name": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "summary": "Protect your likeness from unauthorized AI avatar creation",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Self-hosted document parsing that cuts LLM tokens by 40%」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Self-hosted document parsing that cuts LLM tokens by 40%\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-08T17:52:40Z",
-      "updated_at": "2026-12-19T14:40:07Z",
+      "recommend_reason_zh": "体验它主打的「Protect your likeness from unauthorized AI avatar creation」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Protect your likeness from unauthorized AI avatar creation\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-18T14:53:02Z",
+      "updated_at": "2026-12-19T20:13:53Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-19T15:57:58.639724Z"
+      "observed_at": "2026-12-19T20:21:57.202259Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 14,
-      "duration_ms": 1135,
+      "duration_ms": 225,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 49,
-      "duration_ms": 112,
+      "duration_ms": 324,
       "error": null
     }
   ]
