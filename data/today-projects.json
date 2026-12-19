@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:14:46.134359Z",
+  "generated_at": "2026-12-19T00:39:07.239019Z",
   "date": "2026-12-19",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-18T21:11:10.707044Z"
+      "observed_at": "2026-12-19T00:35:31.820679Z"
     },
     {
-      "id": "project_66a483f6593c",
-      "project_name": "Hintora",
-      "url": "https://www.producthunt.com/products/hintora",
-      "summary": "Talk on facetime with an AI that can see your screen",
+      "id": "project_e473e3090e06",
+      "project_name": "Gesit",
+      "url": "https://www.producthunt.com/products/gesit",
+      "summary": "Hands, eyes and ears for any AI app, and for accessibility",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Talk on facetime with an AI that can see your screen」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Talk on facetime with an AI that can see your screen\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-03T05:42:35Z",
-      "updated_at": "2026-12-18T21:13:36Z",
+      "recommend_reason_zh": "体验它主打的「Hands, eyes and ears for any AI app, and for accessibility」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Hands, eyes and ears for any AI app, and for accessibility\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-16T13:17:06Z",
+      "updated_at": "2026-12-18T22:31:13Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-18T21:14:35.740429Z"
+      "observed_at": "2026-12-19T00:38:57.255348Z"
     },
     {
       "id": "project_9846d6d6f7aa",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-18T21:11:10.707044Z"
+      "observed_at": "2026-12-19T00:35:31.820679Z"
     },
     {
-      "id": "project_dd799f6b25fc",
-      "project_name": "Copostr",
-      "url": "https://www.producthunt.com/products/copostr",
-      "summary": "Get a ton of content scheduled, from one AI interview",
+      "id": "project_cbbadfad6968",
+      "project_name": "Agentcall",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "summary": "Your AI agents join meetings and speak 90+ languages",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Get a ton of content scheduled, from one AI interview」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Get a ton of content scheduled, from one AI interview\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-16T19:38:58Z",
-      "updated_at": "2026-12-18T20:26:34Z",
+      "recommend_reason_zh": "体验它主打的「Your AI agents join meetings and speak 90+ languages」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Your AI agents join meetings and speak 90+ languages\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T08:59:36Z",
+      "updated_at": "2026-12-19T00:18:01Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-18T21:14:35.740429Z"
+      "observed_at": "2026-12-19T00:38:57.255348Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 13,
-      "duration_ms": 163,
+      "duration_ms": 156,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 314,
+      "duration_ms": 78,
       "error": null
     }
   ]
