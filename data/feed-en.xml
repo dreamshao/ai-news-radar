@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:17:04 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:54:24 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Gemini Helium in GitHub Copilot</title>
@@ -61,7 +61,15 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/deepseek</guid>
 <description>Open-weight 1M-context model with parallel tool execution (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sat, 19 Dec 2026 14:20:41 +0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:51:20 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 正在成为对科学自由最大的威胁之一</title>
+<link>https://twitter.com/mark_k/status/2134189805395120497</link>
+<guid isPermaLink="true">https://twitter.com/mark_k/status/2134189805395120497</guid>
+<description>Anthropic 正在成为对科学自由最大的威胁之一 (twitter.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sat, 19 Dec 2026 15:27:40 +0000</pubDate>
 </item>
 <item>
 <title>HiveForensics-AI/knolo-core — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</title>
@@ -112,14 +120,6 @@
 <pubDate>Fri, 18 Dec 2026 22:07:41 +0000</pubDate>
 </item>
 <item>
-<title>我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。</title>
-<link>https://twitter.com/NeelNanda5/status/2134011578966216936</link>
-<guid isPermaLink="true">https://twitter.com/NeelNanda5/status/2134011578966216936</guid>
-<description>我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。 (twitter.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Fri, 18 Dec 2026 21:19:45 +0000</pubDate>
-</item>
-<item>
 <title>Show HN: ML News – Hacker News for machine learning related content</title>
 <link>https://mlnews.fyi</link>
 <guid isPermaLink="true">https://mlnews.fyi</guid>
@@ -142,6 +142,14 @@
 <description>Muse Glimmer 30B (dev.meta.ai)</description>
 <category>Worth watching</category>
 <pubDate>Fri, 18 Dec 2026 22:55:27 +0000</pubDate>
+</item>
+<item>
+<title>我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。</title>
+<link>https://twitter.com/NeelNanda5/status/2134011578966216936</link>
+<guid isPermaLink="true">https://twitter.com/NeelNanda5/status/2134011578966216936</guid>
+<description>我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。 (twitter.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Fri, 18 Dec 2026 21:19:45 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 的 Rattle 语言</title>
