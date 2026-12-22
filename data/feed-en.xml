@@ -5,8 +5,32 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 15:53:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:25:49 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+<link>https://openai.com/index/chatgpt-financial-services-updates</link>
+<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+<description>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Secret scanning adds a detector for Confluent</title>
+<link>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</guid>
+<description>Secret scanning adds a detector for Confluent (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 22 Dec 2026 17:07:53 +0000</pubDate>
+</item>
+<item>
+<title>What if your data analytics agent can learn in between requests?</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</guid>
+<description>What if your data analytics agent can learn in between requests? (GitHub AI &amp; ML)</description>
+<category>Official update</category>
+<pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Bringing real-time security oversight to AI agents</title>
 <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</link>
@@ -14,6 +38,22 @@
 <description>Bringing real-time security oversight to AI agents (Google DeepMind)</description>
 <category>Official update</category>
 <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+</item>
+<item>
+<title>Public monitoring adds alerts for generic patterns</title>
+<link>https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</guid>
+<description>Public monitoring adds alerts for generic patterns (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 22 Dec 2026 17:03:34 +0000</pubDate>
+</item>
+<item>
+<title>An update on OpenAI’s approach to safety cases</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+<description>An update on OpenAI’s approach to safety cases (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
@@ -24,12 +64,12 @@
 <pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
 </item>
 <item>
-<title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
-<link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
-<description>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+<title>AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网</title>
+<link>https://www.aibase.com/news/33045</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33045</guid>
+<description>AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 22 Dec 2026 12:42:19 +0000</pubDate>
 </item>
 <item>
 <title>Opening an OpenAI Office in Canada</title>
@@ -40,28 +80,12 @@
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>70 of our most helpful tips and prompts of 2026</title>
-<link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026</guid>
-<description>70 of our most helpful tips and prompts of 2026 (Google AI Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
-<title>These are the Copilot skills GitHub employees use every day</title>
-<link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day</link>
-<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day</guid>
-<description>These are the Copilot skills GitHub employees use every day (GitHub AI &amp; ML)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-<link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-<description>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+<title>AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成</title>
+<link>https://www.aibase.com/news/33049</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33049</guid>
+<description>AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 22 Dec 2026 12:42:19 +0000</pubDate>
 </item>
 <item>
 <title>Email notification fixes on github.com</title>
@@ -70,38 +94,6 @@
 <description>Email notification fixes on github.com (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 22:29:48 +0000</pubDate>
-</item>
-<item>
-<title>Highlights from Git 2.98</title>
-<link>https://blog.github.com/open-source/git/highlights-from-git-2-98</link>
-<guid isPermaLink="true">https://blog.github.com/open-source/git/highlights-from-git-2-98</guid>
-<description>Highlights from Git 2.98 (GitHub AI &amp; ML)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
-</item>
-<item>
-<title>AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网</title>
-<link>https://www.aibase.com/news/33045</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33045</guid>
-<description>AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 22 Dec 2026 12:42:19 +0000</pubDate>
-</item>
-<item>
-<title>Issue timeline preview on by default and draft issue status</title>
-<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
-<description>Issue timeline preview on by default and draft issue status (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
-</item>
-<item>
-<title>AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成</title>
-<link>https://www.aibase.com/news/33049</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33049</guid>
-<description>AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 22 Dec 2026 12:42:19 +0000</pubDate>
 </item>
 <item>
 <title>Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元</title>
@@ -144,14 +136,6 @@
 <pubDate>Tue, 22 Dec 2026 02:39:42 +0000</pubDate>
 </item>
 <item>
-<title>How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed</title>
-<link>https://www.youtube.com/watch?v=Jb9useQG_TE</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=Jb9useQG_TE</guid>
-<description>How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed (Follow Builders · Podcast · Latent Space)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 20:35:49 +0000</pubDate>
-</item>
-<item>
 <title>AI 替你约饭局！Meta 上线 Muse Network 打通好友助手</title>
 <link>https://www.aibase.com/news/33042</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33042</guid>
@@ -160,12 +144,28 @@
 <pubDate>Tue, 22 Dec 2026 07:34:27 +0000</pubDate>
 </item>
 <item>
+<title>Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？</title>
+<link>https://www.garygitton.com/notes/rattle-lineage-audit</link>
+<guid isPermaLink="true">https://www.garygitton.com/notes/rattle-lineage-audit</guid>
+<description>Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？ (www.garygitton.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Tue, 22 Dec 2026 18:55:44 +0000</pubDate>
+</item>
+<item>
 <title>没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计</title>
 <link>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</link>
 <guid isPermaLink="true">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</guid>
 <description>没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计 (www.comentr.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Tue, 22 Dec 2026 07:11:52 +0000</pubDate>
+</item>
+<item>
+<title>Claude Opus 5.6 默认要求保留数据</title>
+<link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
+<guid isPermaLink="true">https://claude.com/changelog/claude-opus-5-6-data-retention</guid>
+<description>Claude Opus 5.6 默认要求保留数据 (claude.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Tue, 22 Dec 2026 17:51:57 +0000</pubDate>
 </item>
 </channel>
 </rss>
