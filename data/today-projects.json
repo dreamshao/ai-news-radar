@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:03:04.640596Z",
+  "generated_at": "2026-12-26T03:04:16.576174Z",
   "date": "2026-12-26",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-25T21:58:11.235611Z"
+      "observed_at": "2026-12-26T03:00:30.851975Z"
     },
     {
-      "id": "project_bb406af36e00",
-      "project_name": "LangChain raven-1",
-      "url": "https://www.producthunt.com/products/langchain",
-      "summary": "Evaluate agent trajectories with answers tied to evidence",
+      "id": "project_bfb0eed71525",
+      "project_name": "Creature Lab",
+      "url": "https://www.producthunt.com/products/creature-lab",
+      "summary": "Turn a robot's fall into a regression test",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Evaluate agent trajectories with answers tied to evidence」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Evaluate agent trajectories with answers tied to evidence\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-16T17:46:47Z",
-      "updated_at": "2026-12-25T21:50:11Z",
+      "recommend_reason_zh": "体验它主打的「Turn a robot's fall into a regression test」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Turn a robot's fall into a regression test\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-08T08:01:47Z",
+      "updated_at": "2026-12-26T01:42:50Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-25T22:02:53.554509Z"
+      "observed_at": "2026-12-26T03:04:07.680343Z"
     },
     {
       "id": "project_97c28dfefe84",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-25T21:58:11.235611Z"
+      "observed_at": "2026-12-26T03:00:30.851975Z"
     },
     {
-      "id": "project_bfb0eed71525",
-      "project_name": "Creature Lab",
-      "url": "https://www.producthunt.com/products/creature-lab",
-      "summary": "Turn a robot's fall into a regression test",
+      "id": "project_5f1b22720305",
+      "project_name": "Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "summary": "Generate realistic sound for games, videos and animations",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Turn a robot's fall into a regression test」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Turn a robot's fall into a regression test\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-08T08:01:47Z",
-      "updated_at": "2026-12-25T21:51:55Z",
+      "recommend_reason_zh": "体验它主打的「Generate realistic sound for games, videos and animations」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Generate realistic sound for games, videos and animations\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-24T10:32:34Z",
+      "updated_at": "2026-12-26T02:54:47Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-25T22:02:53.554509Z"
+      "observed_at": "2026-12-26T03:04:07.680343Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 210,
+      "duration_ms": 383,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 49,
-      "duration_ms": 89,
+      "duration_ms": 137,
       "error": null
     }
   ]
