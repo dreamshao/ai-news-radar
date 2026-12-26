@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T03:00:30.851975Z",
+  "generated_at": "2026-12-26T08:45:37.310847Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 18,
   "items": [
     {
       "story_id": "story_a5e693797f86",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.733,
-      "importance": 0.733,
-      "importance_score": 0.733,
+      "score": 0.7214,
+      "importance": 0.7214,
+      "importance_score": 0.7214,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8079,
+        "recency": 0.7435,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -85,7 +85,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -137,15 +137,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.733,
-      "importance": 0.733,
-      "importance_score": 0.733,
+      "score": 0.7214,
+      "importance": 0.7214,
+      "importance_score": 0.7214,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8079,
+        "recency": 0.7435,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -170,7 +170,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -254,15 +254,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7,
-      "importance": 0.7,
-      "importance_score": 0.7,
+      "score": 0.6871,
+      "importance": 0.6871,
+      "importance_score": 0.6871,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 0.9017,
+        "recency": 0.8298,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -288,7 +288,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -340,15 +340,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.733,
-      "importance": 0.733,
-      "importance_score": 0.733,
+      "score": 0.7214,
+      "importance": 0.7214,
+      "importance_score": 0.7214,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8079,
+        "recency": 0.7435,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -373,7 +373,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -425,15 +425,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.733,
-      "importance": 0.733,
-      "importance_score": 0.733,
+      "score": 0.7214,
+      "importance": 0.7214,
+      "importance_score": 0.7214,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8079,
+        "recency": 0.7435,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -458,7 +458,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -510,15 +510,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.733,
-      "importance": 0.733,
-      "importance_score": 0.733,
+      "score": 0.7214,
+      "importance": 0.7214,
+      "importance_score": 0.7214,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8079,
+        "recency": 0.7435,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -543,7 +543,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -567,7 +567,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-26T03:02:03Z",
+          "updated_at": "2026-12-26T08:35:31Z",
           "recency_basis": "updated_at"
         },
         {
@@ -605,7 +605,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-26T03:02:03Z",
+          "updated_at": "2026-12-26T08:35:31Z",
           "recency_basis": "updated_at"
         },
         {
@@ -627,15 +627,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5938,
+      "importance": 0.5938,
+      "importance_score": 0.5938,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9976,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -643,7 +643,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-25T15:42:17Z",
-      "latest_at": "2026-12-26T03:02:03Z",
+      "latest_at": "2026-12-26T08:35:31Z",
       "primary_item": {
         "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
         "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
@@ -660,7 +660,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -712,15 +712,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.733,
-      "importance": 0.733,
-      "importance_score": 0.733,
+      "score": 0.7214,
+      "importance": 0.7214,
+      "importance_score": 0.7214,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8079,
+        "recency": 0.7435,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -745,7 +745,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -769,7 +769,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-24T10:32:34Z",
-          "updated_at": "2026-12-26T02:54:47Z",
+          "updated_at": "2026-12-26T07:37:53Z",
           "recency_basis": "updated_at"
         },
         {
@@ -808,7 +808,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-24T10:32:34Z",
-          "updated_at": "2026-12-26T02:54:47Z",
+          "updated_at": "2026-12-26T07:37:53Z",
           "recency_basis": "updated_at"
         },
         {
@@ -830,15 +830,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.594,
-      "importance": 0.594,
-      "importance_score": 0.594,
+      "score": 0.5913,
+      "importance": 0.5913,
+      "importance_score": 0.5913,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9986,
+        "recency": 0.9838,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -846,7 +846,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-25T15:24:54.754000Z",
-      "latest_at": "2026-12-26T02:54:47Z",
+      "latest_at": "2026-12-26T07:37:53Z",
       "primary_item": {
         "id": "a340f68e2155b3639bd8ea069bb65e10a782062f",
         "title": "ChatGPT 和 Codex 中的声音生成 — 为游戏、视频和动画生成逼真的声音 / Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
@@ -863,7 +863,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
+      }
+    },
+    {
+      "story_id": "story_6e629e742947",
+      "title": "LLM 中的邪恶吸引子状态",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "primary_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "www.lesswrong.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "0464b3f38d2b0a4537bb0f028f2542ddbab850a8",
+          "title": "LLM 中的邪恶吸引子状态",
+          "title_zh": "LLM 中的邪恶吸引子状态",
+          "title_en": null,
+          "title_original": "LLM 中的邪恶吸引子状态",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "www.lesswrong.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:27:36.253000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
+          "title": "LLM 中的邪恶吸引子状态 / Evil Attractor States in LLMs",
+          "title_zh": "LLM 中的邪恶吸引子状态",
+          "title_en": "Evil Attractor States in LLMs",
+          "title_original": "Evil Attractor States in LLMs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T23:17:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
+          "title": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs",
+          "title_zh": "LLM中的邪恶吸引子状态",
+          "title_en": "Evil Attractor States in LLMs",
+          "title_original": "Evil Attractor States in LLMs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51054983",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T23:17:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.lesswrong.com"
+      ],
+      "items": [
+        {
+          "id": "0464b3f38d2b0a4537bb0f028f2542ddbab850a8",
+          "title": "LLM 中的邪恶吸引子状态",
+          "title_zh": "LLM 中的邪恶吸引子状态",
+          "title_en": null,
+          "title_original": "LLM 中的邪恶吸引子状态",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "www.lesswrong.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:27:36.253000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
+          "title": "LLM 中的邪恶吸引子状态 / Evil Attractor States in LLMs",
+          "title_zh": "LLM 中的邪恶吸引子状态",
+          "title_en": "Evil Attractor States in LLMs",
+          "title_original": "Evil Attractor States in LLMs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T23:17:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
+          "title": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs",
+          "title_zh": "LLM中的邪恶吸引子状态",
+          "title_en": "Evil Attractor States in LLMs",
+          "title_original": "Evil Attractor States in LLMs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51054983",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T23:17:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5575,
+      "importance": 0.5575,
+      "importance_score": 0.5575,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9263,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T23:17:07Z",
+      "latest_at": "2026-12-26T03:27:36.253000Z",
+      "primary_item": {
+        "id": "0464b3f38d2b0a4537bb0f028f2542ddbab850a8",
+        "title": "LLM 中的邪恶吸引子状态",
+        "title_zh": "LLM 中的邪恶吸引子状态",
+        "title_en": null,
+        "title_original": "LLM 中的邪恶吸引子状态",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "source": "www.lesswrong.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -981,15 +1132,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5611,
-      "importance": 0.5611,
-      "importance_score": 0.5611,
+      "score": 0.5476,
+      "importance": 0.5476,
+      "importance_score": 0.5476,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9464,
+        "recency": 0.871,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1014,7 +1165,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -1132,15 +1283,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5497,
-      "importance": 0.5497,
-      "importance_score": 0.5497,
+      "score": 0.5371,
+      "importance": 0.5371,
+      "importance_score": 0.5371,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.883,
+        "recency": 0.8126,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1165,92 +1316,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
-      }
-    },
-    {
-      "story_id": "story_e6478b57e6b6",
-      "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-      "url": "https://www.aibase.com/news/33111",
-      "primary_url": "https://www.aibase.com/news/33111",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-          "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "title_en": null,
-          "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33111",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T07:40:34.050252Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-          "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "title_en": null,
-          "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33111",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T07:40:34.050252Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7238,
-      "importance": 0.7238,
-      "importance_score": 0.7238,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7564,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T07:40:34.050252Z",
-      "latest_at": "2026-12-25T07:40:34.050252Z",
-      "primary_item": {
-        "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-        "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-        "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-        "title_en": null,
-        "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33111",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -1335,15 +1401,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.543,
-      "importance": 0.543,
-      "importance_score": 0.543,
+      "score": 0.5289,
+      "importance": 0.5289,
+      "importance_score": 0.5289,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9844,
+        "recency": 0.906,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1368,7 +1434,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -1453,15 +1519,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5335,
-      "importance": 0.5335,
-      "importance_score": 0.5335,
+      "score": 0.5202,
+      "importance": 0.5202,
+      "importance_score": 0.5202,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9319,
+        "recency": 0.8576,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1486,7 +1552,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -1571,15 +1637,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5235,
-      "importance": 0.5235,
-      "importance_score": 0.5235,
+      "score": 0.511,
+      "importance": 0.511,
+      "importance_score": 0.511,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8763,
+        "recency": 0.8064,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1604,7 +1670,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -1689,15 +1755,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5217,
-      "importance": 0.5217,
-      "importance_score": 0.5217,
+      "score": 0.5093,
+      "importance": 0.5093,
+      "importance_score": 0.5093,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8662,
+        "recency": 0.7972,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1722,7 +1788,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
@@ -1807,15 +1873,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5171,
-      "importance": 0.5171,
-      "importance_score": 0.5171,
+      "score": 0.5051,
+      "importance": 0.5051,
+      "importance_score": 0.5051,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8406,
+        "recency": 0.7736,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1840,131 +1906,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     },
     {
-      "story_id": "story_560d2912eb58",
-      "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-      "url": "https://www.aibase.com/news/33113",
-      "primary_url": "https://www.aibase.com/news/33113",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "453b39d40a9b9d0ce2cf278c9812aa6eb43ac336",
-          "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-          "title_zh": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-          "title_en": null,
-          "title_original": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33113",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T07:40:34.050252Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "453b39d40a9b9d0ce2cf278c9812aa6eb43ac336",
-          "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-          "title_zh": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-          "title_en": null,
-          "title_original": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33113",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T07:40:34.050252Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7238,
-      "importance": 0.7238,
-      "importance_score": 0.7238,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7564,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T07:40:34.050252Z",
-      "latest_at": "2026-12-25T07:40:34.050252Z",
-      "primary_item": {
-        "id": "453b39d40a9b9d0ce2cf278c9812aa6eb43ac336",
-        "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-        "title_zh": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-        "title_en": null,
-        "title_original": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33113",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
-      }
-    },
-    {
-      "story_id": "story_6e629e742947",
-      "title": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "primary_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "story_id": "story_4c41247d2512",
+      "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "primary_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
-          "title": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-          "title_zh": "LLM中的邪恶吸引子状态",
-          "title_en": "Evil Attractor States in LLMs",
-          "title_original": "Evil Attractor States in LLMs",
+          "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
+          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_zh": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+          "title_en": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_original": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-25T23:17:07Z",
+          "published_at": "2026-12-25T17:35:19Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
-          "title": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-          "title_zh": "LLM中的邪恶吸引子状态",
-          "title_en": "Evil Attractor States in LLMs",
-          "title_original": "Evil Attractor States in LLMs",
+          "id": "d2d200783e653c15b3f69f9cdb041235d27661a8",
+          "title": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台 / How Google builds a data center supply chain AI platform with ADK and MCP",
+          "title_zh": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台",
+          "title_en": "How Google builds a data center supply chain AI platform with ADK and MCP",
+          "title_original": "How Google builds a data center supply chain AI platform with ADK and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51054983",
+          "url": "https://news.ycombinator.com/item?id=51051727",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-25T23:17:07Z",
+          "published_at": "2026-12-25T17:35:19Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1976,66 +1957,66 @@
       ],
       "items": [
         {
-          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
-          "title": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-          "title_zh": "LLM中的邪恶吸引子状态",
-          "title_en": "Evil Attractor States in LLMs",
-          "title_original": "Evil Attractor States in LLMs",
+          "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
+          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_zh": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+          "title_en": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_original": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-25T23:17:07Z",
+          "published_at": "2026-12-25T17:35:19Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
-          "title": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-          "title_zh": "LLM中的邪恶吸引子状态",
-          "title_en": "Evil Attractor States in LLMs",
-          "title_original": "Evil Attractor States in LLMs",
+          "id": "d2d200783e653c15b3f69f9cdb041235d27661a8",
+          "title": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台 / How Google builds a data center supply chain AI platform with ADK and MCP",
+          "title_zh": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台",
+          "title_en": "How Google builds a data center supply chain AI platform with ADK and MCP",
+          "title_original": "How Google builds a data center supply chain AI platform with ADK and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51054983",
+          "url": "https://news.ycombinator.com/item?id=51051727",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-25T23:17:07Z",
+          "published_at": "2026-12-25T17:35:19Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5364,
-      "importance": 0.5364,
-      "importance_score": 0.5364,
+      "score": 0.5104,
+      "importance": 0.5104,
+      "importance_score": 0.5104,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9477,
+        "recency": 0.8033,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-25T23:17:07Z",
-      "latest_at": "2026-12-25T23:17:07Z",
+      "earliest_at": "2026-12-25T17:35:19Z",
+      "latest_at": "2026-12-25T17:35:19Z",
       "primary_item": {
-        "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
-        "title": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-        "title_zh": "LLM中的邪恶吸引子状态",
-        "title_en": "Evil Attractor States in LLMs",
-        "title_original": "Evil Attractor States in LLMs",
+        "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
+        "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+        "title_zh": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+        "title_en": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+        "title_original": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -2043,92 +2024,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
-      }
-    },
-    {
-      "story_id": "story_a3e5277230ce",
-      "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-      "url": "https://www.aibase.com/news/33112",
-      "primary_url": "https://www.aibase.com/news/33112",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-          "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "title_en": null,
-          "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33112",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T07:40:34.050252Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-          "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "title_en": null,
-          "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33112",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T07:40:34.050252Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7238,
-      "importance": 0.7238,
-      "importance_score": 0.7238,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7564,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T07:40:34.050252Z",
-      "latest_at": "2026-12-25T07:40:34.050252Z",
-      "primary_item": {
-        "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-        "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-        "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-        "title_en": null,
-        "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33112",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-26T03:04:23.656844Z"
+        "scored_at": "2026-12-26T08:49:14.458268Z"
       }
     }
   ]
