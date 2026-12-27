@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 11:48:19 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:52:36 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>Dedicated cryptanalysis safeguards for Gemini</title>
+<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</link>
+<guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</guid>
+<description>Dedicated cryptanalysis safeguards for Gemini (Google DeepMind)</description>
+<category>Official update</category>
+<pubDate>Sun, 27 Dec 2026 17:36:01 +0000</pubDate>
+</item>
 <item>
 <title>Secret scanning adds Anthropic and Baseten detectors</title>
 <link>https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors</link>
@@ -32,12 +40,20 @@
 <pubDate>Sun, 27 Dec 2026 11:51:49 +0000</pubDate>
 </item>
 <item>
-<title>Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor</title>
-<link>https://www.producthunt.com/products/second-brain-cloudflare</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
-<description>One open-source memory for Claude, ChatGPT and Cursor (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 27 Dec 2026 10:48:21 +0000</pubDate>
+<title>Intel GPU D270：软件已准备好适应不断演进的 AI 模型</title>
+<link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+<guid isPermaLink="true">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</guid>
+<description>Intel GPU D270：软件已准备好适应不断演进的 AI 模型 (www.intel.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sun, 27 Dec 2026 16:32:12 +0000</pubDate>
+</item>
+<item>
+<title>Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%</title>
+<link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+<guid isPermaLink="true">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
+<description>Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% (epoch.ai)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sun, 27 Dec 2026 16:32:12 +0000</pubDate>
 </item>
 <item>
 <title>日本年度词汇是“gyurareru”，指因人工智能而失业</title>
@@ -56,14 +72,6 @@
 <pubDate>Sun, 27 Dec 2026 11:51:49 +0000</pubDate>
 </item>
 <item>
-<title>GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
-<link>https://www.producthunt.com/products/openai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
-<description>OpenAI's security model for exploits, patches and binaries (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 27 Dec 2026 08:40:58 +0000</pubDate>
-</item>
-<item>
 <title>美国法案拟要求下载某些AI模型时进行身份核验</title>
 <link>https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</link>
 <guid isPermaLink="true">https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</guid>
@@ -72,52 +80,12 @@
 <pubDate>Sun, 27 Dec 2026 02:55:38 +0000</pubDate>
 </item>
 <item>
-<title>Ask HN: 你希望如何在人工智能时代创业？</title>
-<link>https://news.ycombinator.com/item?id=51063812</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51063812</guid>
-<description>Ask HN: 你希望如何在人工智能时代创业？ (news.ycombinator.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 26 Dec 2026 20:47:43 +0000</pubDate>
-</item>
-<item>
 <title>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI</title>
 <link>https://osaidefense.org</link>
 <guid isPermaLink="true">https://osaidefense.org</guid>
 <description>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI (osaidefense.org)</description>
 <category>Worth watching</category>
 <pubDate>Sun, 27 Dec 2026 07:43:21 +0000</pubDate>
-</item>
-<item>
-<title>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世</title>
-<link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-<guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
-<description>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 (epoch.ai)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 26 Dec 2026 17:19:49 +0000</pubDate>
-</item>
-<item>
-<title>Intel GPU D270: Software Ready for Evolving AI Models</title>
-<link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
-<guid isPermaLink="true">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</guid>
-<description>Intel GPU D270: Software Ready for Evolving AI Models (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
-</item>
-<item>
-<title>Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT</title>
-<link>https://www.producthunt.com/products/figma</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/figma</guid>
-<description>Design, spec and hand off to code without leaving ChatGPT (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 27 Dec 2026 08:00:37 +0000</pubDate>
-</item>
-<item>
-<title>原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道</title>
-<link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-<guid isPermaLink="true">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</guid>
-<description>原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 (futurism.com)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 26 Dec 2026 16:32:15 +0000</pubDate>
 </item>
 <item>
 <title>Can AI Do Your Taxes? Not Quite Yet</title>

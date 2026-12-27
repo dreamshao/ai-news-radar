@@ -1,8 +1,162 @@
 {
-  "generated_at": "2026-12-27T11:48:19.285074Z",
+  "generated_at": "2026-12-27T18:52:36.615802Z",
   "window_hours": 24,
-  "total_items": 15,
+  "total_items": 11,
   "items": [
+    {
+      "story_id": "story_e829d3f7d9d4",
+      "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "title_zh": "Gemini 专用密码分析防护措施",
+          "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+          "title_original": "Dedicated cryptanalysis safeguards for Gemini",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-27T14:50:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "title_zh": "Gemini 专用密码分析防护措施",
+          "title_en": null,
+          "title_original": "Gemini 专用密码分析防护措施",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Google DeepMind",
+        "deepmind.google",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "title_zh": "Gemini 专用密码分析防护措施",
+          "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+          "title_original": "Dedicated cryptanalysis safeguards for Gemini",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-27T14:50:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "title_zh": "Gemini 专用密码分析防护措施",
+          "title_en": null,
+          "title_original": "Gemini 专用密码分析防护措施",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.8918,
+      "importance": 0.8918,
+      "importance_score": 0.8918,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9434,
+        "story_heat": 0.5
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-27T14:50:31Z",
+      "latest_at": "2026-12-27T17:36:01.156000Z",
+      "primary_item": {
+        "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+        "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+        "title_zh": "Gemini 专用密码分析防护措施",
+        "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+        "title_original": "Dedicated cryptanalysis safeguards for Gemini",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T18:56:27.041546Z"
+      }
+    },
     {
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
@@ -52,15 +206,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8168,
-      "importance": 0.8168,
-      "importance_score": 0.8168,
+      "score": 0.8027,
+      "importance": 0.8027,
+      "importance_score": 0.8027,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8043,
+        "recency": 0.7262,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +241,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     },
     {
@@ -139,15 +293,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7474,
-      "importance": 0.7474,
-      "importance_score": 0.7474,
+      "score": 0.7319,
+      "importance": 0.7319,
+      "importance_score": 0.7319,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8877,
+        "recency": 0.8016,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -172,7 +326,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     },
     {
@@ -257,15 +411,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5767,
+      "importance": 0.5767,
+      "importance_score": 0.5767,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9029,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -290,125 +444,309 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     },
     {
-      "story_id": "story_5475b002d4d9",
-      "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "primary_url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
+      "story_id": "story_0e3bc734529b",
+      "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "www.intel.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T10:48:21Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
-          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
-          "title_zh": "AI 4.2 的第二大脑",
-          "title_en": "Second Brain for AI 4.2",
-          "title_original": "Second Brain for AI 4.2",
+          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_en": null,
+          "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "source": "producthunt",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "www.intel.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.463000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T18:36:11.961000Z",
+          "published_at": "2026-12-27T04:46:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "Hacker News",
+        "hackernews",
+        "www.intel.com"
       ],
       "items": [
         {
-          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T10:48:21Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
-          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
-          "title_zh": "AI 4.2 的第二大脑",
-          "title_en": "Second Brain for AI 4.2",
-          "title_original": "Second Brain for AI 4.2",
+          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_en": null,
+          "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "source": "producthunt",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "www.intel.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.463000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T18:36:11.961000Z",
+          "published_at": "2026-12-27T04:46:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5916,
-      "importance": 0.5916,
-      "importance_score": 0.5916,
-      "importance_label": "值得关注",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5648,
+      "importance": 0.5648,
+      "importance_score": 0.5648,
+      "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9857,
-        "story_heat": 0.25
+        "recency": 0.9668,
+        "story_heat": 0.5
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T18:36:11.961000Z",
-      "latest_at": "2026-12-27T10:48:21Z",
+      "earliest_at": "2026-12-27T04:46:00Z",
+      "latest_at": "2026-12-27T16:32:12.463000Z",
       "primary_item": {
-        "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-        "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-        "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+        "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+        "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "title_en": null,
+        "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "source": "www.intel.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
+      }
+    },
+    {
+      "story_id": "story_c2e6dc878733",
+      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "primary_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "epoch.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_en": null,
+          "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T13:29:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+          "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "epoch.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_en": null,
+          "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T13:29:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+          "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5648,
+      "importance": 0.5648,
+      "importance_score": 0.5648,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9668,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T13:29:24Z",
+      "latest_at": "2026-12-27T16:32:12.588000Z",
+      "primary_item": {
+        "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+        "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "title_en": null,
+        "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "source": "epoch.ai",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     },
     {
@@ -526,15 +864,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5699,
-      "importance": 0.5699,
-      "importance_score": 0.5699,
+      "score": 0.5525,
+      "importance": 0.5525,
+      "importance_score": 0.5525,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9951,
+        "recency": 0.8985,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -559,7 +897,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     },
     {
@@ -644,15 +982,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5767,
+      "importance": 0.5767,
+      "importance_score": 0.5767,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9029,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -677,125 +1015,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
-      }
-    },
-    {
-      "story_id": "story_0b07d1313cfa",
-      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-27T08:40:58Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
-          "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T18:36:11.961000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-27T08:40:58Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
-          "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T18:36:11.961000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5863,
-      "importance": 0.5863,
-      "importance_score": 0.5863,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9559,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T18:36:11.961000Z",
-      "latest_at": "2026-12-27T08:40:58Z",
-      "primary_item": {
-        "id": "423a451c993415707edcc0d69e42b589b42e8614",
-        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "summary": "OpenAI's security model for exploits, patches and binaries",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     },
     {
@@ -913,15 +1133,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5491,
-      "importance": 0.5491,
-      "importance_score": 0.5491,
+      "score": 0.5338,
+      "importance": 0.5338,
+      "importance_score": 0.5338,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8797,
+        "recency": 0.7943,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -946,158 +1166,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
-      }
-    },
-    {
-      "story_id": "story_98ab8f987a61",
-      "title": "Ask HN: 你希望如何在人工智能时代创业？",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "primary_url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": null,
-          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T20:47:43.093000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "04f8fa380016fbcb6f11d52c7069955b45c94941",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping to build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping to build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping to build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": null,
-          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T20:47:43.093000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "04f8fa380016fbcb6f11d52c7069955b45c94941",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping to build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping to build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping to build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5357,
-      "importance": 0.5357,
-      "importance_score": 0.5357,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8051,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T17:23:59Z",
-      "latest_at": "2026-12-26T20:47:43.093000Z",
-      "primary_item": {
-        "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-        "title": "Ask HN: 你希望如何在人工智能时代创业？",
-        "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-        "title_en": null,
-        "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51063812",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     },
     {
@@ -1182,15 +1251,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5355,
-      "importance": 0.5355,
-      "importance_score": 0.5355,
+      "score": 0.519,
+      "importance": 0.519,
+      "importance_score": 0.519,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9427,
+        "recency": 0.8512,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1215,512 +1284,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
-      }
-    },
-    {
-      "story_id": "story_718411f6dc13",
-      "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "primary_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "epoch.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_en": null,
-          "title_original": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "epoch.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:19:49.725000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T16:19:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
-          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51062875",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T16:19:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "epoch.ai",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_en": null,
-          "title_original": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "epoch.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:19:49.725000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T16:19:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
-          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51062875",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T16:19:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5287,
-      "importance": 0.5287,
-      "importance_score": 0.5287,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7658,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T16:19:19Z",
-      "latest_at": "2026-12-26T17:19:49.725000Z",
-      "primary_item": {
-        "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-        "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-        "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-        "title_en": null,
-        "title_original": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "source": "epoch.ai",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
-      }
-    },
-    {
-      "story_id": "story_0e3bc734529b",
-      "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5284,
-      "importance": 0.5284,
-      "importance_score": 0.5284,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9034,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T04:46:00Z",
-      "latest_at": "2026-12-27T04:46:00Z",
-      "primary_item": {
-        "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
-        "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-        "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-        "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
-      }
-    },
-    {
-      "story_id": "story_984b71104373",
-      "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-      "url": "https://www.producthunt.com/products/figma",
-      "primary_url": "https://www.producthunt.com/products/figma",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "summary": "Design, spec and hand off to code without leaving ChatGPT",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T08:00:37Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-          "title": "Figma for ChatGPT",
-          "title_zh": null,
-          "title_en": "Figma for ChatGPT",
-          "title_original": "Figma for ChatGPT",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T18:36:11.961000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "summary": "Design, spec and hand off to code without leaving ChatGPT",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T08:00:37Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-          "title": "Figma for ChatGPT",
-          "title_zh": null,
-          "title_en": "Figma for ChatGPT",
-          "title_original": "Figma for ChatGPT",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T18:36:11.961000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5846,
-      "importance": 0.5846,
-      "importance_score": 0.5846,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9467,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T18:36:11.961000Z",
-      "latest_at": "2026-12-27T08:00:37Z",
-      "primary_item": {
-        "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-        "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-        "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "summary": "Design, spec and hand off to code without leaving ChatGPT",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/figma",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
-      }
-    },
-    {
-      "story_id": "story_3cf98d58a2bf",
-      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "primary_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "source": "futurism.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_en": null,
-          "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "futurism.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:32:15.806000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_en": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "title_original": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T15:20:23Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "futurism.com"
-      ],
-      "items": [
-        {
-          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_en": null,
-          "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "futurism.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:32:15.806000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_en": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "title_original": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T15:20:23Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5021,
-      "importance": 0.5021,
-      "importance_score": 0.5021,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7571,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:20:23Z",
-      "latest_at": "2026-12-26T16:32:15.806000Z",
-      "primary_item": {
-        "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-        "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-        "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-        "title_en": null,
-        "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-        "source": "futurism.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     },
     {
@@ -1805,15 +1369,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.515,
-      "importance": 0.515,
-      "importance_score": 0.515,
+      "score": 0.5005,
+      "importance": 0.5005,
+      "importance_score": 0.5005,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.829,
+        "recency": 0.7485,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1838,7 +1402,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T11:52:07.164233Z"
+        "scored_at": "2026-12-27T18:56:27.041546Z"
       }
     }
   ]
