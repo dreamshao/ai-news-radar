@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 08:56:49 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:48:19 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Secret scanning adds Anthropic and Baseten detectors</title>
@@ -24,12 +24,36 @@
 <pubDate>Sun, 27 Dec 2026 03:33:35 +0000</pubDate>
 </item>
 <item>
+<title>lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</title>
+<link>https://github.com/lusor-ai/lusor</link>
+<guid isPermaLink="true">https://github.com/lusor-ai/lusor</guid>
+<description>Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 27 Dec 2026 11:51:49 +0000</pubDate>
+</item>
+<item>
 <title>Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor</title>
 <link>https://www.producthunt.com/products/second-brain-cloudflare</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
 <description>One open-source memory for Claude, ChatGPT and Cursor (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 27 Dec 2026 08:52:13 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 10:48:21 +0000</pubDate>
+</item>
+<item>
+<title>日本年度词汇是“gyurareru”，指因人工智能而失业</title>
+<link>https://www.nippon.com/en/articles/-/58275</link>
+<guid isPermaLink="true">https://www.nippon.com/en/articles/-/58275</guid>
+<description>日本年度词汇是“gyurareru”，指因人工智能而失业 (www.nippon.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sun, 27 Dec 2026 11:27:44 +0000</pubDate>
+</item>
+<item>
+<title>openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision</title>
+<link>https://github.com/openai/whisper</link>
+<guid isPermaLink="true">https://github.com/openai/whisper</guid>
+<description>Robust Speech Recognition via Large-Scale Weak Supervision (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 27 Dec 2026 11:51:49 +0000</pubDate>
 </item>
 <item>
 <title>GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
@@ -48,12 +72,12 @@
 <pubDate>Sun, 27 Dec 2026 02:55:38 +0000</pubDate>
 </item>
 <item>
-<title>anthropics/claude-code-action</title>
-<link>https://github.com/anthropics/claude-code-action</link>
-<guid isPermaLink="true">https://github.com/anthropics/claude-code-action</guid>
-<description>anthropics/claude-code-action (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 26 Dec 2026 11:46:18 +0000</pubDate>
+<title>Ask HN: 你希望如何在人工智能时代创业？</title>
+<link>https://news.ycombinator.com/item?id=51063812</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51063812</guid>
+<description>Ask HN: 你希望如何在人工智能时代创业？ (news.ycombinator.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sat, 26 Dec 2026 20:47:43 +0000</pubDate>
 </item>
 <item>
 <title>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI</title>
@@ -64,12 +88,12 @@
 <pubDate>Sun, 27 Dec 2026 07:43:21 +0000</pubDate>
 </item>
 <item>
-<title>Ask HN: 你希望如何在人工智能时代创业？</title>
-<link>https://news.ycombinator.com/item?id=51063812</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51063812</guid>
-<description>Ask HN: 你希望如何在人工智能时代创业？ (news.ycombinator.com)</description>
+<title>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世</title>
+<link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
+<guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
+<description>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 (epoch.ai)</description>
 <category>Multi-source buzz</category>
-<pubDate>Sat, 26 Dec 2026 20:47:43 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 17:19:49 +0000</pubDate>
 </item>
 <item>
 <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
@@ -78,14 +102,6 @@
 <description>Intel GPU D270: Software Ready for Evolving AI Models (Hacker News)</description>
 <category>Worth watching</category>
 <pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
-</item>
-<item>
-<title>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世</title>
-<link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-<guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
-<description>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 (epoch.ai)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 26 Dec 2026 17:19:49 +0000</pubDate>
 </item>
 <item>
 <title>Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT</title>
