@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 08:07:56 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 14:17:45 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Dedicated cryptanalysis safeguards for Gemini</title>
@@ -16,42 +16,42 @@
 <pubDate>Sun, 27 Dec 2026 17:36:01 +0000</pubDate>
 </item>
 <item>
+<title>17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为</title>
+<link>https://www.aibase.com/news/43142</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43142</guid>
+<description>17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Mon, 28 Dec 2026 14:17:45 +0000</pubDate>
+</item>
+<item>
+<title>Claude 桌面版被曝内置检测模块，官方称系反滥用测试</title>
+<link>https://www.aibase.com/news/43143</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43143</guid>
+<description>Claude 桌面版被曝内置检测模块，官方称系反滥用测试 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Mon, 28 Dec 2026 14:17:45 +0000</pubDate>
+</item>
+<item>
+<title>Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场</title>
+<link>https://www.aibase.com/news/43141</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43141</guid>
+<description>Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Mon, 28 Dec 2026 14:17:45 +0000</pubDate>
+</item>
+<item>
+<title>一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注</title>
+<link>https://www.aibase.com/news/43139</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43139</guid>
+<description>一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Mon, 28 Dec 2026 14:17:45 +0000</pubDate>
+</item>
+<item>
 <title>AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据</title>
 <link>https://www.aibase.com/news/43134</link>
 <guid isPermaLink="true">https://www.aibase.com/news/43134</guid>
 <description>AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
-</item>
-<item>
-<title>不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同</title>
-<link>https://www.aibase.com/news/43136</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43136</guid>
-<description>不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
-</item>
-<item>
-<title>从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌</title>
-<link>https://www.aibase.com/news/43131</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43131</guid>
-<description>从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
-</item>
-<item>
-<title>告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒</title>
-<link>https://www.aibase.com/news/43135</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43135</guid>
-<description>告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
-</item>
-<item>
-<title>布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人</title>
-<link>https://www.aibase.com/news/43137</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43137</guid>
-<description>布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
 </item>
@@ -64,18 +64,26 @@
 <pubDate>Mon, 28 Dec 2026 00:57:00 +0000</pubDate>
 </item>
 <item>
-<title>我国人工智能法草案今日提请审议</title>
-<link>https://www.aibase.com/news/43132</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43132</guid>
-<description>我国人工智能法草案今日提请审议 (AIbase)</description>
+<title>不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同</title>
+<link>https://www.aibase.com/news/43136</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43136</guid>
+<description>不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
 </item>
 <item>
-<title>用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊</title>
-<link>https://www.aibase.com/news/43138</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43138</guid>
-<description>用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊 (AIbase)</description>
+<title>AI Engineering from Scratch — From neural nets to production AI in 542 free lessons</title>
+<link>https://www.producthunt.com/products/ai-engineering-from-scratch</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/ai-engineering-from-scratch</guid>
+<description>From neural nets to production AI in 542 free lessons (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 28 Dec 2026 14:19:57 +0000</pubDate>
+</item>
+<item>
+<title>从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌</title>
+<link>https://www.aibase.com/news/43131</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43131</guid>
+<description>从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
 </item>
@@ -88,6 +96,14 @@
 <pubDate>Mon, 28 Dec 2026 06:55:25 +0000</pubDate>
 </item>
 <item>
+<title>Claude Saved Logins — Let Claude sign in to websites and keep working for you</title>
+<link>https://www.producthunt.com/products/claude</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
+<description>Let Claude sign in to websites and keep working for you (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 28 Dec 2026 14:00:02 +0000</pubDate>
+</item>
+<item>
 <title>Anthropic 工程师确认在 Claude Desktop 中植入木马</title>
 <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
 <guid isPermaLink="true">https://twitter.com/addyosmani/status/2137276318526148657</guid>
@@ -96,20 +112,20 @@
 <pubDate>Mon, 28 Dec 2026 03:27:32 +0000</pubDate>
 </item>
 <item>
-<title>百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满</title>
-<link>https://www.aibase.com/news/43133</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43133</guid>
-<description>百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满 (AIbase)</description>
+<title>告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒</title>
+<link>https://www.aibase.com/news/43135</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43135</guid>
+<description>告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
 </item>
 <item>
-<title>lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</title>
-<link>https://github.com/lusor-ai/lusor</link>
-<guid isPermaLink="true">https://github.com/lusor-ai/lusor</guid>
-<description>Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. (GitHub Trending)</description>
+<title>FastAPI now supports MCP (powered by FastMCP)</title>
+<link>https://fastapi.tiangolo.com/tutorial/mcp</link>
+<guid isPermaLink="true">https://fastapi.tiangolo.com/tutorial/mcp</guid>
+<description>FastAPI now supports MCP (powered by FastMCP) (Hacker News)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 27 Dec 2026 11:51:49 +0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 12:43:26 +0000</pubDate>
 </item>
 <item>
 <title>AI债务保险成本飙升至创纪录水平</title>
@@ -126,22 +142,6 @@
 <description>让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战 (juejin)</description>
 <category>Worth watching</category>
 <pubDate>Mon, 28 Dec 2026 08:11:35 +0000</pubDate>
-</item>
-<item>
-<title>Time for Anthropic to Build the Tower</title>
-<link>https://kevin.burke.dev/kevin/anthropic-should-build-the-tower</link>
-<guid isPermaLink="true">https://kevin.burke.dev/kevin/anthropic-should-build-the-tower</guid>
-<description>Time for Anthropic to Build the Tower (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 28 Dec 2026 03:57:44 +0000</pubDate>
-</item>
-<item>
-<title>Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%</title>
-<link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
-<guid isPermaLink="true">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
-<description>Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% (epoch.ai)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sun, 27 Dec 2026 16:32:12 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 工程师主张 Claude 应拥有有条件的致命授权</title>
