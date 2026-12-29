@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:12:58 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 22:43:44 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
@@ -80,20 +80,20 @@
 <pubDate>Tue, 29 Dec 2026 08:20:56 +0000</pubDate>
 </item>
 <item>
-<title>宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操</title>
-<link>https://www.aibase.com/news/43158</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43158</guid>
-<description>宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 29 Dec 2026 08:20:56 +0000</pubDate>
-</item>
-<item>
 <title>Anthropic：糟糕透顶、一无是处的坏公司</title>
 <link>https://osano.ai/words/anthropic-is-evil</link>
 <guid isPermaLink="true">https://osano.ai/words/anthropic-is-evil</guid>
 <description>Anthropic：糟糕透顶、一无是处的坏公司 (osano.ai)</description>
 <category>Multi-source buzz</category>
 <pubDate>Tue, 29 Dec 2026 19:27:42 +0000</pubDate>
+</item>
+<item>
+<title>宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操</title>
+<link>https://www.aibase.com/news/43158</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43158</guid>
+<description>宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 29 Dec 2026 08:20:56 +0000</pubDate>
 </item>
 <item>
 <title>什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据</title>
@@ -152,20 +152,20 @@
 <pubDate>Tue, 29 Dec 2026 12:47:34 +0000</pubDate>
 </item>
 <item>
+<title>At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant</title>
+<link>https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html</link>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html</guid>
+<description>At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant</description>
+<category>Worth watching</category>
+<pubDate>Tue, 29 Dec 2026 20:48:02 +0000</pubDate>
+</item>
+<item>
 <title>AI 正让一切听起来都一样</title>
 <link>https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same</link>
 <guid isPermaLink="true">https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same</guid>
 <description>AI 正让一切听起来都一样 (thereader.mitpress.mit.edu)</description>
 <category>Multi-source buzz</category>
 <pubDate>Tue, 29 Dec 2026 08:01:13 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 已经迷失方向</title>
-<link>https://garymarcus.substack.com/p/anthropic-has-lost-the-plot</link>
-<guid isPermaLink="true">https://garymarcus.substack.com/p/anthropic-has-lost-the-plot</guid>
-<description>Anthropic 已经迷失方向 (garymarcus.substack.com)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 29 Dec 2026 16:32:07 +0000</pubDate>
 </item>
 </channel>
 </rss>
