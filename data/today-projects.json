@@ -1,36 +1,8 @@
 {
-  "generated_at": "2026-12-31T08:03:14.265015Z",
+  "generated_at": "2026-12-31T13:10:54.358938Z",
   "date": "2026-12-31",
   "total_items": 4,
   "items": [
-    {
-      "id": "project_1fb256ce62b7",
-      "project_name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "summary": "Cursor plugin specification and official plugins",
-      "site_id": "github_trending",
-      "site_name": "GitHub Trending",
-      "recommend_reason_zh": "看看这个开源项目的「Cursor plugin specification and official plugins」能力，判断能否用到你手头的任务中。",
-      "recommend_reason_en": "Take a look at what this open-source project offers (\"Cursor plugin specification and official plugins\") and judge whether it fits a task you have on hand.",
-      "published_at": null,
-      "updated_at": null,
-      "recency_basis": null,
-      "observed_at": "2026-12-31T07:57:52.821766Z"
-    },
-    {
-      "id": "project_37ab8436cda0",
-      "project_name": "0security",
-      "url": "https://www.producthunt.com/products/0security",
-      "summary": "Open source AI agents that find and fix security holes",
-      "site_id": "producthunt",
-      "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Open source AI agents that find and fix security holes」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Open source AI agents that find and fix security holes\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-30T17:01:50Z",
-      "updated_at": "2026-12-30T17:12:02Z",
-      "recency_basis": "updated_at",
-      "observed_at": "2026-12-31T08:03:04.169316Z"
-    },
     {
       "id": "project_89c956ab1bb3",
       "project_name": "0x0funky/agent-sprite-forge",
@@ -43,7 +15,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-31T07:57:52.821766Z"
+      "observed_at": "2026-12-31T13:07:02.440426Z"
     },
     {
       "id": "project_436d90ca8951",
@@ -55,9 +27,37 @@
       "recommend_reason_zh": "体验它主打的「Create images, video and audio with local AI」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Create images, video and audio with local AI\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-31T04:02:02Z",
-      "updated_at": "2026-12-31T04:21:48Z",
+      "updated_at": "2026-12-31T13:01:05Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-31T08:03:04.169316Z"
+      "observed_at": "2026-12-31T13:10:45.254956Z"
+    },
+    {
+      "id": "project_1a01afe6b15e",
+      "project_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "看看这个开源项目的「Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real expl…」能力，判断能否用到你手头的任务中。",
+      "recommend_reason_en": "Take a look at what this open-source project offers (\"Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real expl...\") and judge whether it fits a task you have on hand.",
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-31T13:07:02.440426Z"
+    },
+    {
+      "id": "project_37ab8436cda0",
+      "project_name": "0security",
+      "url": "https://www.producthunt.com/products/0security",
+      "summary": "Open source AI agents that find and fix security holes",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「Open source AI agents that find and fix security holes」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Open source AI agents that find and fix security holes\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-30T17:01:50Z",
+      "updated_at": "2026-12-31T13:00:36Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-31T13:10:45.254956Z"
     }
   ],
   "sources": [
@@ -65,16 +65,16 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 16,
-      "duration_ms": 239,
+      "item_count": 11,
+      "duration_ms": 1386,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 48,
-      "duration_ms": 311,
+      "item_count": 49,
+      "duration_ms": 82,
       "error": null
     }
   ]
