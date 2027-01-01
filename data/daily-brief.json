@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:39:48.125773Z",
+  "generated_at": "2027-01-01T17:25:55.565704Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -85,15 +85,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5847,
+      "importance": 0.5847,
+      "importance_score": 0.5847,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.947,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -118,7 +118,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
+      }
+    },
+    {
+      "story_id": "story_696b31cc8f8d",
+      "title": "AI时代 Show HN 的烦恼",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "primary_url": "https://timjansen.id/p/feed/post/21",
+      "source": "timjansen.id",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+          "title": "AI时代 Show HN 的烦恼",
+          "title_zh": "AI时代 Show HN 的烦恼",
+          "title_en": null,
+          "title_original": "AI时代 Show HN 的烦恼",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "timjansen.id",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.374000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4be2b5ffc2e07c54a320896431869512d69918a4",
+          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
+          "title_zh": "AI时代 Show HN 的烦恼",
+          "title_en": "The frustrations of Show HN in the AI age",
+          "title_original": "The frustrations of Show HN in the AI age",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T15:42:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
+          "title": "Show HN在AI时代的挫败感 / The frustrations of Show HN in the AI age",
+          "title_zh": "Show HN在AI时代的挫败感",
+          "title_en": "The frustrations of Show HN in the AI age",
+          "title_original": "The frustrations of Show HN in the AI age",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51147905",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:42:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "timjansen.id"
+      ],
+      "items": [
+        {
+          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+          "title": "AI时代 Show HN 的烦恼",
+          "title_zh": "AI时代 Show HN 的烦恼",
+          "title_en": null,
+          "title_original": "AI时代 Show HN 的烦恼",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "timjansen.id",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.374000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4be2b5ffc2e07c54a320896431869512d69918a4",
+          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
+          "title_zh": "AI时代 Show HN 的烦恼",
+          "title_en": "The frustrations of Show HN in the AI age",
+          "title_original": "The frustrations of Show HN in the AI age",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T15:42:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
+          "title": "Show HN在AI时代的挫败感 / The frustrations of Show HN in the AI age",
+          "title_zh": "Show HN在AI时代的挫败感",
+          "title_en": "The frustrations of Show HN in the AI age",
+          "title_original": "The frustrations of Show HN in the AI age",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51147905",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:42:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5704,
+      "importance": 0.5704,
+      "importance_score": 0.5704,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9978,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T15:42:20Z",
+      "latest_at": "2027-01-01T17:16:36.374000Z",
+      "primary_item": {
+        "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+        "title": "AI时代 Show HN 的烦恼",
+        "title_zh": "AI时代 Show HN 的烦恼",
+        "title_en": null,
+        "title_original": "AI时代 Show HN 的烦恼",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://timjansen.id/p/feed/post/21",
+        "source": "timjansen.id",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -203,15 +354,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5772,
-      "importance": 0.5772,
-      "importance_score": 0.5772,
+      "score": 0.5694,
+      "importance": 0.5694,
+      "importance_score": 0.5694,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.8157,
+        "recency": 0.7725,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -236,7 +387,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
+      }
+    },
+    {
+      "story_id": "story_aaa5b7292c17",
+      "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "primary_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "source": "thereader.mitpress.mit.edu",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": null,
+          "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "thereader.mitpress.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T16:28:24.210000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "710fafdc589c0555f1053cd642f64165dc0da90a",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T15:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "159e0e442cedd54746653974a2d18061435fc22d",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51147543",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "thereader.mitpress.mit.edu"
+      ],
+      "items": [
+        {
+          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": null,
+          "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "thereader.mitpress.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T16:28:24.210000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "710fafdc589c0555f1053cd642f64165dc0da90a",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T15:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "159e0e442cedd54746653974a2d18061435fc22d",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51147543",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5683,
+      "importance": 0.5683,
+      "importance_score": 0.5683,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9863,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T15:04:49Z",
+      "latest_at": "2027-01-01T16:28:24.210000Z",
+      "primary_item": {
+        "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+        "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+        "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+        "title_en": null,
+        "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+        "source": "thereader.mitpress.mit.edu",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -354,15 +656,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.563,
-      "importance": 0.563,
-      "importance_score": 0.563,
+      "score": 0.5539,
+      "importance": 0.5539,
+      "importance_score": 0.5539,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9568,
+        "recency": 0.9062,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -387,7 +689,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -472,15 +774,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5612,
-      "importance": 0.5612,
-      "importance_score": 0.5612,
+      "score": 0.5535,
+      "importance": 0.5535,
+      "importance_score": 0.5535,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8169,
+        "recency": 0.7736,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -505,7 +807,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -623,15 +925,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5591,
-      "importance": 0.5591,
-      "importance_score": 0.5591,
+      "score": 0.5502,
+      "importance": 0.5502,
+      "importance_score": 0.5502,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9351,
+        "recency": 0.8856,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -656,7 +958,243 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
+      }
+    },
+    {
+      "story_id": "story_31d842c5e5cf",
+      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "support.claude.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_en": null,
+          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "support.claude.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.370000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "70b6cb60cbfbd55b12e109c82b00d982cf128919",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
+          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T02:25:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "support.claude.com"
+      ],
+      "items": [
+        {
+          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_en": null,
+          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "support.claude.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.370000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "70b6cb60cbfbd55b12e109c82b00d982cf128919",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
+          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T02:25:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5454,
+      "importance": 0.5454,
+      "importance_score": 0.5454,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9978,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T02:25:31Z",
+      "latest_at": "2027-01-01T17:16:36.370000Z",
+      "primary_item": {
+        "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+        "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+        "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+        "title_en": null,
+        "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "source": "support.claude.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-01T17:29:50.538825Z"
+      }
+    },
+    {
+      "story_id": "story_e9dedc76881f",
+      "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T16:24:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51148392",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:24:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T16:24:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51148392",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:24:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5432,
+      "importance": 0.5432,
+      "importance_score": 0.5432,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9853,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T16:24:32Z",
+      "latest_at": "2027-01-01T16:24:32Z",
+      "primary_item": {
+        "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
+        "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+        "title_zh": "十字军之王 III 和 AI 使用",
+        "title_en": "Crusader Kings III and AI Use",
+        "title_original": "Crusader Kings III and AI Use",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -684,7 +1222,7 @@
           "recency_basis": null
         },
         {
-          "id": "ed6a476323165a7c0be5defa5ceeab5be068819a",
+          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
           "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
           "title_zh": "失控的不是 AI，而是它的 CEO 们",
           "title_en": "AI isn't out of control. Its CEOs are",
@@ -692,9 +1230,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T01:20:18Z",
           "updated_at": null,
           "recency_basis": null
@@ -718,7 +1256,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "broligarchy.substack.com",
         "hackernews"
       ],
@@ -740,7 +1278,7 @@
           "recency_basis": null
         },
         {
-          "id": "ed6a476323165a7c0be5defa5ceeab5be068819a",
+          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
           "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
           "title_zh": "失控的不是 AI，而是它的 CEO 们",
           "title_en": "AI isn't out of control. Its CEOs are",
@@ -748,9 +1286,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T01:20:18Z",
           "updated_at": null,
           "recency_basis": null
@@ -774,15 +1312,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5466,
-      "importance": 0.5466,
-      "importance_score": 0.5466,
+      "score": 0.5384,
+      "importance": 0.5384,
+      "importance_score": 0.5384,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8657,
+        "recency": 0.8199,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -807,7 +1345,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
+      }
+    },
+    {
+      "story_id": "story_41ccb4a64b9c",
+      "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "primary_url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": null,
+          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:04:48.818000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": "Tell HN: You can't ever change your Anthropic email",
+          "title_original": "Tell HN: You can't ever change your Anthropic email",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T12:02:37Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "hackernews",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": null,
+          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:04:48.818000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": "Tell HN: You can't ever change your Anthropic email",
+          "title_original": "Tell HN: You can't ever change your Anthropic email",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T12:02:37Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5373,
+      "importance": 0.5373,
+      "importance_score": 0.5373,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9527,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T12:02:37Z",
+      "latest_at": "2027-01-01T14:04:48.818000Z",
+      "primary_item": {
+        "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+        "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+        "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+        "title_en": null,
+        "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51145835",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -925,15 +1581,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5402,
-      "importance": 0.5402,
-      "importance_score": 0.5402,
+      "score": 0.5323,
+      "importance": 0.5323,
+      "importance_score": 0.5323,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8298,
+        "recency": 0.7859,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -958,7 +1614,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -1076,15 +1732,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5351,
-      "importance": 0.5351,
-      "importance_score": 0.5351,
+      "score": 0.5274,
+      "importance": 0.5274,
+      "importance_score": 0.5274,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8016,
+        "recency": 0.7591,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1109,7 +1765,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -1194,15 +1850,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.529,
-      "importance": 0.529,
-      "importance_score": 0.529,
+      "score": 0.5203,
+      "importance": 0.5203,
+      "importance_score": 0.5203,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9065,
+        "recency": 0.8585,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1227,545 +1883,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
-      }
-    },
-    {
-      "story_id": "story_85b8abcd090d",
-      "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-      "primary_url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-      "source": "247wallst.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "245183968981a9e7727995a9d3fa1da1ebe4ae3e",
-          "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_en": null,
-          "title_original": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "source": "247wallst.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T17:17:41.615000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6162f257ec19b38510cf983d4607d6db29fcebaf",
-          "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:09:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5f4545c2fffefe27b720ddc9e6450a5a53926d8b",
-          "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_zh": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
-          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51133791",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:09:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "247wallst.com",
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "245183968981a9e7727995a9d3fa1da1ebe4ae3e",
-          "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_en": null,
-          "title_original": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "source": "247wallst.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T17:17:41.615000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6162f257ec19b38510cf983d4607d6db29fcebaf",
-          "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:09:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5f4545c2fffefe27b720ddc9e6450a5a53926d8b",
-          "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_zh": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
-          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51133791",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:09:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5249,
-      "importance": 0.5249,
-      "importance_score": 0.5249,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7452,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T15:09:24Z",
-      "latest_at": "2026-12-31T17:17:41.615000Z",
-      "primary_item": {
-        "id": "245183968981a9e7727995a9d3fa1da1ebe4ae3e",
-        "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-        "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-        "title_en": null,
-        "title_original": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-        "source": "247wallst.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
-      }
-    },
-    {
-      "story_id": "story_c660791e40f8",
-      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "primary_url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": null,
-          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": null,
-          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5222,
-      "importance": 0.5222,
-      "importance_score": 0.5222,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.869,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T23:58:38Z",
-      "latest_at": "2027-01-01T03:56:35.351000Z",
-      "primary_item": {
-        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "title_en": null,
-        "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51140488",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
-      }
-    },
-    {
-      "story_id": "story_9ceb2ca846bc",
-      "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "primary_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "mooth.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "59724803baa15a11d54bc94498ee320569aed73e",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_en": null,
-          "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "mooth.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T15:41:36.913000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e3c72ba0da8cd05faf98465486db7d6c9f735a7d",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:01:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f4ab5b38e14390bde93fcf4194be11b485fffafc",
-          "title": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "title_zh": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码",
-          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51133672",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:01:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "mooth.ai"
-      ],
-      "items": [
-        {
-          "id": "59724803baa15a11d54bc94498ee320569aed73e",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_en": null,
-          "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "mooth.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T15:41:36.913000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e3c72ba0da8cd05faf98465486db7d6c9f735a7d",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:01:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f4ab5b38e14390bde93fcf4194be11b485fffafc",
-          "title": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "title_zh": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码",
-          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51133672",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:01:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5219,
-      "importance": 0.5219,
-      "importance_score": 0.5219,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7281,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T15:01:25Z",
-      "latest_at": "2026-12-31T15:41:36.913000Z",
-      "primary_item": {
-        "id": "59724803baa15a11d54bc94498ee320569aed73e",
-        "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-        "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-        "title_en": null,
-        "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "source": "mooth.ai",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
-      }
-    },
-    {
-      "story_id": "story_8da27245cd55",
-      "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://pathguided.com/reports/workhorses",
-      "primary_url": "https://pathguided.com/reports/workhorses",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "218ea077566a468c990467ba9c3dcfacd8e0c43b",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://pathguided.com/reports/workhorses",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T02:27:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "747cb1238fd6f13747c48b773146eda07b81633c",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141956",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T02:27:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "218ea077566a468c990467ba9c3dcfacd8e0c43b",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://pathguided.com/reports/workhorses",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T02:27:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "747cb1238fd6f13747c48b773146eda07b81633c",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141956",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T02:27:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5189,
-      "importance": 0.5189,
-      "importance_score": 0.5189,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8506,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T02:27:19Z",
-      "latest_at": "2027-01-01T02:27:19Z",
-      "primary_item": {
-        "id": "218ea077566a468c990467ba9c3dcfacd8e0c43b",
-        "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-        "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-        "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-        "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://pathguided.com/reports/workhorses",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -1850,15 +1968,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5057,
-      "importance": 0.5057,
-      "importance_score": 0.5057,
+      "score": 0.4983,
+      "importance": 0.4983,
+      "importance_score": 0.4983,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7773,
+        "recency": 0.7361,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1880,246 +1998,10 @@
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
-      }
-    },
-    {
-      "story_id": "story_727b8dcdbb20",
-      "title": "Claude 未经请求的“安全”改动",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "primary_url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "source": "claude-safety-audit.hambonethewise.workers.dev",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-          "title": "Claude 未经请求的“安全”改动",
-          "title_zh": "Claude 未经请求的“安全”改动",
-          "title_en": null,
-          "title_original": "Claude 未经请求的“安全”改动",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "claude-safety-audit.hambonethewise.workers.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:40:46.054000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "01ebaa095209b34309f7f8401071da146d3862d0",
-          "title": "Claude 未经请求的“安全”改动 / Unrequested \"safety\" changes by Claude",
-          "title_zh": "Claude 未经请求的“安全”改动",
-          "title_en": "Unrequested \"safety\" changes by Claude",
-          "title_original": "Unrequested \"safety\" changes by Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T13:49:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "claude-safety-audit.hambonethewise.workers.dev"
-      ],
-      "items": [
-        {
-          "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-          "title": "Claude 未经请求的“安全”改动",
-          "title_zh": "Claude 未经请求的“安全”改动",
-          "title_en": null,
-          "title_original": "Claude 未经请求的“安全”改动",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "claude-safety-audit.hambonethewise.workers.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:40:46.054000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "01ebaa095209b34309f7f8401071da146d3862d0",
-          "title": "Claude 未经请求的“安全”改动 / Unrequested \"safety\" changes by Claude",
-          "title_zh": "Claude 未经请求的“安全”改动",
-          "title_en": "Unrequested \"safety\" changes by Claude",
-          "title_original": "Unrequested \"safety\" changes by Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T13:49:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5046,
-      "importance": 0.5046,
-      "importance_score": 0.5046,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7713,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T13:49:01Z",
-      "latest_at": "2026-12-31T19:40:46.054000Z",
-      "primary_item": {
-        "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-        "title": "Claude 未经请求的“安全”改动",
-        "title_zh": "Claude 未经请求的“安全”改动",
-        "title_en": null,
-        "title_original": "Claude 未经请求的“安全”改动",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-        "source": "claude-safety-audit.hambonethewise.workers.dev",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
-      }
-    },
-    {
-      "story_id": "story_aebe9089419b",
-      "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-      "primary_url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-      "source": "www.tomshardware.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6b2228534a8e9ce52cfd08fa3a2685c147a7012b",
-          "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_en": null,
-          "title_original": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "source": "www.tomshardware.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:08:37.530000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b2e007905c7d10ae0f6c90723b800d538a409e54",
-          "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器 / Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_en": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "title_original": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T16:22:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "www.tomshardware.com"
-      ],
-      "items": [
-        {
-          "id": "6b2228534a8e9ce52cfd08fa3a2685c147a7012b",
-          "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_en": null,
-          "title_original": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "source": "www.tomshardware.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:08:37.530000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b2e007905c7d10ae0f6c90723b800d538a409e54",
-          "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器 / Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_en": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "title_original": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T16:22:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5036,
-      "importance": 0.5036,
-      "importance_score": 0.5036,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7653,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T16:22:24Z",
-      "latest_at": "2026-12-31T19:08:37.530000Z",
-      "primary_item": {
-        "id": "6b2228534a8e9ce52cfd08fa3a2685c147a7012b",
-        "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-        "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-        "title_en": null,
-        "title_original": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-        "source": "www.tomshardware.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -2237,15 +2119,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5291,
-      "importance": 0.5291,
-      "importance_score": 0.5291,
+      "score": 0.5218,
+      "importance": 0.5218,
+      "importance_score": 0.5218,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7683,
+        "recency": 0.7276,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2270,7 +2152,361 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
+      }
+    },
+    {
+      "story_id": "story_c660791e40f8",
+      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "primary_url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_en": null,
+          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:56:35.351000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T23:58:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_en": null,
+          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:56:35.351000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T23:58:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5139,
+      "importance": 0.5139,
+      "importance_score": 0.5139,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.823,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T23:58:38Z",
+      "latest_at": "2027-01-01T03:56:35.351000Z",
+      "primary_item": {
+        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "title_en": null,
+        "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51140488",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-01T17:29:50.538825Z"
+      }
+    },
+    {
+      "story_id": "story_8da27245cd55",
+      "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses",
+      "primary_url": "https://pathguided.com/reports/workhorses",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "218ea077566a468c990467ba9c3dcfacd8e0c43b",
+          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
+          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://pathguided.com/reports/workhorses",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T02:27:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "747cb1238fd6f13747c48b773146eda07b81633c",
+          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
+          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51141956",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T02:27:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "218ea077566a468c990467ba9c3dcfacd8e0c43b",
+          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
+          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://pathguided.com/reports/workhorses",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T02:27:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "747cb1238fd6f13747c48b773146eda07b81633c",
+          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
+          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51141956",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T02:27:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5108,
+      "importance": 0.5108,
+      "importance_score": 0.5108,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8055,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T02:27:19Z",
+      "latest_at": "2027-01-01T02:27:19Z",
+      "primary_item": {
+        "id": "218ea077566a468c990467ba9c3dcfacd8e0c43b",
+        "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
+        "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://pathguided.com/reports/workhorses",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-01T17:29:50.538825Z"
+      }
+    },
+    {
+      "story_id": "story_1bc792bd3303",
+      "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://opengamemaster.com",
+      "primary_url": "https://opengamemaster.com",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "bf2bb2909854e5379b9297ec5a754c6b07342c92",
+          "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
+          "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
+          "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://opengamemaster.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T01:22:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4857440bf694d7350496a3852bcc268176fa32a1",
+          "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
+          "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
+          "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51141341",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T01:22:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "bf2bb2909854e5379b9297ec5a754c6b07342c92",
+          "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
+          "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
+          "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://opengamemaster.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T01:22:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4857440bf694d7350496a3852bcc268176fa32a1",
+          "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
+          "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
+          "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51141341",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T01:22:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5086,
+      "importance": 0.5086,
+      "importance_score": 0.5086,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7931,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T01:22:38Z",
+      "latest_at": "2027-01-01T01:22:38Z",
+      "primary_item": {
+        "id": "bf2bb2909854e5379b9297ec5a754c6b07342c92",
+        "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
+        "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
+        "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
+        "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://opengamemaster.com",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     },
     {
@@ -2355,15 +2591,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5166,
-      "importance": 0.5166,
-      "importance_score": 0.5166,
+      "score": 0.5086,
+      "importance": 0.5086,
+      "importance_score": 0.5086,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8379,
+        "recency": 0.7935,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2388,243 +2624,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
-      }
-    },
-    {
-      "story_id": "story_9dbd860b1482",
-      "title": "Ask HN: Claude 的好替代品？",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "primary_url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b14b825a560184627627c4d48b72ab929b161f95",
-          "title": "Ask HN: Claude 的好替代品？",
-          "title_zh": "Ask HN: Claude 的好替代品？",
-          "title_en": null,
-          "title_original": "Ask HN: Claude 的好替代品？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T01:16:33.500000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "58bb952d530ed69018da31f2e9065116ed79126e",
-          "title": "Ask HN: Claude 的好替代品？ / Ask HN: Good alternatives to Claude?",
-          "title_zh": "Ask HN: Claude 的好替代品？",
-          "title_en": "Ask HN: Good alternatives to Claude?",
-          "title_original": "Ask HN: Good alternatives to Claude?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T22:05:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "b14b825a560184627627c4d48b72ab929b161f95",
-          "title": "Ask HN: Claude 的好替代品？",
-          "title_zh": "Ask HN: Claude 的好替代品？",
-          "title_en": null,
-          "title_original": "Ask HN: Claude 的好替代品？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T01:16:33.500000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "58bb952d530ed69018da31f2e9065116ed79126e",
-          "title": "Ask HN: Claude 的好替代品？ / Ask HN: Good alternatives to Claude?",
-          "title_zh": "Ask HN: Claude 的好替代品？",
-          "title_en": "Ask HN: Good alternatives to Claude?",
-          "title_original": "Ask HN: Good alternatives to Claude?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T22:05:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5163,
-      "importance": 0.5163,
-      "importance_score": 0.5163,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8362,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T22:05:00Z",
-      "latest_at": "2027-01-01T01:16:33.500000Z",
-      "primary_item": {
-        "id": "b14b825a560184627627c4d48b72ab929b161f95",
-        "title": "Ask HN: Claude 的好替代品？",
-        "title_zh": "Ask HN: Claude 的好替代品？",
-        "title_en": null,
-        "title_original": "Ask HN: Claude 的好替代品？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51139409",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
-      }
-    },
-    {
-      "story_id": "story_24882074b4ec",
-      "title": "Claude·香农：杂耍的科学方面 (1993) [pdf] / Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "primary_url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "6c7221939205eeddd0077f9d4c05f8d9a818ab83",
-          "title": "Claude·香农：杂耍的科学方面 (1993) [pdf] / Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "title_zh": "Claude·香农：杂耍的科学方面 (1993) [pdf]",
-          "title_en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "title_original": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T22:05:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "75db4c21b925770daa1a506a82265d19e3e84583",
-          "title": "Claude·香农：杂耍的科学方面 (1993) [pdf] / Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "title_zh": "Claude·香农：杂耍的科学方面 (1993) [pdf]",
-          "title_en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "title_original": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51139410",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T22:05:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "6c7221939205eeddd0077f9d4c05f8d9a818ab83",
-          "title": "Claude·香农：杂耍的科学方面 (1993) [pdf] / Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "title_zh": "Claude·香农：杂耍的科学方面 (1993) [pdf]",
-          "title_en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "title_original": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T22:05:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "75db4c21b925770daa1a506a82265d19e3e84583",
-          "title": "Claude·香农：杂耍的科学方面 (1993) [pdf] / Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "title_zh": "Claude·香农：杂耍的科学方面 (1993) [pdf]",
-          "title_en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "title_original": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51139410",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T22:05:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5095,
-      "importance": 0.5095,
-      "importance_score": 0.5095,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7985,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T22:05:00Z",
-      "latest_at": "2026-12-31T22:05:00Z",
-      "primary_item": {
-        "id": "6c7221939205eeddd0077f9d4c05f8d9a818ab83",
-        "title": "Claude·香农：杂耍的科学方面 (1993) [pdf] / Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-        "title_zh": "Claude·香农：杂耍的科学方面 (1993) [pdf]",
-        "title_en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-        "title_original": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T13:45:04.969547Z"
+        "scored_at": "2027-01-01T17:29:50.538825Z"
       }
     }
   ]
